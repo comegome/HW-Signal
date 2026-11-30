@@ -86,5 +86,22 @@ else
 fi
 rm -rf "$TMP"
 
-push_kuma up "ok"
+# 源级健康：快照的 generated_at 太旧，说明 GitHub Actions 连续抓取失败。
+# 阈值 SNAP_MAX_H 默认 3（抓取每小时一轮，连挂两轮就报警），测试时可用环境变量覆盖。
+SNAP_AGE=$(python3 -c '
+import datetime as dt, json, sys
+try:
+    d = json.load(open("data/items-raw.json"))
+    t = dt.datetime.fromisoformat(d["generated_at"].replace("Z", "+00:00"))
+    print(round((dt.datetime.now(dt.timezone.utc) - t).total_seconds() / 3600.0, 1))
+except Exception:
+    print("")
+' 2>/dev/null)
+if [ -z "$SNAP_AGE" ]; then
+  push_kuma down "snapshot-unreadable"
+elif python3 -c "import sys; sys.exit(0 if float('$SNAP_AGE') > float('${SNAP_MAX_H:-3}') else 1)"; then
+  push_kuma down "快照 ${SNAP_AGE}h 未更新（阈值 ${SNAP_MAX_H:-3}h）"
+else
+  push_kuma up "ok 快照 ${SNAP_AGE}h"
+fi
 log "done mode=$([ "$REBUILD" = "1" ] && echo full || echo incremental) index=${SZ}B pages=$(find "$OUT_DIR" -name '*.html' | wc -l)"

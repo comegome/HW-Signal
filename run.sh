@@ -29,6 +29,11 @@ push_kuma() {  # $1=up|down  $2=msg
 
 log start
 
+# env 提前加载：后面任何一步 push_kuma 都需要 HW_KUMA_PUSH
+set -a
+. /etc/hwsignal/env
+set +a
+
 git pull -q --ff-only || log "git pull failed, rendering local snapshot"
 
 # 快照在 data 分支（每次 force push 单提交，不污染 main 历史）
@@ -45,9 +50,6 @@ else
   log "WARN 取快照失败，沿用本地快照"
 fi
 
-set -a
-. /etc/hwsignal/env
-set +a
 
 OUT_DIR="${HW_OUT:-/var/www/hwsignal}"
 TMP="$(dirname "$OUT_DIR")/.$(basename "$OUT_DIR")-new"

@@ -24,7 +24,7 @@ log() { echo "$(date -Is) $*"; }
 push_kuma() {  # $1=up|down  $2=msg
   [ -n "${HW_KUMA_PUSH:-}" ] || return 0
   curl -fsS -m 8 -G --data-urlencode "status=$1" --data-urlencode "msg=$2" \
-    "$HW_KUMA_PUSH" >/dev/null 2>&1 || true
+    "$HW_KUMA_PUSH" >/dev/null 2>&1 || log "WARN kuma push 失败 status=$1 msg=$2"
 }
 
 log start

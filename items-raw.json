@@ -1,0 +1,1162 @@
+{
+ "generated_at": "2026-12-12T11:36:48.997739Z",
+ "extract_ver": 2,
+ "count": 62,
+ "items": [
+  {
+   "id": "bc76aa1fc2",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "kgzCikHtnUxKJHsA2Hx8AD",
+   "url": "https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp",
+   "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations",
+   "summary": "Both TSMC and Elon Musk's TeraFab are reportedly trying to poach Samsung's Texas-based engineers amid a dearth of local talent. That intense competition could threaten Samsung's 2027 ramp of 2nm chip production.",
+   "categories": [
+    "Manufacturing",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-12T11:05:00Z",
+   "body": [
+    "Samsung workers are being tempted with generous offers from Terafab and TSMC as competition for Texas talent heats up.",
+    "That competition plays out in salary ranges, and the competition is fierce. MK reports that engineers with four to five years of experience earn between $95,000 and $145,000 as a base salary. By comparison, it's reported that Tesla offered $200,000 to an engineer earning $120,000 with Samsung in an attempt to entice them to its TeraFab factory. MK also reports that TSMC pays up to $170,000 to senior designers.",
+    "Beyond base salaries, there are other areas where Samsung's compensation package is vulnerable to its competitors. MK says Tesla offers stock options as part of an employee's total compensation, for example, giving potential workers plenty to consider when making a decision.",
+    "According to MK's sources, Samsung has found that the U.S. labor market has lower barriers for employees to overcome when someone wants to switch allegiances. It's also found that workers don't necessarily have to already have a career in the semiconductor industry. Technicians and electrical engineers with backgrounds in defense and the military are able to find work in chip plants based on their competency, not where they previously worked. This culture widens the potential pool of workers, but also means that those same workers can take their skills to more companies and industries."
+   ]
+  },
+  {
+   "id": "2026fb7ef7",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/asus-gpu-tweak-iii-2-2-4-3-adds-option-to-disable-gpu-sag-detection",
+   "url": "https://videocardz.com/newz/asus-gpu-tweak-iii-2-2-4-3-adds-option-to-disable-gpu-sag-detection",
+   "title": "ASUS GPU Tweak III 2.2.4.3 adds option to disable GPU sag detection",
+   "summary": "ASUS updates its GPU overclocking and monitoring utility ASUS has released GPU Tweak III version 2.2.4.3, a new update for its graphics card monitoring and overclocking software. The December 11...",
+   "categories": [],
+   "published_at": "2026-12-12T10:11:55Z",
+   "body": [
+    "ASUS has released GPU Tweak III version 2.2.4.3, a new update for its graphics card monitoring and overclocking software. The December 11 release adds an option to disable Level Sense, improves software security and addresses several issues with the monitoring interface and on-screen display (OSD).",
+    "Level Sense is ASUS’ GPU sag detection technology that was first introduced with the ROG Matrix GeForce RTX 5090. ASUS later expanded support to ROG Astral graphics cards. The feature monitors the physical tilt of the graphics card and warns users when it exceeds a configurable threshold. Users can now disable this function directly from the software settings.",
+    "ASUS has addressed issues affecting system sleep and hibernation. The Auto Shutdown timer no longer continues counting down while the system is asleep or hibernating. The update also fixes an issue that caused OC Scanner to fail when the system entered hibernation during a scan.",
+    "Other changes include fixes for monitoring windows in multi-display configurations, synchronization between the desktop application and Mobile View, and unintended page switching in VF Tuner when using multiple hotkeys.",
+    "The new version fixes several OSD issues, including overlays appearing in blacklisted applications, incorrect thumbnails in the OSD Wizard and plug-in conflicts between profiles. ASUS has also reduced profile saving times and improved OSD editor performance."
+   ]
+  },
+  {
+   "id": "3dce891551",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/asrock-adds-bios-support-for-13-amd-ryzen-8000g-f-refresh-processors",
+   "url": "https://videocardz.com/newz/asrock-adds-bios-support-for-13-amd-ryzen-8000g-f-refresh-processors",
+   "title": "ASRock adds BIOS support for 13 AMD Ryzen 8000G/F Refresh processors",
+   "summary": "AMD Ryzen 8000G/F Refresh requires AGESA 1.3.0.1f Patch A ASRock has started releasing new BIOS updates for its AM5 motherboards to support AMD's refreshed Ryzen 8000 series desktop processors. The...",
+   "categories": [],
+   "published_at": "2026-12-12T09:15:44Z",
+   "body": [
+    "ASRock has started releasing new BIOS updates for its AM5 motherboards to support AMD’s refreshed Ryzen 8000 series desktop processors. The company’s technical support department has confirmed support for seven consumer and six commercial Ryzen PRO processors.",
+    "Last week, we reported that AMD had expanded its Ryzen 8000 desktop lineup with seven new processors. ASRock has now confirmed that the refresh also covers the commercial segment, including three 35W Ryzen PRO GE-series models.",
+    "ASRock recommends updating the motherboard BIOS through BIOS Flashback before booting the system with one of the new processors. This recommendation applies even if the motherboard can already boot with these CPUs using an older BIOS.",
+    "The update incorporates AMD AGESA ComboAM5 PI 1.3.0.1f Patch A. This is the same firmware that we previously reported introduces a 1.4V core voltage limit for select Ryzen 8000 processors. ASRock has confirmed that this AGESA version is required for proper compatibility and stability with the refreshed processors.",
+    "ASRock started rolling out BIOS version 4.70 on December 9. The update is already available for several B650, B850 and X870 motherboards. ASRock now explicitly lists Ryzen 8X95G/F Refresh support in its BIOS changelogs."
+   ]
+  },
+  {
+   "id": "3a602a3d8b",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/nvidia-took-2-years-to-release-reflex-2-modders-took-a-day-to-bring-it-to-cyberpunk-2077",
+   "url": "https://videocardz.com/newz/nvidia-took-2-years-to-release-reflex-2-modders-took-a-day-to-bring-it-to-cyberpunk-2077",
+   "title": "NVIDIA took 2 years to release Reflex 2, modders took a day to bring it to Cyberpunk 2077",
+   "summary": "Cyberpunk 2077 gets unofficial Reflex 2 support less than a day after its debut It took NVIDIA 23 months to officially release Reflex 2 in a single game. It took...",
+   "categories": [],
+   "published_at": "2026-12-11T18:15:41Z",
+   "body": [
+    "It took NVIDIA 23 months to officially release Reflex 2 in a single game. It took modders less than a day to bring the technology to another title. A new ReShade add-on developed by chasmlol enables NVIDIA Reflex 2 Frame Warp in Cyberpunk 2077 using the same runtime that ships with THE FINALS.",
+    "The mod uses NVIDIA’s official nvngx_latewarp.dll library rather than recreating the technology from scratch. The developer does not distribute NVIDIA’s files, meaning users must obtain the library from THE FINALS themselves. The game is free to play on Steam and does not need to be installed in full.",
+    "The add-on also introduces functionality that is not available in NVIDIA’s official implementation. This includes experimental compatibility with DLSS Frame Generation at up to 6X. NVIDIA currently lists Frame Generation as incompatible with Reflex 2.",
+    "The mod also offers an optional mode that repeatedly reprojects the most recently rendered image using updated mouse input. The developer reports display rates of 250 to 290 FPS on a GeForce RTX 5090 with minimal camera movement latency. However, this does not increase the actual game rendering rate and can introduce visual artifacts."
+   ]
+  },
+  {
+   "id": "d0fa13c7f0",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/someone-made-a-tool-that-automatically-claims-free-epic-games-store-games-so-you-dont-have-to",
+   "url": "https://videocardz.com/newz/someone-made-a-tool-that-automatically-claims-free-epic-games-store-games-so-you-dont-have-to",
+   "title": "Someone made a tool that automatically claims free Epic Games Store games so you don’t have to",
+   "summary": "Never forget to claim a free Epic Games Store game again Epic Games Store gives away free games every week, but users still have to remember to claim them. This...",
+   "categories": [],
+   "published_at": "2026-12-11T17:31:28Z",
+   "body": [
+    "Epic Games Store gives away free games every week, but users still have to remember to claim them. This becomes more difficult during holiday promotions, when games can rotate every 24 hours. An independent developer has created a browser extension that takes care of this automatically.",
+    "The tool, called Free Game Claimer, was originally developed by GitHub user spin311 for personal use almost two years ago. The developer has since made the project open source and released extensions for Chrome and Firefox. The project recently gained attention on Reddit.",
+    "The extension also supports Steam, GOG, IndieGala and Prime Gaming. Users can select which stores to monitor and how frequently the tool should check for new giveaways. It supports checks at browser startup, every hour, every six or twelve hours, or once a day.",
+    "For Epic Games Store, the extension supports weekly giveaways, games discounted by 100% and mobile game promotions. We regularly cover such giveaways, including titles like Hogwarts Legacy and The Callisto Protocol.",
+    "The extension uses existing browser login sessions, meaning users do not have to provide their passwords separately. According to the developer, the tool does not use external servers to process claims or collect analytics. Users still need to keep their browser running or open it while the promotion is active. CAPTCHA challenges may require manual intervention."
+   ]
+  },
+  {
+   "id": "adfdb12043",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "mmUVgHeq48hWUi7KSBzkui",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-plans-to-build-massive-64ft-wall-around-colossus-ai-data-center-power-plant-to-reduce-noise-pollution-barriers-will-be-taller-than-mexico-border-wall-and-great-wall-of-china",
+   "title": "Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution",
+   "summary": "The 64-foot-tall wall should help absorb and redirect some of the noise produced by the powerplant away from its neighbors.",
+   "categories": [
+    "Data Centers",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-11T17:27:18Z",
+   "body": [
+    "Data Centers Elon Musk plans to build massive 64-foot-tall wall around Colossus AI data center power plant to reduce noise pollution — taller than Great Wall of China and Mexico border wall News By Jowi Morales last updated 11 December 2026 Can we see it from space?",
+    "Many communities have been complaining about the noise generated by data center projects, especially those that bring their own power supply. Because of this, several sites are facing lawsuits, including Microsoft’s project in Wisconsin and a data center in Dowagiac, Michigan, which residents say “sounds like someone set up a vacuum, like in your living room.” SpaceX itself is facing a potential class-action lawsuit over noise pollution, with the company offering buyouts to its residential neighbors provided that they do not join the case.",
+    "The tall barriers would absorb some of the vibrations generated by the various machinery located in the compound and supposedly reduce the noise that residents hear. This, alongside the planned reduction of its unpermitted turbine generators from 45 to 21, should help cut down on noise pollution. It was recently revealed that the portable gas turbines powering the site emit so much nitrogen dioxide that the plume can be detected from space. SpaceXSI is in the process of removing the turbines, which do not have emission-control technology fitted."
+   ]
+  },
+  {
+   "id": "f9f06a3d25",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/asrock-confirms-all-z990-atx-motherboards-will-feature-three-8-pin-cpu-power-connectors",
+   "url": "https://videocardz.com/newz/asrock-confirms-all-z990-atx-motherboards-will-feature-three-8-pin-cpu-power-connectors",
+   "title": "ASRock confirms all Z990 ATX motherboards will feature three 8-pin CPU power connectors",
+   "summary": "ASRock makes triple EPS power standard across its Z990 ATX lineup ASRock has released a new teaser showcasing its Z990 motherboard lineup for Intel Core Ultra Series 4 desktop processors....",
+   "categories": [],
+   "published_at": "2026-12-11T16:53:42Z",
+   "body": [
+    "ASRock has released a new teaser showcasing its Z990 motherboard lineup for Intel Core Ultra Series 4 desktop processors. The company has confirmed that all of its Z990 motherboards based on the ATX form factor will feature three 8-pin EPS CPU power connectors, regardless of their market segment.",
+    "ASRock is the first motherboard manufacturer to explicitly confirm this configuration across its entire Z990 ATX lineup. The company explains that the additional connector provides power delivery capacity for upcoming processors and future upgrades.",
+    "Last week, ASRock teased its Z990 Nova WiFi motherboard. Earlier shipping records also revealed several other Z990 models. The new announcement suggests that triple EPS power will not be exclusive to the company’s premium motherboard series.",
+    "Every build has a different story. Meet the ASRock Z990 motherboard lineup, designed for Intel® Core™ Ultra Series 4 Processors.",
+    "All ASRock Z990 ATX motherboards feature three 8-pin CPU power connectors, delivering robust power support for your next-gen build… pic.twitter.com/dRyePgfbUS",
+    "Z990 motherboard design changesAccording to UNIKO’s Hardware, ASRock’s upcoming motherboards also feature 1000µF solid capacitors rated for 20,000 hours and a dual-lever socket retention mechanism (2L-ILM). However, it is unclear whether these features extend across the entire lineup."
+   ]
+  },
+  {
+   "id": "add4295c58",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/gigabyte-teases-aorus-z990i-pro-first-mini-itx-motherboard-for-intel-nova-lake",
+   "url": "https://videocardz.com/newz/gigabyte-teases-aorus-z990i-pro-first-mini-itx-motherboard-for-intel-nova-lake",
+   "title": "GIGABYTE teases AORUS Z990I PRO, first Mini-ITX motherboard for Intel Nova Lake",
+   "summary": "Two M.2 slots on a vertical daughterboard GIGABYTE has teased its first Mini-ITX motherboard based on the Intel Z990 chipset. The AORUS Z990I PRO is designed for Intel Nova Lake-S...",
+   "categories": [],
+   "published_at": "2026-12-11T16:15:22Z",
+   "body": [
+    "GIGABYTE has teased its first Mini-ITX motherboard based on the Intel Z990 chipset. The AORUS Z990I PRO is designed for Intel Nova Lake-S desktop processors and the new LGA-1954 socket. The motherboard will be officially presented at CES 2027.",
+    "The teaser shows a custom vertical daughterboard accommodating two M.2 SSDs with a dedicated cooling assembly. Moving storage connectors to a separate PCB allows GIGABYTE to accommodate more components within the limited space available on a Mini-ITX motherboard.",
+    "The board appears to feature two 8-pin EPS power connectors, which is uncommon for Mini-ITX designs. GIGABYTE has also moved the PCIe retention latch upward, potentially enabling graphics card removal without requiring a separate quick-release button.",
+    "Unlike previously teased AORUS Z990 motherboards, the Z990I PRO appears to use an RL-ILM (Reduced Load Independent Loading Mechanism) rather than the 2L-ILM design. This could be due to space constraints around the CPU socket.",
+    "Compact board layout with a cooling piece that docks right into place. 🔥🖤Think you know what this is? You will find out January 5 at 4 PM PT when the next Intel® #Z990 reveal drops. #AORUS #GIGABYTE #CES2027 @intel pic.twitter.com/M8Ky0sNsd8"
+   ]
+  },
+  {
+   "id": "566cedb6e6",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/intels-first-ryzen-x3d-competitor-appears-on-geekbench-core-ultra-9-4970k-bfc-features-144mb-cache",
+   "url": "https://videocardz.com/newz/intels-first-ryzen-x3d-competitor-appears-on-geekbench-core-ultra-9-4970k-bfc-features-144mb-cache",
+   "title": "Intel’s first Ryzen X3D competitor appears on Geekbench, Core Ultra 9 4970K BFC features 144MB cache",
+   "summary": "Intel Nova Lake-S BFC makes its Geekbench debut Intel's first desktop processor with big Last Level Cache (bLLC) has appeared in the Geekbench database. The Core Ultra 9 4970K BFC...",
+   "categories": [],
+   "published_at": "2026-12-11T15:25:46Z",
+   "body": [
+    "Intel’s first desktop processor with big Last Level Cache (bLLC) has appeared in the Geekbench database. The Core Ultra 9 4970K BFC is part of the upcoming Nova Lake-S desktop series and is expected to compete directly with AMD’s Ryzen X3D processors.",
+    "The benchmark confirms several specifications that we exclusively reported last month. The processor features 28 cores and 144MB of L3 cache, four times the capacity of the standard Core Ultra 9 4950K. The listing also confirms a 3.3 GHz base frequency and support for the new LGA-1954 socket.",
+    "The processor reached a maximum clock speed of 5,487 MHz, which is almost exactly the previously leaked 5.5 GHz boost clock. However, the frequency monitoring data shared on the AnandTech forums shows that the CPU was operating at around 5.37 GHz during the captured portion of the test.",
+    "The Core Ultra 9 4970K BFC scored 3,366 points in the Geekbench 7.1 single-core test and 27,419 points in the multi-core test. Compared with the Ryzen 9 9950X3D2 scores published on the Geekbench processor chart, the Intel CPU is 6.5% faster in single-core performance but 2.5% slower in multi-core performance."
+   ]
+  },
+  {
+   "id": "0b58a765f9",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/gta-vi-modders-get-gta-vice-city-running-on-the-in-game-smartphone",
+   "url": "https://videocardz.com/newz/gta-vi-modders-get-gta-vice-city-running-on-the-in-game-smartphone",
+   "title": "GTA VI modders get GTA Vice City running on the in-game smartphone",
+   "summary": "Modders bring GTA Vice City and iOS 27 to GTA VI's smartphone Rockstar Games did not announce a PC version of Grand Theft Auto VI at The Game Awards, but...",
+   "categories": [],
+   "published_at": "2026-12-11T14:44:44Z",
+   "body": [
+    "Rockstar Games did not announce a PC version of Grand Theft Auto VI at The Game Awards, but modders are already finding new ways to expand the game. Following the release of the first mods for the unofficial PC version, a new demonstration shows Grand Theft Auto: Vice City running on GTA VI’s in-game smartphone.",
+    "Players can now revisit the 2002 version of Vice City without leaving its 2026 counterpart. A video shared on X shows the original game running on the smartphone while the GTA VI character sits inside a car. The technical implementation behind this particular demonstration has yet to be documented.",
+    "GTA VI’s smartphone also runs iOS 27A modder known as BunnyRabbit (FaZeBuns on GitHub) has released Pocket-iOS-GTA6, a project that integrates a virtual instance of iOS 27 into GTA VI. The demonstration shows a working iOS home screen, Control Center and Safari browser. Players can watch YouTube videos or play mobile games such as Subway Surfers, Temple Run and Crossy Road without leaving GTA VI.",
+    "The modification runs iOS 27 through a QEMU-based virtual machine alongside the LarpCity build of GTA VI. A custom Vulkan renderer transfers the virtual smartphone’s display output at up to 60 FPS through shared memory. The game displays this output on its 512 × 1024-pixel DirectX 12 phone render target."
+   ]
+  },
+  {
+   "id": "9282c3de4e",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "DQcPpgHkug55jpoHBDdtoa",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/developer-builds-open-source-emulator-that-supports-386-486-and-pentium-era-pcs-with-automatic-game-configuration-geardox-brings-libretro-simplicity-and-real-developer-utility-to-classic-pc-gaming-emulation-on-ms-dos-windows-3-1-and-windows-95",
+   "title": "Developer builds open-source emulator that supports 386, 486, and Pentium-era PCs with automatic game configuration",
+   "summary": "The new PC emulator combines automatic game configuration with a comprehensive suite of optionally AI-assisted development tools.",
+   "categories": [
+    "Retro Gaming",
+    "Video Games"
+   ],
+   "published_at": "2026-12-11T14:31:31Z",
+   "body": [
+    "The new PC emulator combines automatic game configuration with a comprehensive suite of optionally AI-assisted development tools.",
+    "Created by emulator developer Nacho Sánchez \"DrHelius\" Ginés, Geardox emulates 386, 486, and Pentium-era PCs, supporting MS-DOS, Windows 3.1, and Windows 95, including DirectX games and the original 3dfx Voodoo Graphics accelerator. What makes this project particularly interesting is its built-in game database. Rather than requiring users to configure a virtual PC for every game, Geardox can recognize hundreds of DOS games based on their files and automatically select appropriate hardware and software configurations. Games that aren't recognized can use custom configurations saved in the project's .gdox descriptor format.",
+    "This approach makes Geardox a natural fit for the Libretro ecosystem. The project already provides a downloadable Windows x64 Libretro core, allowing RetroArch users to treat their DOS game collections much like libraries of console titles. Save states, rewind, run-ahead, screenshots, video recording, and modern controller support round out the gaming experience. Libretro already has an MS-DOS core that works well, but configuration can be a hassle; Geardox sidesteps that completely.",
+    "Geardox occupies an interesting position opposite established projects like DOSBox-X and 86Box. DOSBox-X offers extensive configuration flexibility and broad compatibility, while 86Box emphasizes accurate emulation of specific period PC platforms, including their motherboards, chipsets, processors, and expansion cards. Geardox instead focuses on a curated selection of ISA, VLB, and PCI-based systems, with automatic configuration intended to make the underlying hardware largely transparent."
+   ]
+  },
+  {
+   "id": "11f8702215",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "wsBqpykBxCL9rrzWSq6NSa",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+   "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
+   "summary": "The Stampede data center in Temple, Texas, is one of the few projects that were reclassified and not give then green light to connect to the grid after ERCOT's audit.",
+   "categories": [
+    "Data Centers",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-11T14:22:13Z",
+   "body": [
+    "Is this the second domino to fall in an AI bubble pop?",
+    "The Temple data center is part of Rowan Digital’s plan to build a $4.2-billion campus in Texas, with the company saying that it has already made “substantial investments” towards its progress. However, outgoing Republican Governor Greg Abbot announced a moratorium on all data center approvals in August, as it was projected that electricity demand would outstrip supply five-to-one. This would be disastrous if not managed carefully, as it could overwhelm the grid, resulting in unreliable power and substantially higher utility costs for all users. So, during this pause in approvals, the Electric Reliability Council of Texas (ERCOT) — the state’s independent grid operator — audited large load projects including data centers to study their impact on the electric grid and the community at large.",
+    "“The AI infrastructure investment cycle is not simply a question of how much capital is available or how much computing capacity customers want,” Persistence Analytics Group founder Neil Osnato told the publication. “It is also a question of whether the physical infrastructure necessary to monetize those investments can be delivered within the assumed timelines and economics.” Meta founder and CEO Mark Zuckerberg called this more than two years ago after he said that power will constrain AI growth once the AI GPU bottleneck has eased, with the International Energy Agency estimating that AI data center power demand will double by 2030."
+   ]
+  },
+  {
+   "id": "98dd2413f0",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/thermal-grizzly-introduces-wireview-ii-phanteks-edition-with-passive-16-pin-load-balancing",
+   "url": "https://videocardz.com/newz/thermal-grizzly-introduces-wireview-ii-phanteks-edition-with-passive-16-pin-load-balancing",
+   "title": "Thermal Grizzly introduces WireView II Phanteks Edition with passive 16-pin load balancing",
+   "summary": "Thermal Grizzly adds passive current balancing to WireView II Thermal Grizzly has introduced another version of its WireView GPU power monitoring device. Following the launch of the WireView Pro II...",
+   "categories": [],
+   "published_at": "2026-12-11T13:43:09Z",
+   "body": [
+    "Thermal Grizzly has introduced another version of its WireView GPU power monitoring device. Following the launch of the WireView Pro II Noctua Edition, the company has now partnered with Phanteks. The new WireView II Phanteks Edition is exclusively available as part of the EX6 ULTRA PC case bundle.",
+    "The device monitors current across each of the six +12V power paths of the 12V-2×6 connector. It also measures voltage, temperature and power consumption. The device provides audible and software-based warnings when predefined thresholds are exceeded. It can initiate a protective shutdown through the connector’s sense pins or shut down the operating system through software.",
+    "The new feature introduced with the Phanteks Edition is Passive Balancing. Conventional 16-pin power cables can experience uneven current distribution due to differences in contact resistance. Thermal Grizzly’s implementation reduces the impact of these differences, distributing current more evenly across the six +12V paths.",
+    "This approach introduces a small additional voltage drop, which Thermal Grizzly says remains within ATX specifications. The additional heat is dissipated through the device’s passive heatsink. The company plans to share more technical details about Passive Balancing at a later date."
+   ]
+  },
+  {
+   "id": "4ed6c2577c",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/final-fantasy-vii-revelation-pc-specs-revealed-requires-250-gb-ssd-and-rtx-5070-ti-for-4k",
+   "url": "https://videocardz.com/newz/final-fantasy-vii-revelation-pc-specs-revealed-requires-250-gb-ssd-and-rtx-5070-ti-for-4k",
+   "title": "Final Fantasy VII Revelation PC specs revealed, requires 250 GB SSD and RTX 5070 Ti for 4K",
+   "summary": "Final Fantasy VII Revelation PC specs revealed, 16 GB RAM required even for 4K Square Enix has revealed the official PC system requirements for Final Fantasy VII Revelation, the third...",
+   "categories": [],
+   "published_at": "2026-12-11T12:41:14Z",
+   "body": [
+    "Square Enix has revealed the official PC system requirements for Final Fantasy VII Revelation, the third and final installment in the Final Fantasy VII Remake trilogy. The game launches on April 8, 2027, simultaneously on PC, PlayStation 5, Xbox Series X|S and Nintendo Switch 2.",
+    "The new game retains the same minimum GPU requirements as Final Fantasy VII Rebirth. Square Enix lists the Radeon RX 6600, Intel Arc A580 and GeForce RTX 2060 for 1080p gaming at 30 FPS with low graphics settings. However, the minimum CPU requirements have increased to the Ryzen 5 3600 or Core i5-8400.",
+    "For 1080p gaming at 60 FPS with medium settings, Square Enix recommends the Radeon RX 7600 XT or GeForce RTX 3060. The recommended CPU requirements now match the Ultra requirements of Rebirth, with the Ryzen 7 5700X or Core i7-10700 listed.",
+    "The Ultra specification targets 4K gaming at 60 FPS with high graphics settings. Square Enix has retained the Radeon RX 7900 XTX recommendation but replaced the GeForce RTX 4080 with the RTX 5070 Ti. The developer recommends either a Ryzen 7 7700 or Core i7-12700 for this configuration."
+   ]
+  },
+  {
+   "id": "1eeb63c4dd",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "sfuGTWNxx9NSAVmjjziZYK",
+   "url": "https://www.tomshardware.com/pc-components/ssds/with-flash-prices-dropping-ssds-are-primed-to-get-cheaper-steep-declines-in-spot-pricing-are-set-to-collide-with-more-capacity-coming-online",
+   "title": "With flash prices dropping, SSDs are primed to get cheaper — steep declines in spot pricing are set to collide with more capacity coming online",
+   "summary": "Flash memory made headlines again this week, as one report suggests a 20% drop in spot prices for TLC 512Gb wafers and a larger downward trend in spot prices over the course of the month. We analyze the current state of the market, and where it might be headed.",
+   "categories": [
+    "SSDs",
+    "PC Components",
+    "Storage"
+   ],
+   "published_at": "2026-12-11T12:00:00Z",
+   "body": [
+    "It looks like 2028 is when we’ll see more flash and (hopefully) cheaper SSDs.",
+    "There are plenty of conventional timelines in the flash and DRAM supply chain for estimating the cyclical boom-or-bust nature of the business, but these aren’t conventional circumstances. Storage and memory are several times more expensive today than they were 18 months ago. So, instead of relying on those timelines, we’re going to look at incoming supply, as well as what analysts are saying about the market, to try and establish a timeline.",
+    "An analysis of the flash market needs to carry a disclaimer that there’s extreme volatility in many areas. Major shake-ups in U.S. politics could shift AI buildout plans; the controversy at the heart of the AI industry is still unresolved, and given the full-stack approach of AI buildouts, one loose screw could have a significant ripple effect.",
+    "When looking at flash prices, we’re mainly looking at three different markets: spot, contract, and retail. The spot market is the volatile, day-to-day value of a particular chip. The contract market is dictated by what buyers pay companies like Micron and SK hynix, usually with a range of pricing for a set period of time, avoiding the volatility of the spot market. And finally, there’s retail, where customers buy the final products. That could be an enterprise buying enterprise SSDs, mind you, but we’re naturally more concerned with consumer SSDs here."
+   ]
+  },
+  {
+   "id": "a7f635c1fd",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "SjxePqiCXcrbn5hXohDyyU",
+   "url": "https://www.tomshardware.com/peripherals/controllers-gamepads/save-20-percent-on-this-gamesir-super-nova-wireless-controller-for-your-pc-and-switch-2-now-under-usd40-limited-time-deal-nets-you-a-gamepad-with-hall-effect-sticks-charging-dock-and-a-customizable-layout",
+   "title": "Save 20% on this GameSir Super Nova wireless controller for your PC and Switch 2, now under $40",
+   "summary": "Save 20% on this feature-packed GameSir wireless gaming controller, now just $39.99.",
+   "categories": [
+    "Controllers and Gamepads",
+    "Peripherals"
+   ],
+   "published_at": "2026-12-11T11:40:58Z",
+   "body": [
+    "You can find plenty of cheap, no-brand controllers for under $40, but specs-wise, they'll be tricky to match the performance you'll see with a controller like this one. For the price, you're getting Hall Effect sticks and triggers, as well as three different ways to connect to your PC, laptop, or mobile device, as well as a charging dock to help keep it powered. It comes with an Xbox-style layout design, although it unfortunately isn't compatible with the Xbox itself. That said, it'll work straight out of the box with your PC, and it even has iOS, Android, and Nintendo Switch and Switch 2 support.",
+    "There is a range of different colors, too, with blue, black and white, green and pink colorways all on sale right now for the same price.",
+    "The GameSir Super Nova wireless controller is compatible for use with PC, Nintendo Switch, iOS, and Android devices. Its mix of Hall Effect thumbsticks and triggers means accurate control while eliminating stick-drift buildup. The Super Nova controller features subtle RGB lighting, swappable ABXY buttons, a detachable faceplate, a 1000mAh battery, and a charging dock."
+   ]
+  },
+  {
+   "id": "d0bb47fcad",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/steamos-3-9-8-stable-update-improves-frame-pacing-and-fixes-fps-limiter-issues",
+   "url": "https://videocardz.com/newz/steamos-3-9-8-stable-update-improves-frame-pacing-and-fixes-fps-limiter-issues",
+   "title": "SteamOS 3.9.8 stable update improves frame pacing and fixes FPS limiter issues",
+   "summary": "Valve improves gaming performance with and without VRR Valve has released SteamOS 3.9.8 to the stable channel. The update focuses on frame pacing, display compatibility and gaming stability. It includes...",
+   "categories": [],
+   "published_at": "2026-12-11T11:40:48Z",
+   "body": [
+    "Valve has released SteamOS 3.9.8 to the stable channel. The update focuses on frame pacing, display compatibility and gaming stability. It includes several changes that we previously covered with the release of SteamOS 3.9.6 Beta.",
+    "Valve has improved frame timing when using the built-in FPS limiter on displays with and without variable refresh rate (VRR) support. The company has addressed an issue where a game capped at 30 FPS could drop to 24 FPS when using a 60 FPS system limit on a 120 Hz display.",
+    "The update also reduces rendering interruptions caused by slow CPU wakeups from deep idle states on fixed-refresh-rate displays. These changes should result in more consistent frame delivery without requiring users to increase their FPS limits.",
+    "SteamOS 3.9.8 fixes an issue that prevented games from reaching the refresh rate of displays operating at 240 Hz or higher. Valve has also addressed a green screen issue affecting Steam Remote Play on NVIDIA GPUs and incorrect SDR color saturation when using HDR10 output on displays without wide color gamut support.",
+    "Other changes include fixes for game freezes during extended gaming sessions, rendering corruption, Steam Deck backlight adjustments and compatibility with GameMode and other LD_PRELOAD libraries under Gamescope."
+   ]
+  },
+  {
+   "id": "2399f53cb3",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "RqEBJiSngPGysFbw7Kk7Ne",
+   "url": "https://www.tomshardware.com/pc-components/ddr5/testing-memory-speeds-on-the-ryzen-9-9900x-and-ryzen-7-9800x3d-from-jedec-to-8000-mt-s-is-buying-faster-ram-worth-it",
+   "title": "Testing memory speeds on the Ryzen 9 9900X and Ryzen 7 9800X3D – from JEDEC to 8000 MT/s, is buying faster RAM worth it?",
+   "summary": "We test DDR5-4800 to 8000 MT/s on the Ryzen 9 9900X and Ryzen 7 9800X3D to see where faster memory pays off, where it doesn't, and whether spending extra is worth the expense.",
+   "categories": [
+    "DDR5",
+    "PC Components",
+    "RAM",
+    "DRAM"
+   ],
+   "published_at": "2026-12-11T11:30:00Z",
+   "body": [
+    "We’ll compare the Ryzen 9 9900X, a 12c/24t processor with a more conventional cache, which means it depends more on how quickly data can be fetched from system memory since the cache size is smaller. The Ryzen 7 9800X3D takes a different approach, with its stacked 3D V-cache keeping much more data closer to the cores. This means the CPU reaches out to the slower system RAM less frequently. In theory, that should make it less sensitive to memory speeds, and brings up the question of whether or not buying premium RAM is worth it for an X3D chip, but the effect depends on the workload.",
+    "The intent of this article is to compare how each processor behaves across four different memory configurations. We'll test everything from the JEDEC-specified DDR5-4800 to a speedy DDR5-8000 for the desktop processor, and up to 7200 MT/s for the X3D, since our specific motherboard and CPU combination couldn’t handle DDR5-8000 or 7600 kits, alongside the common 6000 MT/s sweet spot. We’ll run these tests against our comprehensive AMD motherboard testing suite, which covers productivity benchmarks, encoding, photo/video editing, and a handful of games, to see where faster memory pays off, where it doesn’t, and what that means for buying memory today on the AM5 platform with single-CCD 3D V-cache processors."
+   ]
+  },
+  {
+   "id": "7bdc0a3bd7",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "BxLD7HG9dysYjk2UyCYonU",
+   "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd1-500-on-this-rtx-5090-gaming-pc-with-a-9800x3d-just-14-percent-more-than-the-gpus-standalone-cost-liquid-cooled-skytech-machine-ships-with-32gb-ddr5-and-a-2tb-ssd",
+   "title": "Save $1,500 on this RTX 5090 gaming PC with a 9800X3D, just 14% more than the GPU’s standalone cost",
+   "summary": "You can save $1,500 on this Skytech gaming PC with an RTX 5090 and 9800X3D, along with 32GB of DDR5 RAM and a 2TB SSD, now priced at just $8,099.99.",
+   "categories": [
+    "Gaming PCs",
+    "Desktops"
+   ],
+   "published_at": "2026-12-11T11:04:16Z",
+   "body": [
+    "You're getting one of the best spec'd machines for gaming that you can buy right now, and at a cost that is just 14% more than the GPU's current standalone cost. Yes, unfortunately, the cost of the latest Nvidia GPUs has skyrocketed over the last year, and that's had an impact on rigs like this. That said, the $1,500 discount here takes some of the sting away, and you'd find it almost impossible to price up matching parts to build a similar spec yourself for this price, making it a very good deal given the current market conditions.",
+    "Picking this Skytech machine means getting you a 4K gaming PC that can do it all. The almost-unbeatable combination of the RTX 5090 and 9800X3D means it'll handle any game you want to play, with the best graphics presets, and leading performance for years into the future.",
+    "A seriously powerful 4K gaming PC, fitted with an Nvidia GeForce RTX 5090, AMD Ryzen 7 9800X3D, 32GB DDR5-6000 RAM and a 2TB Gen 4 SSD.",
+    "While the entire spec sheet on this machine is formidable, you will struggle to find a better combo than the potent duo of the Nvidia GeForce RTX 5090 and AMD Ryzen 7 9800X3D. As our 9800X3D review makes clear, this eight-core, 16-thread Zen 5 CPU is a powerhouse for gamers, and you can thank AMD's second-generation 3D V-Cache technology for that."
+   ]
+  },
+  {
+   "id": "c97e33a8d8",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/msi-launches-geforce-rtx-5070-doctor-doom-edition-with-bundled-marvel-action-figure",
+   "url": "https://videocardz.com/newz/msi-launches-geforce-rtx-5070-doctor-doom-edition-with-bundled-marvel-action-figure",
+   "title": "MSI launches GeForce RTX 5070 Doctor Doom Edition with bundled Marvel action figure",
+   "summary": "MSI gives its RTX 5070 VENTUS a Marvel makeover MSI has announced another special edition graphics card, this time in collaboration with Marvel. The GeForce RTX 5070 12G DOCTOR DOOM...",
+   "categories": [],
+   "published_at": "2026-12-11T10:40:01Z",
+   "body": [
+    "MSI has announced another special edition graphics card, this time in collaboration with Marvel. The GeForce RTX 5070 12G DOCTOR DOOM EDITION OC is based on the VENTUS 2X series and features a design inspired by Doctor Doom from the upcoming Avengers: Doomsday movie.",
+    "The card features a two-tone dark cooler shroud with green fan blades. MSI has replaced its standard fan hub stickers with embossed Avengers and Doctor Doom logos. The metal backplate features custom character artwork and a metallic green finish.",
+    "MSI is also bundling a 12 cm fully articulated Doctor Doom action figure with each graphics card. The figure is included in the retail package rather than offered through a separate redemption program.",
+    "The card features a GB205 GPU with 6,144 CUDA cores and 12GB of GDDR7 memory across a 192-bit memory bus. The standard RTX 5070 VENTUS 2X OC has a boost clock of 2542 MHz and a 250W power rating. MSI has yet to confirm whether the Doctor Doom Edition uses the same clock speeds.",
+    "This is not the first time MSI has worked with Disney on custom RTX 50 graphics cards. The company previously introduced a Toy Story-themed RTX 5070 featuring Buzz Lightyear. MSI also released an RTX 5070 Ti Frieren Edition with a bundled blanket earlier this year."
+   ]
+  },
+  {
+   "id": "917c19a16d",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/discord-rolls-out-rust-based-client-with-lower-ram-and-cpu-usage",
+   "url": "https://videocardz.com/newz/discord-rolls-out-rust-based-client-with-lower-ram-and-cpu-usage",
+   "title": "Discord rolls out Rust-based client with lower RAM and CPU usage",
+   "summary": "Discord begins rollout of its rebuilt client Discord has started rolling out Phoenix, a new version of its desktop and mobile application rebuilt in Rust. The company is offering early...",
+   "categories": [],
+   "published_at": "2026-12-11T09:48:55Z",
+   "body": [
+    "Discord has started rolling out Phoenix, a new version of its desktop and mobile application rebuilt in Rust. The company is offering early access to Nitro subscribers before making the new client available to all users as a free update.",
+    "Project Phoenix replaces Electron on desktop and React Native on mobile. The desktop client uses the GPU-accelerated GPUI framework developed for the Zed code editor. The mobile versions retain native interfaces while sharing Rust code with the desktop application.",
+    "Discord Phoenix is rolling out NOW to Nitro Early Access. We expect it to reach everyone within a few days",
+    "The new client is designed to reduce RAM and CPU usage and improve application startup times. An early build demonstrated by Discord’s CTO last month used just 290 MB of RAM. Discord has previously been working on a Game Mode to reduce CPU and GPU usage while gaming.",
+    "Early access covers Windows, macOS, Linux, Android and iOS. Nitro Basic subscribers and users accessing Discord through a web browser are not eligible for this testing phase.",
+    "Discord expects all eligible Nitro subscribers to receive access within a few days. The company has already confirmed a bug affecting Go Live on Android, with a fix planned for the next release. There is no confirmed date for the public rollout."
+   ]
+  },
+  {
+   "id": "d03419cf05",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/teamgroup-announces-ddr5-10400-cl46-desktop-memory",
+   "url": "https://videocardz.com/newz/teamgroup-announces-ddr5-10400-cl46-desktop-memory",
+   "title": "TEAMGROUP announces DDR5-10400 CL46 desktop memory",
+   "summary": "TEAMGROUP prepares DDR5-10400 memory, could be first to bring 10,000+ MT/s kits to retail TEAMGROUP has announced a new speed specification for its T-FORCE XTREEM CKD DDR5 desktop memory series....",
+   "categories": [],
+   "published_at": "2026-12-11T09:00:29Z",
+   "body": [
+    "TEAMGROUP has announced a new speed specification for its T-FORCE XTREEM CKD DDR5 desktop memory series. The company is preparing memory rated at 10,400 MT/s with CL46 latency and an operating voltage of 1.45V. This could be among the first consumer DDR5 memory kits to reach retail with a rated speed exceeding 10,000 MT/s.",
+    "The new memory uses the CUDIMM form factor with an integrated Client Clock Driver (CKD). This component improves clock signal integrity at higher data rates. TEAMGROUP retains its 2 mm-thick heat spreader and thermally conductive silicone pads for cooling the memory modules.",
+    "TEAMGROUP already demonstrated DDR5-10666 speeds in December 2024 using its XTREEM CKD DDR5 memory, an Intel Core Ultra 7 265K processor and an ASRock Z890 motherboard. However, the memory released at the time was officially rated at 8,800 MT/s.",
+    "Memory manufacturers have been targeting 10,000 MT/s for more than two years. Back in October 2024, CORSAIR announced VENGEANCE CUDIMM memory capable of reaching DDR5-10000 through an XMP profile. G.SKILL also demonstrated DDR5-10000 speeds with Intel Core Ultra 200S Plus processors earlier this year.",
+    "The timing of the announcement coincides with preparations for Intel’s next-generation Nova Lake-S desktop platform. TEAMGROUP confirms that it has already supplied DDR5-10400 memory samples to major motherboard manufacturers for compatibility testing. However, the company has not confirmed which platforms will support the new specification."
+   ]
+  },
+  {
+   "id": "5e4404e026",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/driver/intel-arc-graphics-32-0-101-9261",
+   "url": "https://videocardz.com/driver/intel-arc-graphics-32-0-101-9261",
+   "title": "(Driver) INTEL Arc Graphics 32.0.101.9261",
+   "summary": "Intel Game On Driver support on Intel Arc B-series, A-series Graphics GPUs and Intel Core Ultra with built-in Intel Arc GPUs for: Path of Exile 2 (DX12) Silver Palace (DX12)",
+   "categories": [],
+   "published_at": "2026-12-11T08:19:33Z",
+   "body": []
+  },
+  {
+   "id": "b323e7d00c",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/unreal-engine-5-9-released-games-can-now-run-directly-in-web-browsers",
+   "url": "https://videocardz.com/newz/unreal-engine-5-9-released-games-can-now-run-directly-in-web-browsers",
+   "title": "Unreal Engine 5.9 released, games can now run directly in web browsers",
+   "summary": "Epic releases Unreal Engine 5.9 with WebGPU browser support, faster Nanite and AI agents Epic Games has released Unreal Engine 5.9, bringing back the web as a target platform for...",
+   "categories": [],
+   "published_at": "2026-12-10T20:26:22Z",
+   "body": [
+    "Epic Games has released Unreal Engine 5.9, bringing back the web as a target platform for game developers. The update introduces browser support through WebAssembly and WebGPU, allowing games to run without requiring a separate installation. The feature is currently experimental and requires a source build of the engine and a C++ project.",
+    "The web implementation uses Unreal Engine’s mobile renderer, with Epic recommending Chrome for the best experience. This means developers can now distribute Unreal Engine 5 projects through web browsers without relying on third-party implementations or cloud streaming.",
+    "Epic has improved Nanite performance by separating simple and complex geometry culling operations. Developers do not need to modify existing assets to benefit from the changes. Nanite ray tracing also now supports multiple views.",
+    "Unreal Engine 5.9 introduces experimental GPU-accelerated Dynamic Wind simulation, allowing vegetation to react to explosions, wind and other environmental forces. The engine also supports Gaussian Splats, enabling developers to import captured 3D environments in PLY and SPZ formats.",
+    "The update expands AI-assisted development through Unreal MCP and Unreal Assistant. Developers can now use Claude Code, OpenAI Codex, Cursor or OpenCode directly within the editor. AI agents can modify Blueprints, build levels, debug gameplay and profile performance."
+   ]
+  },
+  {
+   "id": "9a10595fab",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/maxsun-teases-z990-icraft-vertex-motherboard-with-usb-80gbps-support",
+   "url": "https://videocardz.com/newz/maxsun-teases-z990-icraft-vertex-motherboard-with-usb-80gbps-support",
+   "title": "MAXSUN teases Z990 iCraft VERTEX motherboard with USB 80Gbps support",
+   "summary": "MAXSUN prepares a high-end motherboard for Intel Nova Lake-S MAXSUN is teasing another motherboard based on Intel's upcoming Z990 chipset. This time, the company is showing its iCraft Z990 VERTEX,...",
+   "categories": [],
+   "published_at": "2026-12-10T17:15:52Z",
+   "body": [
+    "MAXSUN is teasing another motherboard based on Intel’s upcoming Z990 chipset. This time, the company is showing its iCraft Z990 VERTEX, a model from its high-end motherboard series.",
+    "This follows last week’s Terminator Z990 motherboard teaser. While the Terminator series targets more affordable PC builds, the VERTEX series has traditionally focused on CPU and memory overclocking.",
+    "One of the features teased for the Z990 VERTEX is USB 80Gbps connectivity. This doubles the bandwidth of the two USB4 40Gbps ports available on the existing Z890 VERTEX motherboard. The 80 Gbps transfer rate is part of the USB4 Version 2.0 specification, although this alone does not confirm Thunderbolt 5 certification.",
+    "The existing Z890 VERTEX features two DDR5 memory slots, an onboard display and PCIe 5.0 connectivity. It remains to be seen how many of these features MAXSUN will carry over to its LGA-1954 successor.",
+    "MAXSUN and Colorful are among the Chinese motherboard manufacturers preparing new products for Intel’s Core Ultra Series 4 desktop processors. More details on the Z990 platform are expected at CES 2027 next month.",
+    "Add to favorites Find us on Google SearchSources: MAXSUN Z890 VERTEX specifications USB-IF"
+   ]
+  },
+  {
+   "id": "eeeb536176",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "Lzb64HLXKfUQU5CDzTdWym",
+   "url": "https://www.tomshardware.com/pc-components/pc-cases/fractal-design-torrent-2-mid-tower-case-review",
+   "title": "Fractal Design Torrent 2 mid-tower case review: Larger fans, rear-connect support, and high airflow for air cooling",
+   "summary": "The Fractal Torrent 2 mid-tower builds on its air-cooling strengths, with larger pre-installed 200mm front fans and integrated airflow guides, making it an excellent option for air-cooled builds.",
+   "categories": [
+    "PC Cases",
+    "PC Components"
+   ],
+   "published_at": "2026-12-10T16:30:13Z",
+   "body": [
+    "Fractal’s Torrent 2 mid-tower chassis is an excellent option for a quiet air-cooled system with good airflow and a modern looks. The massive 200mm Momentum 20 fans move a lot of air relatively quietly. At a base price of $159, it’s not a bad deal. But some models climb as high as $239.",
+    "Fractal Design’s Torrent family has always been known for its air-cooling philosophy. The original Torrent and Torrent Compact offer an open front grille and large fans to move air behind it. The new Torrent 2 builds on that design philosophy, adding larger pre-installed 200mm front fans, along with exterior changes and integrated airflow guides inside to create a focused airflow channel, which should make the Torrent 2 an excellent option for air-cooled builds.",
+    "The Torrent 2 comes in six different flavors: Ambience White, Ambience Pro RGB White, Solid Black, Black TG, Ambience Black, and Ambience Pro RGB Black. We have the Ambience Pro RGB Black in the lab. The Torrent 2 supports Mini-ITX to E-ATX motherboards, fits two radiators (though, curiously, one hangs in the middle of the case), and offers plenty of room for all components, including large graphics cards, tall air coolers, and massive power supplies."
+   ]
+  },
+  {
+   "id": "0c36e314a2",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/next-gen-3dmark-will-have-a-lighter-version-because-high-end-pcs-are-harder-to-buy",
+   "url": "https://videocardz.com/newz/next-gen-3dmark-will-have-a-lighter-version-because-high-end-pcs-are-harder-to-buy",
+   "title": "Next-gen 3DMark will have a lighter version because high-end PCs are harder to buy",
+   "summary": "New 3DMark benchmark will get a less demanding 1440p version UL Solutions has confirmed that its upcoming 3DMark GPU benchmark will be released in two versions. The company connects this...",
+   "categories": [],
+   "published_at": "2026-12-10T16:11:25Z",
+   "body": [
+    "UL Solutions has confirmed that its upcoming 3DMark GPU benchmark will be released in two versions. The company connects this decision to the current difficulties in obtaining high-end PC gaming hardware. UL admits that even its own employees have encountered problems upgrading their personal gaming PCs.",
+    "The flagship benchmark is designed for the fastest gaming hardware currently available. It aims to replicate the GPU workloads of the most demanding PC games expected to arrive over the next few years. However, UL has decided to develop a second benchmark to make its new graphics test accessible to more users.",
+    "The lighter version will use the same underlying 3DMark engine and rendering technologies as the flagship test. It will retain extensive use of path tracing but will feature adjusted visuals and a lower rendering resolution of 2560 × 1440. UL stresses that the changes will not come at the expense of supported rendering features.",
+    "As we reported in June, the upcoming flagship 3DMark benchmark will feature native 4K rendering, AI upscaling and Frame Generation tests. UL later confirmed fully path-traced lighting and shared screenshots of the new benchmark."
+   ]
+  },
+  {
+   "id": "b6e2aad646",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "nKMVxStFmdxMDrdHR9NLeE",
+   "url": "https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review",
+   "title": "Samsung Portable SSD P7 1TB review: A bursty, good first impression",
+   "summary": "Samsung’s Portable SSD P7 impresses in bursty tests and tasks, with speeds near 4,000 MB/s and a lower price than its P9 sibling. But professional users or those who just want sustained speeds may want to look elsewhere.",
+   "categories": [
+    "External SSDs",
+    "PC Components",
+    "Storage",
+    "SSDs"
+   ],
+   "published_at": "2026-12-10T16:00:00Z",
+   "body": [
+    "Samsung’s 7, a mainstream USB4 drive, is good for basic, bursty tasks and game storage where its performance in short-duration benchmarks sticks close to its pricier P9 sibling. But it disappoints on sustained writes, and above the 1TB capacity we tested, alternatives start to look more appealing due to pricing.",
+    "Fresh on the heels of its higher-end Portable SSD P9 USB4 drive, the company sent us the stepped-down model P7. It’s still USB4, sporting very similar sequential speed specs, as well as a shell that looks and feels surprisingly similar.",
+    "The P7 is, of course, cheaper than the P9, at $269 for the 1TB model we tested and $549 for the 2TB version. Higher-capacity options are promised, but they don’t seem to be for sale yet as of this writing.",
+    "So with similar speed ratings, the same interface (and the same premium sleeved cable) and a case that feels just as nice, is the cheaper P7 the smarter option than the company’s flagship external SSD and a shoo-in for a spot on our Best External SSD list? Well, that depends on what your workloads are like, because the major differences largely come down to sustained write speeds, as we’ll see below in testing."
+   ]
+  },
+  {
+   "id": "73ca71f0c4",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "5k2n64XTiu8KHa5vRjkT3S",
+   "url": "https://www.tomshardware.com/monitors/gaming-monitors/asrock-adds-34-inch-400hz-dual-mode-and-two-27-inch-240hz-qhd-monitors-to-phantom-gaming-lineup-1440p-offerings-promise-esports-performance",
+   "title": "ASRock adds 34-inch 400Hz dual-mode and two 27-inch 240Hz QHD monitors to Phantom Gaming lineup",
+   "summary": "ASRock’s headlining monitor is the 400Hz, dual-mode Phantom Gaming PG34QSR",
+   "categories": [
+    "Gaming Monitors",
+    "Monitors"
+   ],
+   "published_at": "2026-12-10T15:30:00Z",
+   "body": [
+    "First up to bat is the PG34QSR, which features a 34-inch VA panel and a 1500R curve. At its native WQHD (3440 x 1440) resolution, the PG34QSR can operate at up to 200 Hz. However, if you step down to WHD (1720 × 720) resolution, you can enjoy up to a 400 Hz refresh rate. WHD at 34 inches isn't likely to be an optimum resolution for pixel peepers, but for eSports gamers who want a larger display capable of higher refresh rates, it might be a fair compromise.",
+    "ASRock is quoting a 1ms gray-to-gray (GtG) response time, 4,000:1 contrast ratio, and typical brightness of 450 nits. The monitor has an anti-glare coating to reduce reflections and supports AMD FreeSync Premium. As for connectivity, you'll find two HDMI 2.1 ports, one DisplayPort 1.4 port, and a 3.5 mm headphone jack. There's even a pair of 2-watt speakers as a value-add for gamers. Finally, the PG34QSR is adjustable for tilt, swivel, pivot, and height.",
+    "Moving on to the two smaller monitors announced, we have the PG27QSH and PG27QSL. Both are 27-inch QHD IPS monitors with a native refresh rate of 240 Hz. At the core, these two panels feature identical specifications, with a 1 ms GtG response time, 350 nits typical brightness, 1,000:1 contrast ratio, and FreeSync Premium support. Both monitors even include the same number of ports (two HDMI 2.1, one DisplayPort 1.4, one 3.5 mm headphone jack) and two 2-watt speakers."
+   ]
+  },
+  {
+   "id": "aca61de508",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/hp-announces-z2-mini-g3a-with-amd-ryzen-ai-max-pro-495-and-up-to-192gb-ram",
+   "url": "https://videocardz.com/newz/hp-announces-z2-mini-g3a-with-amd-ryzen-ai-max-pro-495-and-up-to-192gb-ram",
+   "title": "HP announces Z2 Mini G3a with AMD Ryzen AI Max+ PRO 495 and up to 192GB RAM",
+   "summary": "HP upgrades its mini workstation with AMD Gorgon Halo HP has announced its Z2 Mini G3a workstation at the HP Amplify Conference. The new system features AMD Ryzen AI Max...",
+   "categories": [],
+   "published_at": "2026-12-10T15:08:21Z",
+   "body": [
+    "HP has announced its Z2 Mini G3a workstation at the HP Amplify Conference. The new system features AMD Ryzen AI Max PRO 400 series processors, codenamed Gorgon Halo, and supports up to 192GB of unified memory. HP is targeting professional 3D rendering and local AI workloads with its new 2.87-liter mini-PC.",
+    "We first reported on HP’s system featuring the Ryzen AI Max+ PRO 495 and 192GB of memory in May, before AMD officially announced the processor. The flagship Gorgon Halo APU features 16 Zen 5 cores and 32 threads with a boost clock of up to 5.2 GHz. It also features Radeon 8065S integrated graphics with 40 RDNA 3.5 Compute Units clocked at up to 3.0 GHz.",
+    "The main upgrade over Strix Halo is the 50% increase in maximum memory capacity, from 128GB to 192GB. Up to 160GB can be allocated to the integrated GPU for workloads such as local large language models. Interestingly, HP confirms that its 128GB and 192GB configurations operate at up to 8000 MT/s, while lower-capacity configurations support speeds of up to 8533 MT/s.",
+    "The Z2 Mini G3a features two PCIe 4.0 x4 M.2 2280 slots for storage. Connectivity includes two Thunderbolt 4 ports, two Mini DisplayPort 2.1 outputs, 2.5GbE networking, Wi-Fi 7 and Bluetooth 6.0. The system also supports optional 10GbE networking and features an integrated power supply."
+   ]
+  },
+  {
+   "id": "ba72c1b1f0",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "EGJeRzfWB6Y27vjYxUKyMb",
+   "url": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+   "title": "HP confirms next-gen AMD Zen 6 mobile processors will arrive by summer next year",
+   "summary": "HP confirmed its EliteBook G3a will launch with a next-gen AMD CPU in the summer, finally putting a timeline for AMD's highly-anticipated Zen 6 rollout.",
+   "categories": [
+    "CPUs",
+    "PC Components"
+   ],
+   "published_at": "2026-12-10T15:02:43Z",
+   "body": [
+    "AMD first revealed its Zen 6 microarchitecture with EPYC Venice data center CPUs, which are rolling out to enterprise customers now. On the consumer front, crickets. Despite formerly unveiling Zen 6 in June, and teasing the architecture for even longer, AMD has made no mention of its plans for consumer Zen 6 CPUs, neither on desktop nor mobile. The timeline has been all the more confusing given the data center-first approach AMD has taken this year, breaking with the traditional way it releases CPUs in the Ryzen era.",
+    "Under normal circumstances, we usually see a new AMD microarchitecture show up for desktop every two years in the fall, at least going back to Zen 3 CPUs. Given the surge of AI demand and AMD's rapidly expanding enterprise business, that timeline has changed, creating a wave of speculation around when AMD plans to release its next-gen CPUs.",
+    "Now, at the very least, we know that Medusa Point mobile chips will be available by summer of next year. It's possible HP is late to the game here, and Zen 6 mobile CPUs will launch sooner. However, the device in question is HP's EliteBook X G3a, its flagship business laptop, which is usually one of HP's vehicles for delivering the latest silicon to customers. In other words, this device is certainly on the list of laptops where we first expect to see Zen 6 CPUs."
+   ]
+  },
+  {
+   "id": "3aecc540f6",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "6cM9tYFV4f9bo89gbReryR",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
+   "title": "$107 million lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI",
+   "summary": "Music publishers sued Anthropic after they discovered that their musical works were pirated among the millions of books Anthropic downloaded from LibGen and PiLiMi.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-10T14:20:44Z",
+   "body": [
+    "Anthropic gets hit with another lawsuit from music publishers from information revealed in a previous copyright lawsuit.",
+    "Universal Music Publishing Group, Concord, and ABKCO have filed a third amended complaint against Anthropic, its CEO Dario Amodei, and co-founder Benjamin Mann over the responses in a previous copyright lawsuit filed by authors Andrea Bartz, Charles Graeber, and Kirk Wallace Johnson. In Bartz et al. v. Anthropic PBC, Dario Amodei and Benjamin Mann admitted they approved torrenting books from LibGen and PiLiMi, along with purchasing a mass of books to destructively scan and “store forever.” Not only that, the Bartz case revealed that Mann personally operated BitTorrent to download approximately five million pirated books from LibGen in June of 2021 for Anthropic.",
+    "A May court filing revealed that “Anthropic’s own Archive Team had deemed LibGen to constitute a ‘blatant violation of copyright.’” Despite this, internal messages showed Amodei and Mann eventually agreed that the company would source books from PiLiMi and LibGen. Furthermore, in OpenAI’s 2020 paper on its GPT-3 model, it named two training datasets “Books1” and “Books 2”, but internally, they were referred to as “LibGen1” and “LibGen2,” concealing the illegal source."
+   ]
+  },
+  {
+   "id": "0a50ae81ed",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/amd-b850i-night-devil-motherboard-brings-oculink-to-budget-am5-builds",
+   "url": "https://videocardz.com/newz/amd-b850i-night-devil-motherboard-brings-oculink-to-budget-am5-builds",
+   "title": "AMD B850I NIGHT DEVIL motherboard brings OCuLink to budget AM5 builds",
+   "summary": "JGINYUE launches B850I NIGHT DEVIL WIFI Mini-ITX motherboard with three M.2 slots and OCuLink JGINYUE has introduced the B850I NIGHT DEVIL WIFI motherboard for AMD Ryzen 7000, 8000 and 9000...",
+   "categories": [],
+   "published_at": "2026-12-10T14:19:22Z",
+   "body": [
+    "JGINYUE has introduced the B850I NIGHT DEVIL WIFI motherboard for AMD Ryzen 7000, 8000 and 9000 series processors. The new model shares its specifications with the B850I SNOW DREAM WIFI motherboard we covered in June. This time, the company has opted for a black and red color scheme instead of white.",
+    "The motherboard features an 8+2+1-phase power design and two DDR5 memory slots supporting up to 96GB of memory. JGINYUE lists support for DDR5-8000+ memory through overclocking. The board also retains a full-size PCIe 5.0 x16 slot.",
+    "Despite its Mini-ITX form factor, the motherboard accommodates three M.2 SSDs. One front-mounted slot supports PCIe 5.0 x4, while two slots on the rear of the PCB support PCIe 4.0 x4. There are also two SATA III ports.",
+    "The board retains its native OCuLink connector, a feature rarely found on consumer desktop motherboards. However, the port connects to the B850 chipset through PCIe 3.0 x4, providing half the theoretical bandwidth of a PCIe 4.0 x4 OCuLink connection commonly used by external GPU docks.",
+    "Networking includes a Realtek RTL8125BG 2.5GbE controller and a MediaTek MT7902 wireless module. Rear connectivity includes HDMI, DisplayPort, USB Type-A and Type-C ports, as well as S/PDIF audio output."
+   ]
+  },
+  {
+   "id": "4f88e27e22",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "XvBwUm6xo7vGe3J4JYKqcP",
+   "url": "https://www.tomshardware.com/3d-printing/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform-modular-design-can-be-built-overnight-made-up-of-just-two-parts",
+   "title": "Japanese rail company reveals 3D-printed earthquake-resistant railway platform",
+   "summary": "A group of Japanese companies have developed what they claim to be the world’s first 3D printed railway platform.",
+   "categories": [
+    "3D Printing"
+   ],
+   "published_at": "2026-12-10T13:53:31Z",
+   "body": [
+    "Developers say it is possible to set up a railway platform overnight using this modular process.",
+    "According to the PR, the image of the 3D-printed platform you see is just a render for now, but it clearly shows the modular structure for the rapid building of train platforms of various sizes. JR West says this development builds on the construction of the station we mentioned in the intro, so the scope of 3D printing for rail infrastructure has now expanded, with full-scale testing planned for some time in the future.",
+    "To realize this design, a construction 3D printer is used to create just two simple parts which can be laid out and connected for modular platform expansion. Supporting ‘Parts A’ in the diagram are like an extruded, underlined V, while ‘Parts B’ look like simple but sturdy flagstones built to match the dimensions of the supports. These shapes are designed to withstand the forces applied when passengers get on and off trains, as well as earthquakes, says the PR document.",
+    "Other features of the design make it easy for engineers to inspect and maintain the platform. Moreover, there is ample space for pipes, cables, and other equipment to run underneath."
+   ]
+  },
+  {
+   "id": "0c7995fefb",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/hp-announces-elitebook-x-g3i-with-intel-core-ultra-series-4-and-elitebook-x-g3a-with-amd-zen-6",
+   "url": "https://videocardz.com/newz/hp-announces-elitebook-x-g3i-with-intel-core-ultra-series-4-and-elitebook-x-g3a-with-amd-zen-6",
+   "title": "HP announces EliteBook X G3i with Intel Core Ultra Series 4 and EliteBook X G3a with AMD Zen 6",
+   "summary": "HP officially announces its first Core Ultra Series 4 laptops HP has announced its next-generation EliteBook X G3i and EliteBook X Flip G3i laptops at the HP Amplify conference in...",
+   "categories": [],
+   "published_at": "2026-12-10T13:10:10Z",
+   "body": [
+    "HP has announced its next-generation EliteBook X G3i and EliteBook X Flip G3i laptops at the HP Amplify conference in Seattle. The company explicitly confirms in its press release that both systems feature Intel Core Ultra Series 4 processors, also known as Nova Lake. HP is announcing these systems ahead of Intel’s CES 2027 presentation.",
+    "This is not the first time we have heard about the EliteBook X G3i. Back in September, we reported on this laptop appearing in the SiSoftware benchmark database with an unidentified 20-core Intel processor. HP has now confirmed the processor family, although specific CPU models and core configurations have yet to be announced.",
+    "Balance performance and mobility: Configurations include up to 70 TOPS NPU performance,6, 9 14-inch 3K OLED and QHD Sure View display options, optional HP Go connectivity, and clamshell and flip designs.",
+    "According to HP, the new laptops will feature Core Ultra 5 and Ultra 7 processors with up to 70 TOPS of dedicated NPU performance. This represents a 40% increase in peak NPU throughput compared to Panther Lake, which offers up to 50 TOPS. Earlier this week, leaked Lenovo ThinkBook marketing materials referenced over 60 TOPS of AI performance without specifying the processing unit."
+   ]
+  },
+  {
+   "id": "5aa2c0cc9d",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "Nqbn56dNiBEkTSxew7TGwm",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+   "title": "SpaceX wins 7-2 zoning vote for $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition",
+   "summary": "A zoning commission in Arizona has given SpaceX approval to use land to build a new six-gigawatt AI data center, despite huge public opposition to the move in a near-10 hour public meeting.",
+   "categories": [
+    "Data Centers",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-10T12:35:47Z",
+   "body": [
+    "The hearing saw residents strongly complain for several hours about the potential impact on the environment and local resources, including water usage and the huge power demands, with commissioners questioning how SpaceX intended to overcome the issues. Concerns about how the build process would affect local wildlife were also raised, especially sandhill cranes, with the proposed location near a local wintering spot for the long-legged birds.",
+    "SpaceX executive Riley Trettel, who attended the meeting as the company’s lead for energy and data center development, spoke in defence of the company and promised to invest $3.6 billion. The funds would be used to upgrade local infrastructure, with new electricity substations and transmission lines, as well as battery storage for excess electricity, to help alleviate some of the concerns. “We care about the communities we live and work in… we plan to be here for generations,” according to Trettel.",
+    "Colossus 3 will be the third of a series of SpaceX data centers in the region, assuming it receives the necessary permits and final approval to begin building it; the company hopes to finish construction by the end of 2028. Colossus 1, which was built in 2024 in South Mephsis with over 200,000 GPUs at its disposal, has been used to train Grok, SpaceX’s AI model, and is now rented out to Anthropic. Colossus 2, meanwhile, came online in 2026 to expand the operation further, with Colossus 3 providing a further boost to the company’s compute power."
+   ]
+  },
+  {
+   "id": "425a3335c0",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/nvidia-cuts-jensen-huangs-salary-to-1",
+   "url": "https://videocardz.com/newz/nvidia-cuts-jensen-huangs-salary-to-1",
+   "title": "NVIDIA cuts Jensen Huang’s salary to $1",
+   "summary": "NVIDIA gives Jensen Huang a 99.99993% pay cut NVIDIA has finally published its long-awaited 10-Q quarterly filing, which investors have been waiting for since November. Alongside the quarterly report, the...",
+   "categories": [],
+   "published_at": "2026-12-10T12:06:03Z",
+   "body": [
+    "NVIDIA has finally published its long-awaited 10-Q quarterly filing, which investors have been waiting for since November. Alongside the quarterly report, the company published a separate filing revealing how much Jensen Huang will earn following his return as CEO. As it turns out, NVIDIA will now pay him just one dollar a year.",
+    "As we reported last month, NVIDIA reinstated Jensen Huang as CEO just 11 days after his resignation. Huang has now agreed to reduce his annual base salary to $1 through fiscal 2028. He will not receive cash bonuses during this period or new stock awards under the annual compensation process in March 2027.",
+    "NVIDIA also confirmed that Huang forfeited unvested stock awards worth up to $189 million when he resigned in November.",
+    "After Mr. Huang’s reinstatement as the Company’s President and Chief Executive Officer, the Committee determined, and Mr. Huang agreed, to reduce his annual base salary to $1 (after deductions for amounts necessary to cover employee benefit contributions), and that he will not participate in any cash incentive plan, through the end of the Company’s fiscal year 2028, or Fiscal 2028, nor receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027."
+   ]
+  },
+  {
+   "id": "d70b8589ab",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "jeHXyrGy9fqeQDwRAWzpnC",
+   "url": "https://www.tomshardware.com/desktops/pc-building/thrifty-homelabber-spends-just-usd385-on-a-massive-25tb-home-server-after-trawling-through-ebay-and-local-markets-for-two-years-system-offers-hybrid-storage-of-20tb-hdd-5tb-ssds-for-media-server-backups-and-games",
+   "title": "Homelabber sources dream 25TB home server for less than $385 by scouring eBay and local markets for two years",
+   "summary": "A Redditor has shared their budget home server setup, which has brought online 25TB mixed SSD/HDD storage for under $385.",
+   "categories": [
+    "PC Building",
+    "Desktops"
+   ],
+   "published_at": "2026-12-10T11:59:00Z",
+   "body": [
+    "Some of the listed second hand components were definitely grabbed at pre-AI-pocalpse prices.",
+    "The builder intends to use their newly commissioned server “for Plex, personal storage, game servers, and a few other things,” so it doesn’t need oodles of RAM, nor more than a modicum of processing power, so associated components didn’t have to be costly. Moreover, they went with a DDR4 system, as this older RAM standard has been significantly cheaper and more plentiful in used markets for some time.",
+    "Below is a full breakdown of the home server components and their purchase costs.",
+    "With a modest 4C/8T CPU, 32GB of RAM, and an entry-level Nvidia T400 GPU (384 CUDA cores, 64-bit 2GB or 4GB GDDR6, and 30W), the beef in this server sandwich is definitely the storage. Any-Story4232 equipped an affordable Inspur LSI SAS3008-I so that they could pick from a range of affordable high-capacity used enterprise SSDs and HDDs. As hinted at in the intro, sadly, the used storage pricing landscape has shifted drastically as of late 2026.",
+    "Luck still plays a part in such deals, however. The user reveals in a reply to the thread that the Kioxia PM6-R 3.84TB SSD seemingly wanted to offload the drive as they “thought it was a regular HDD.”"
+   ]
+  },
+  {
+   "id": "37b4b2792e",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/amd-rdna-5-expands-compute-user-sgpr-capacity-and-on-chip-shared-memory",
+   "url": "https://videocardz.com/newz/amd-rdna-5-expands-compute-user-sgpr-capacity-and-on-chip-shared-memory",
+   "title": "AMD RDNA 5 expands compute user SGPR capacity and on-chip shared memory",
+   "summary": "AMD GFX13 driver patches reveal more architectural changes AMD has merged more GFX13 graphics support into the Mesa 27.0 development branch, revealing new details about the upcoming GPU architecture. As...",
+   "categories": [],
+   "published_at": "2026-12-10T11:34:30Z",
+   "body": [
+    "AMD has merged more GFX13 graphics support into the Mesa 27.0 development branch, revealing new details about the upcoming GPU architecture. As we reported last week, AMD is already preparing RDNA 5 support for Linux 7.5. The latest patches reveal changes to scalar registers, local memory capacity and the GPU cache hierarchy.",
+    "AMD is doubling the number of compute user Scalar General-Purpose Registers (SGPRs) from 16 to 32. Scalar registers hold values shared by all threads within a wavefront, unlike Vector General-Purpose Registers (VGPRs), which store per-thread values. User SGPRs specifically allow the driver to pass data such as buffer addresses, resource descriptors and shader parameters directly into registers when launching a shader.",
+    "The increased register count allows shaders to receive more data directly, potentially reducing memory accesses and associated latency. The expanded user SGPR support also applies to task and ray tracing shaders.",
+    "AMD is also increasing the maximum Local Data Share (LDS) capacity from 64 KB to 96 KB per Compute Unit (CU) and to 192 KB per Workgroup Processor (WGP). This is fast on-chip memory used to share data between threads within a workgroup. The 50% increase could benefit compute workloads that require more shared memory, including ray tracing and machine learning operations."
+   ]
+  },
+  {
+   "id": "41f710ca94",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "37toyYZHyJfgRgik4HqQXX",
+   "url": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-usd396-discount-on-a-1440p-gaming-pc-with-rtx-5060-ti-16gb-and-32gb-ddr5-right-now-20-core-intel-cpu-and-a-1tb-ssd-round-off-powerful-abs-machine-now-usd1-804",
+   "title": "Score a $396 discount on a 1440p gaming PC with RTX 5060 Ti 16GB and 32GB DDR5 right now",
+   "summary": "This ABS Flux II Aqua gaming PC deal unlocks 1440p and 4K gameplay for just $1,804.05. This pre-built comes with a 20-core Intel CPU, an Nvidia GeForce RTX 5060 Ti 16GB, a 1TB SSD, and 32GB of DDR5 RAM, saving you $395.96.",
+   "categories": [
+    "Gaming PCs",
+    "Desktops"
+   ],
+   "published_at": "2026-12-10T11:07:56Z",
+   "body": [
+    "The ABS brand is owned and operated by Newegg itself, so you're getting one of the company's own pre-built machines here. This machine comes with a Newegg-exclusive CPU, too, in the Intel Core Ultra 260K. You can only find this processor in a couple of ABS pre-builts like this one, and it comes with 20 cores and a max boost clock speed of 5.4 GHz.",
+    "The ABS Flux II Aqua gaming PC comes with an Intel CPU, an Nvidia GeForce GeForce RTX 5060 Ti 16GB graphics card, a 1TB NVMe SSD with Gen 4 speeds, and 32GB of DDR5-6000 RAM. This is a 1440p gaming powerhouse with the potential for 4K.",
+    "For gaming, though, the RTX 5060 Ti is what you're going to be caring about. This is one of Nvidia's current mid-tier GPUs and has 4,608 CUDA cores, along with 16GB of GDDR7 VRAM, operating on a 128-bit bus. You don't have to worry about burnt-out power adapters here, as it ships with a single eight-pin PCIe connector: this isn't a huge power-guzzler, so the more reliable PCIe connector is the better option."
+   ]
+  },
+  {
+   "id": "5564e89342",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "PfWDoTjGomvtUbYEQDVCuQ",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-startup-to-focus-on-speed-instead-of-volume",
+   "title": "Rapidus teams up with Nvidia to challenge TSMC — Japan-backed startup to focus on speed instead of volume",
+   "summary": "The foundry wants to use a digital twin in an effort to cut the time needed to bring chips to market.",
+   "categories": [
+    "Semiconductors",
+    "Tech Industry",
+    "Manufacturing"
+   ],
+   "published_at": "2026-12-10T11:00:00Z",
+   "body": [
+    "'Our goal is to make chips faster than anyone else in the world.'",
+    "“Our goal is to make chips faster than anyone else in the world,” Rapidus CEO Atsuyoshi Koike said on stage at the Semicon Japan trade show. “That is what sets us apart.”",
+    "Advanced semiconductor manufacturing relies on multiple cycles of design, manufacture, and testing, as a chipmaker catches errors, improves yield, optimizes parameters, and more during the multi-step process. But instead of relying solely on trial-and-error in the real world, Rapidus wants to move this to a virtual environment in an effort to reduce the time it takes from the initial design to the final production output.",
+    "The company is already building a system that monitors its actual manufacturing operations at its Chitose factory and feeds the information to its virtual version. This should allow artificial intelligence tools to learn from its inputs and outputs and help improve manufacturing conditions using real-world data. The digital twin will also go beyond Rapidus’ operations, with Koike saying that the system will integrate simulation models from equipment manufacturers, materials suppliers, and other industry partners."
+   ]
+  },
+  {
+   "id": "83d40fb5db",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "jP7VJtZjT5neHfXmPvvV7m",
+   "url": "https://www.tomshardware.com/pc-components/buying-used-pc-hardware-can-save-you-money-amid-rising-prices-heres-how-to-avoid-costly-mistakes",
+   "title": "Buying used PC hardware can save you money amid rising prices — here's how to avoid costly mistakes",
+   "summary": "Buying parts for a PC, especially at the top end, is becoming prohibitively expensive. Navigating the second-hand market can deliver the performance you need for far less, as long as you know how to steer clear of potentially costly mistakes.",
+   "categories": [
+    "PC Components"
+   ],
+   "published_at": "2026-12-10T11:00:00Z",
+   "body": [
+    "You can dodge skyrocketing PC hardware prices by buying used gear if you know what to look out for",
+    "There’s plenty of life in older CPUs, graphics cards, and memory kits that’ll cost you less than buying brand new. But before you dip your toes into aftermarket websites, you’ll need to equip yourself with the knowledge to protect yourself against common scams. Low prices can hide expensive problems, and you’ll need to check that the hardware you’re buying works, suits your PC, and offers enough of a savings to justify the risk.",
+    "If something is used, it’s cheaper, right? Unfortunately, the savviest sellers know and have already adapted their pricing to the current market. As demand continues to outstrip supply, aftermarket prices already reflect the sordid state of consumer PC part pricing.",
+    "That doesn’t make it easy to work out whether you’re getting a good saving or not if you decide to pick up used components, but there are a few ways you can try. For instance, take a look at eBay. If you search for a component, you can look at the average prices. Track a few and, if they’re auctions, see what they actually sell for. This isn’t foolproof, but it’s better than having no data at all. Try searching by exact model number and checking local listings, too, rather than relying on the first few results."
+   ]
+  },
+  {
+   "id": "8ed1753bf2",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/nvidia-reportedly-restarting-geforce-rtx-3070-ti-production",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-restarting-geforce-rtx-3070-ti-production",
+   "title": "NVIDIA reportedly restarting GeForce RTX 3070 Ti production",
+   "summary": "Another GeForce RTX 30 series graphics card could return to production NVIDIA is reportedly bringing back another Ampere graphics card to address shortages of its current-generation GeForce RTX 50 series....",
+   "categories": [],
+   "published_at": "2026-12-10T10:47:08Z",
+   "body": [
+    "NVIDIA is reportedly bringing back another Ampere graphics card to address shortages of its current-generation GeForce RTX 50 series. According to Chinese Board Channels forums, NVIDIA has reached an agreement with some of its board partners to resume production and sales of the GeForce RTX 3070 Ti.",
+    "Some manufacturers have reportedly already secured GPU supplies and are preparing new cards for production and testing. Shipments are expected to begin in late December 2026 or early January 2027. The report specifically mentions the Chinese market, with no information on availability in other regions.",
+    "This would be the second major return of an Ampere GPU this year. NVIDIA never formally announced the return of the GeForce RTX 3060. Reports of resumed production appeared in March, followed by new retail stock in China, Europe and the United States. By July, PALIT had even introduced a completely new RTX 3060 model.",
+    "The RTX 3060 comeback has not helped pricing in the long run, though. The 12GB model returned to US retail at $329 in July, but by September its price had increased by 45% since the relaunch, making it more expensive than the faster GeForce RTX 5050."
+   ]
+  },
+  {
+   "id": "5dda2cf829",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "U7YZ7kkSbJjKtt59Qpb99c",
+   "url": "https://www.tomshardware.com/video-games/pc-gaming/nvidias-reflex-2-with-frame-warp-latency-reduction-tech-finally-debuts-in-the-finals-reprojection-powered-technique-arrives-nearly-two-years-after-its-announcement",
+   "title": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech finally debuts in The Finals",
+   "summary": "Nvidia's Reflex 2 with Frame Warp latency-reduction tech launches today in free-to-play shooter The Finals, almost two years after its announcement at CES 2025.",
+   "categories": [
+    "PC Gaming",
+    "Video Games"
+   ],
+   "published_at": "2026-12-10T10:41:38Z",
+   "body": [
+    "Nifty tech reduces latency from mouse movement, but it arrived at anything but warp speed",
+    "As a quick refresher, games with Nvidia Reflex support pace the rate at which the CPU submits new work to the GPU in a \"just in time\" fashion that prevents a long queue of frames from building up and increasing input latency — the time it takes for keyboard inputs, mouse movements, and clicks to result in a change on screen.",
+    "Reflex 2 takes this latency reduction a step further. After a frame is submitted to the GPU for rendering, Reflex 2 monitors more recent mouse or controller input data to predict the position of the camera in the next frame in the pipeline. It then applies this information to reproject the position of the camera in the frame that’s about to be displayed, as late in the pipeline as possible.",
+    "Watch On That reprojection moves the position of the camera (and, for example, the aiming reticle) to where the player might expect it to land. But it also creates “holes” in the image that have to be filled in to preserve image quality. To fill in these holes, Nvidia says it’s developed a “latency-optimized predictive rendering algorithm” that incorporates positional, color, and depth data. Nvidia says this reprojected frame is “seamlessly inserted” into the rendering pipeline, but we’ll have to see it in action to be sure."
+   ]
+  },
+  {
+   "id": "380ca88d3a",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/nvidia-finally-launches-reflex-2-after-23-months-supports-all-geforce-rtx-gpus",
+   "url": "https://videocardz.com/newz/nvidia-finally-launches-reflex-2-after-23-months-supports-all-geforce-rtx-gpus",
+   "title": "NVIDIA finally launches Reflex 2 after 23 months, supports all GeForce RTX GPUs",
+   "summary": "Reflex 2 debuts in THE FINALS with up to 74% lower latency NVIDIA has officially released its Reflex 2 technology, almost two years after announcing it alongside the GeForce RTX...",
+   "categories": [],
+   "published_at": "2026-12-10T10:16:16Z",
+   "body": [
+    "NVIDIA has officially released its Reflex 2 technology, almost two years after announcing it alongside the GeForce RTX 50 series at CES 2025. THE FINALS is the first game to receive support for the technology, which introduces Frame Warp to further reduce latency.",
+    "As we reported in July, NVIDIA had repeatedly promoted Reflex 2 without providing a release date. The company originally planned to introduce the technology on GeForce RTX 50 series GPUs before extending support to older hardware. Instead, Reflex 2 launches with support for all GeForce RTX generations, including the RTX 20 series, as well as RTX Spark devices.",
+    "The wider hardware support is not entirely unexpected. Last year, modder PureDark released a Reflex 2 Frame Warp demo that demonstrated the technology working on GeForce RTX 20 series graphics cards, long before NVIDIA’s official release.",
+    "Frame Warp uses the latest mouse or controller input to update the rendered image immediately before it reaches the display. NVIDIA uses camera, color and depth data from previous images to reconstruct missing parts of the scene caused by this adjustment. The technology reduces camera rotation latency but does not reduce mouse click latency beyond what the original Reflex already provides."
+   ]
+  },
+  {
+   "id": "22d9e2b27d",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/star-wars-kotor-remake-trailer-leaks-former-ps5-console-exclusive-is-coming-to-xbox-game-pass",
+   "url": "https://videocardz.com/newz/star-wars-kotor-remake-trailer-leaks-former-ps5-console-exclusive-is-coming-to-xbox-game-pass",
+   "title": "Star Wars: KOTOR Remake trailer leaks, former PS5 console exclusive is coming to Xbox Game Pass",
+   "summary": "Knights of the Old Republic Remake resurfaces after five years Microsoft appears to have published a new trailer for Star Wars: Knights of the Old Republic Remake ahead of The...",
+   "categories": [],
+   "published_at": "2026-12-10T09:16:09Z",
+   "body": [
+    "Microsoft appears to have published a new trailer for Star Wars: Knights of the Old Republic Remake ahead of The Game Awards 2026. The trailer and accompanying screenshots briefly appeared on the Xbox Store before Microsoft removed the listing.",
+    "The nearly two-minute trailer lists Xbox Series X|S, PC, cloud gaming and Xbox Game Pass. This suggests that the remake will be available through Microsoft’s subscription service on launch day.",
+    "Interestingly, the KOTOR Remake was originally announced during the PlayStation Showcase in September 2021. Sony confirmed at the time that the game would be a PlayStation 5 console exclusive at launch. Development has since moved from Aspyr to Saber Interactive. The leaked Xbox trailer suggests that the original exclusivity plans have changed.",
+    "According to the description from the removed Xbox Store listing, Saber has redesigned the combat system to feature real-time action with tactical pause mechanics. Players will be able to coordinate companion abilities and plan their attacks during combat. The remake also introduces a fully voiced protagonist, expanded dialogue and rebuilt environments.",
+    "The original Knights of the Old Republic was developed by BioWare and released in 2003, first on Xbox and later on PC. More than 23 years later, the remake appears to be returning to both platforms."
+   ]
+  },
+  {
+   "id": "e2ada32b7a",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/fake-ryzen-7-9800x3d-arrives-with-heat-spreader-rotated-by-180-degrees",
+   "url": "https://videocardz.com/newz/fake-ryzen-7-9800x3d-arrives-with-heat-spreader-rotated-by-180-degrees",
+   "title": "Fake Ryzen 7 9800X3D arrives with heat spreader rotated by 180 degrees",
+   "summary": "Fake Ryzen 7 9800X3D arrives in a sealed Amazon box Nearly two years after the launch of the Ryzen 7 9800X3D, buyers are still reporting cases of fake AMD processors....",
+   "categories": [],
+   "published_at": "2026-12-10T08:40:36Z",
+   "body": [
+    "Nearly two years after the launch of the Ryzen 7 9800X3D, buyers are still reporting cases of fake AMD processors. The latest report involves an integrated heat spreader (IHS) that appears to have been reattached to a different CPU substrate. Whoever modified the processor apparently did not pay attention to its orientation.",
+    "Redditor ProfessionalCasual96 reports that their friend purchased a brand-new Ryzen 7 9800X3D directly from Amazon. The processor was both sold and shipped by Amazon rather than a third-party marketplace seller.",
+    "The CPU showed signs of tampering and featured a different PCB layout. However, the most obvious indication was that the heat spreader had been rotated by 180 degrees relative to the substrate. The actual CPU model underneath the IHS has not been established.",
+    "Interestingly, the retail box reportedly had an intact security seal, and the serial number matched the one printed on the heat spreader. This suggests that checking the serial number alone may not be sufficient to verify the authenticity of a processor.",
+    "We have previously covered fake Ryzen 7 9800X3D processors using different substrates. More recently, an Amazon customer reportedly received a Ryzen 9 9950X3D2 heat spreader attached to an Intel CPU substrate."
+   ]
+  },
+  {
+   "id": "9c5553eb7a",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/seasonic-confirms-its-prime-power-supplies-are-ready-for-intel-nova-lake-s-cpus-with-triple-8-pin-power",
+   "url": "https://videocardz.com/newz/seasonic-confirms-its-prime-power-supplies-are-ready-for-intel-nova-lake-s-cpus-with-triple-8-pin-power",
+   "title": "Seasonic confirms its PRIME power supplies are ready for Intel Nova Lake-S CPUs with triple 8-pin power",
+   "summary": "Seasonic prepares for next-generation Intel desktop CPUs Seasonic is the latest power supply manufacturer to officially mention Intel's upcoming Nova Lake-S desktop processors. The company confirms that its PRIME and...",
+   "categories": [],
+   "published_at": "2026-12-10T07:55:15Z",
+   "body": [
+    "Seasonic is the latest power supply manufacturer to officially mention Intel’s upcoming Nova Lake-S desktop processors. The company confirms that its PRIME and PRIME ENTERPRISE power supply series are ready for the new platform, highlighting native support for three 8-pin CPU power connections.",
+    "The announcement follows a series of Z990 motherboard teasers from Intel’s board partners. Several high-end designs have already been shown with three 8-pin EPS power connectors, including the recently unveiled AORUS Z990 MASTER DUO X.",
+    "As we reported in June, Intel’s revised power delivery guidelines reportedly include a 474W PL2 target for dual-compute-tile Nova Lake-S processors. This applies to the high-end configuration expected to feature up to 52 cores.",
+    "Seasonic is not the first PSU manufacturer to advertise support for Nova Lake-S. Last month, SilverStone introduced its HELA 1350Rz power supply with three dedicated EPS power cables and explicit support for Intel’s next-generation desktop platform.",
+    "Neither company has suggested that all Nova Lake-S processors will require three CPU power connectors. Users planning to upgrade to Intel’s new platform should check the number of EPS cables supplied with their existing PSU alongside the power requirements of their chosen processor and motherboard."
+   ]
+  },
+  {
+   "id": "c9a49862f1",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "yZyDFpPDvaQa8HYnB3wr78",
+   "url": "https://www.tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out",
+   "title": "Global retail SSD shipments fell 19% in 2025 amid sky-high NAND prices",
+   "summary": "Retail SSD shipments worldwide took a 19% year-on-year hit thanks to high chip prices, lower demand, and NAND factories' continued focus on the enterprise space",
+   "categories": [
+    "SSDs",
+    "PC Components",
+    "Storage"
+   ],
+   "published_at": "2026-12-09T22:30:00Z",
+   "body": [
+    "It's not all black clouds, however, as a reprieve may be coming",
+    "TrendForce listed several expected reasons for the drop: NAND chips remain sky-high, and with memory becoming such a large portion of a computer's price, the corresponding drop in demand led to lower shipments overall, and thus, fewer SSDs sold.",
+    "Moreover, TrendForce says the consumer NAND market underwent intense concentration. Since the AI locust plague left only a few scraps of flash memory for consumer-oriented companies to fight for, only the largest of these have the purchasing power to make large orders — and get somewhat decent pricing and secure a chip supply to begin with. The report specifically mentions Kingston, the largest firm, as an example.",
+    "The end result is that the top 10 SSD makers have a hold on 95% of the market, with the top seven spots not seeing any change at all. (Note that the report purposefully excludes vertically integrated firms, which means that SSD makers such as Samsung and Sandisk, which make their own flash chips, are not considered.)",
+    "Almost every large maker increased its share of the pie, almost exclusively at the expense of smaller firms. Kingston, Adata, Lexar, Biwin, and Kimtigo are now better fed, while Gigabyte, SCY, Transcend are gone from the list altogether, and are now lumped into \"others\" — a category that notably dropped from 9% to 5% year-over-year, highlighting the aforementioned consolidation."
+   ]
+  },
+  {
+   "id": "faabc0de69",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "whCs2GVpH7YhowsmAePcAf",
+   "url": "https://www.tomshardware.com/3d-printing/lego-is-mass-producing-3d-printed-pieces-to-add-to-its-sets-next-offering-includes-nylon-3d-printed-functional-clock-piece-with-moving-hands",
+   "title": "Lego is mass-producing 3D-printed pieces to add to its sets",
+   "summary": "LEGO's upcoming Clock Tower set will be the third mass-produced set to have a 3D-printed piece, solidifying the manufacturing method as part of LEGO's repertoire.",
+   "categories": [
+    "3D Printing"
+   ],
+   "published_at": "2026-12-09T21:00:00Z",
+   "body": [
+    "LEGO's Additive Manufacturing Centre is working hard to develop and mass produce intricate 3D-printed pieces",
+    "Lego isn’t new to additive manufacturing, but the previous 3D-printed parts were usually hard to get your hands on. In 2025, however, LEGO’s first publicly available retail set with a 3D-printed piece came with the Holiday Express Train set and a miniature locomotive with moving parts. Last month, the Venetian Neighbourhood set also came with a 3D-printed miniature piano that played a note when you pressed on the keys — and next year we’re getting a Clock Tower set as part of the Lego Icons Modular buildings lineup with a 3D-printed functional clock that you can spin through LEGO Technic parts in the set.",
+    "Unlike the open-source Lego-compatible 3D-printed bricks that are usually printed with consumer FDM or SLA printers, Lego uses Selective Laser Sintering (SLS) to print the parts. Such tiny parts would have glaring weak points with common FDM printing techniques, and mass production with SLA isn’t feasible.",
+    "Instead of curing a vat of resin like SLA or depositing melted plastic through a nozzle with FDM, SLS instead uses powdered material that gets fused with a laser layer by layer."
+   ]
+  },
+  {
+   "id": "3ac7f065b6",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/pc-builder-stacks-14-thermal-pads-on-an-m-2-ssd-reports-a-36c-drop-for-science",
+   "url": "https://videocardz.com/newz/pc-builder-stacks-14-thermal-pads-on-an-m-2-ssd-reports-a-36c-drop-for-science",
+   "title": "PC builder stacks 14 thermal pads on an M.2 SSD, reports a 36°C drop, for science",
+   "summary": "Rear-mounted M.2 SSD runs cooler in PC builder's thermal pad test A PC builder on Reddit says a rear-mounted M.2 2230 SSD went from 80°C to 44°C in use after...",
+   "categories": [],
+   "published_at": "2026-12-09T19:18:51Z",
+   "body": [
+    "A PC builder on Reddit says a rear-mounted M.2 2230 SSD went from 80°C to 44°C in use after installing 14 thermal pads. The builder also reported an idle temperature of 37°C, down from 60°C.",
+    "The builder installed the drive on the back of the motherboard with a 3D-printed adapter for an M.2 2280 mounting point. Each thermal pad was 1.5 mm thick, giving the stack a nominal height of 21 mm before compression. The top pad touched the case’s metal side panel when closed.",
+    "The stack gives heat a path from the SSD to the metal panel. The builder also said the rear drive’s 44°C reading during use was below the idle temperature of a separate SSD mounted on the front of the motherboard under its own heatsink.",
+    "We previously covered Thermalright’s HR-10 2280 PRO Digital, a 51 mm-tall SSD cooler that uses a thermal pad, four heat pipes and a fan. The rear-mounted build used the available space between the drive and the side panel to make contact with the case.",
+    "The Reddit post gives before-and-after temperatures without specifying the workload or how long it ran. A sustained test with and without the side panel in contact would help show how much cooling the panel provides."
+   ]
+  },
+  {
+   "id": "5a9c49cc97",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/asrock-launches-34-inch-400hz-dual-mode-ultrawide-and-two-240hz-qhd-gaming-monitors",
+   "url": "https://videocardz.com/newz/asrock-launches-34-inch-400hz-dual-mode-ultrawide-and-two-240hz-qhd-gaming-monitors",
+   "title": "ASRock launches 34-inch 400Hz dual-mode ultrawide and two 240Hz QHD gaming monitors",
+   "summary": "Phantom Gaming gets its first 400Hz dual-mode ultrawide ASRock has announced three new Phantom Gaming monitors, including the PG34QSR, PG27QSH and PG27QSL. All three use LCD panels rather than OLED...",
+   "categories": [],
+   "published_at": "2026-12-09T18:47:30Z",
+   "body": [
+    "ASRock has announced three new Phantom Gaming monitors, including the PG34QSR, PG27QSH and PG27QSL. All three use LCD panels rather than OLED technology and support AMD FreeSync Premium. The announcement follows the launch of the 400Hz QHD PG27QFW2A earlier this year.",
+    "The PG34QSR was already showcased at Computex 2026. The monitor features a 34-inch VA panel with a 1500R curvature and a native resolution of 3440×1440. It supports a 200Hz refresh rate at native resolution or 400Hz at 1720×720. Both modes retain the ultrawide 21:9 aspect ratio.",
+    "ASRock lists a 1ms GtG response time, 450-nit typical brightness, a 4000:1 contrast ratio and 90% DCI-P3 color coverage. The monitor carries VESA DisplayHDR 400 certification. It also supports 27-inch and 24.5-inch screen simulation modes.",
+    "The PG27QSH and PG27QSL share the same display specifications. Both feature a 27-inch IPS panel with a 2560×1440 resolution, a 240Hz refresh rate through overclocking and a 1ms GtG response time. These models offer a resolution upgrade over ASRock’s 240Hz Full HD Phantom Gaming monitors.",
+    "The only difference in the listed functional specifications is the stand. The PG27QSH supports height, swivel, tilt and pivot adjustments, while the PG27QSL offers only tilt adjustment. Both monitors support HDR10, have a typical brightness of 350 nits and feature two HDMI 2.1 TMDS ports and one DisplayPort 1.4 connector. The full 240Hz refresh rate requires DisplayPort, as HDMI is limited to 144Hz."
+   ]
+  },
+  {
+   "id": "fd90eb897b",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "VoX6BL36qpqEezyLrh7X9M",
+   "url": "https://www.tomshardware.com/pc-components/pc-cases/formula-v-line-air-power-g10-case-review",
+   "title": "Formula V Line Air Power G10 case review: Adjustable front fans and a modular bottom on a budget",
+   "summary": "The Air Power G10 is Formula V Line’s first case in North America, a budget mid-tower with pivoting front fans and a 3D-printable grille. It has room for most components and comes with four ARGB fans for $90-$100.",
+   "categories": [
+    "PC Cases",
+    "PC Components"
+   ],
+   "published_at": "2026-12-09T16:00:00Z",
+   "body": [
+    "If you’re looking for a budget mid-tower that stands out, the Air Power G10 is worth a look. It performs well, generally, while staying fairly quiet, easily houses most components, and costs either $90 or $100, depending on the colorway. The tilting fans are mostly there for aesthetics, but the look is hard to miss.",
+    "Formula V Line, a Taiwanese computer hardware company known overseas for PC cases, power supplies, and cooling systems, entered the North American market this year, starting with the Air Power G10 case, which we have on our test bench today. The mid-tower chassis’ claim to fame is its unique front-panel design, where each fan can tilt to direct airflow to the GPU or CPU, giving the front panel a distinctive appearance. Inside, it also offers plenty of room for most components (but not all), and flexible mounting for the PSU and fans at the bottom of the case. With a base price under $90 and four fans included, it targets budget-conscious consumers who want a standout design aesthetic.",
+    "Available in six colorways (Black Titanium Silver is what we tested), all with tempered glass side panels, it should be easy to find a match for your decor."
+   ]
+  },
+  {
+   "id": "8663095507",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "k2CCuc9ZqpTJh47TFgKYp5",
+   "url": "https://www.tomshardware.com/pc-components/ssds/ssd-pricing-relief-could-be-coming-as-flash-pricing-plummets-more-than-20-percent-in-spot-market-as-demand-weakens-ddr5-memory-spot-prices-also-slip-by-just-over-4-percent",
+   "title": "SSD pricing relief could be coming as flash pricing plummets more than 20% in spot market as demand weakens",
+   "summary": "A sustained drop in NAND flash spot prices has reached a head this week, with TrendForce reporting a drop of over 20% for 512Gb TLC wafers over the past week.",
+   "categories": [
+    "SSDs",
+    "PC Components",
+    "Storage"
+   ],
+   "published_at": "2026-12-09T16:00:00Z",
+   "body": [
+    "TrendForce claims that inventory levels are \"excessively high,\" and suggests that distributors are facing pressure to raise cash, prompting a sell-off of inventory. Perhaps a ray of hope for PC gamers, the report says that it's \"unlikely\" the drop in price will stabilize soon, suggesting we'll see further cuts to NAND spot prices over the coming weeks. As you can see from our SSD price tracker, the cost of drives hasn't corrected. However, a sustained drop in spot price will bring down retail prices eventually.",
+    "Elsewhere, the movement is less pronounced; 64GB eMMC dropped 1% and 64GB Micro SD, 2.2%. 1Gb SLC was flat, while 64Gb MLC rose 0.41%. Of course, that TLC wafer price is what really matters here, serving as the foundation for SSDs in PCs, phones, consoles, and dozens of other devices.",
+    "Although the movement isn't as stark, TrendForce also shows DRAM spot prices falling this week. DDR5 16Gb chips have dropped 4.2% this week, while older DDR4 has seen minor shifts, as well. 16Gb DDR4 dropped 3.5%, while 8Gb DDR4 dropped 1.8%. The report attributes the drop to year-end inventory checks for buyers, suggesting that, due to weak consumer demand, DRAM buyers are looking to clear existing inventory rather than restock."
+   ]
+  },
+  {
+   "id": "cb62fa7cb5",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "M32PQ9tmyzYrJD2iJEXYh",
+   "url": "https://www.tomshardware.com/pc-components/thermal-paste/inventive-pc-owner-stacks-14-thermal-pads-to-successfully-solve-ssd-overheating-drops-temps-by-36-degrees-21mm-of-pads-provide-contact-to-cases-metal-chassis-dissipating-heat",
+   "title": "Inventive PC owner stacks 14 thermal pads to successfully solve SSD overheating, drops temps by 36 degrees",
+   "summary": "A Redditor solved his overheating SSD issue by stacking 14 thermal pads to connect the SSD with the back panel of his chassis, and we discuss why it worked.",
+   "categories": [
+    "Thermal Paste",
+    "PC Components",
+    "Cooling"
+   ],
+   "published_at": "2026-12-09T15:30:21Z",
+   "body": [
+    "Modern problems require modern solutions, or maybe just 21 mm of thermal pads.",
+    "As they say, if it's stupid and it works, it ain't stupid. Acciunt's idea apparently worked remarkably well, as they claim temperatures dropped from 60°C idle and 80°C load all the way down to 37°C idle and 44°C load. That is a 36°C improvement in load temperatures; assuming the numbers are correct, that is a fantastic success no matter how he achieved it. Of course, how they achieved it is pretty silly, and they've been the target of much (arguably unfair) derision in the Reddit thread.",
+    "The fairest criticism is that, as many users in the thread pointed out, this might be a pretty expensive fix depending on how they purchased these thermal pads. A number of Redditors also seem to believe that they probably could have achieved a similar or better result in various other ways, but I'm not so sure it would have been so easy.",
+    "The stack of thermal pads is compressible and makes it simple to ensure mating with the side panel when closing it up; a regular heatsink that doesn't touch the side panel would offer purely radiative cooling, and it would be a pain to wire up a fan back there for some forced convection. A heatsink that does touch the side panel would have to be very carefully sized; that's not something easily fabricated by an enthusiast."
+   ]
+  },
+  {
+   "id": "2ad3ee362e",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "66Doheau7JK6RbZ3LnaB7C",
+   "url": "https://www.tomshardware.com/3d-printing/save-usd340-on-this-anycubic-resin-3d-printer-now-at-its-lowest-ever-price-huge-43-percent-discount-on-this-prosumer-machine-packed-with-features-including-a-heated-vat-and-14k-screen-for-just-usd449-99",
+   "title": "Save $340 on this Anycubic resin 3D printer, now at its lowest ever price",
+   "summary": "This Anycubic Photon P1 resin 3D printer is down to a record-low price of $449.99 right now.",
+   "categories": [
+    "3D Printing"
+   ],
+   "published_at": "2026-12-09T14:24:27Z",
+   "body": [
+    "This is a pretty new printer, only launching earlier this year. It got a four star score in our Anycubic Photon P1 review, thanks to a whole set of quality-of-life features that resin printers will love, from a heating vat to dual-material printing capabilities. The $449.99 sale price here is only available for a limited time only, though, so you'll need to be quick.",
+    "A feature-packed resin printer with heated vat functionality, Wave Release technology, and more. It has a large build volume of 8.78 x 4.96 x 9.05 inches.",
+    "The Anycubic Photon P1 is a resin 3D printer that includes a 4.5-inch touchscreen at the front: a nice size that remains compact, but still lets you easily read and control it. You can use the screen to control prints, with USB connectivity to pass models to, or you can print using the Anycubic app over Wi-Fi. It has a build volume 223 x 126 x 230 mm (8.7 x 4.9 x 9.0 inches), putting it in the mid range as a nice step-up from an entry-level machine. It comes fully assembled, although you'll need to remove some of the packing materials and peel the screen protectors."
+   ]
+  },
+  {
+   "id": "7bc51ee6f9",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "fccdLpWNa7hiATcUYVBqtT",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute",
+   "title": "Microsoft says AI is 'veering off course' and 'will not save itself'",
+   "summary": "Microsoft asks for significant regulation on frontier AI including customer checks and mandatory government evaluations — firm believes that AI is veering off course and that the sector will not save itself",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-09T13:30:00Z",
+   "body": [
+    "A surprising perspective from Redmond that merits consideration, as good alternatives have yet to present themselves.",
+    "The lengthy blog post and its accompanying whitepaper bring up an encompassing list of criticisms of the AI space. Microsoft believes that \"AI is veering off course\" and that \"the sector will not save itself.\" In order to fix the field's problems, the company suggests a multi-step approach, mostly centered around governmental oversight of frontier models and labs, rather than \"[leaving] the most dangerous choices to be made solely by the companies developing frontier AI.\"",
+    "First off, Microsoft thinks that \"governments and societies\" should weigh in on who gets access to or develops \"the most dangerous AI capabilities\" and then decide which of those capabilities should be \"off limits to private parties.\" The pro-government-intervention stance extends to the oversight of development of frontier models, stating there should be \"explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous.\"",
+    "The company thinks that frontier models should undergo mandatory government evaluations before release, in combination with labs' own self-regulatory controls — though it notes that said regulations should be careful as not to impose on smaller companies and slow AI investment."
+   ]
+  },
+  {
+   "id": "d49aff9f67",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "KpmdWuwHQHcDLbtrLkWULR",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost",
+   "title": "MiniMax open-sources MFlashKV, software that lets AI chips read SSDs directly",
+   "summary": "MiniMax open-sourced MFlashKV, software that lets Nvidia GPUs and Huawei Ascend 950 chips read and write NVMe SSD blocks themselves.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-09T13:00:00Z",
+   "body": [
+    "DeepSeek and Alibaba moved lookup tables off the GPU; MiniMax is moving the cache itself to flash.",
+    "MFlashKV lets an AI chip read and write an SSD by itself, sending commands straight to the drive with no CPU or operating system in the middle of each read, so the KV cache can live on flash. Typically, the KV cache, which helps the model avoid rereading everything for each new token, relies on fast but limited HBM. The capacity needed grows with context length and, as chips serve multiple people, the number of simultaneous conversations. That can leave memory, rather than computing power, as the limit on how many users a chip can serve.",
+    "Flash memory on SSDs provides far more capacity at a lower price but has nowhere near the speed of RAM, let alone HBM. Normally, if you run out of fast memory and have spillover to slower storage — consider what happens when you run out of system RAM on Windows and start hitting the pagefile — your response time degrades noticeably. The model also constantly needs pieces of the cache, so these longer waits would have an outsized impact. The critical change here is twofold: MFlashKV has the chip fetch those pieces from the SSD directly, and MiniMax has trained its model to know what it needs ahead of time, which hides the wait."
+   ]
+  },
+  {
+   "id": "29599ca3f4",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "tCfSMpVt4f5PNtGMHuog7J",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musks-spacexsi-ai-data-center-emitting-so-much-pollution-the-nitrogen-dioxide-plume-is-visible-from-space-69-portable-gas-turbines-emit-19x-the-permitted-rate-mississippi-gas-turbines-were-driving-1-200-kg-per-hour-of-emissions",
+   "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space",
+   "summary": "A new study claims the gas turbines that power Elon Musk's SpaceXSI data center in Tennessee are driving massive nitrogen dioxide emissions.",
+   "categories": [
+    "Data Centers",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-09T12:28:20Z",
+   "body": [
+    "The data center they power sits across the border line in neighbouring Tennessee",
+    "The new report cites a study that takes NASA satellite data compiled by researchers at the Massachusetts Institute of Technology and Carbon Mapper, a pollution tracking non-profit. As the report notes, 69 portable gas turbines mounted on trailers were installed to power SpaceXSI's Colossus 2 data center. Faced with a year's wait to connect to the local power grid, Musk's outfit instead simply elected to generate its own power using the portable turbines, 55 of which are said not to feature emission control technology that captures pollution before it is vented into the air. Because the turbines are mobile, they don't require such controls, per the Clean Air Act.",
+    "As such, following the installation of the nearly 70 turbines, the new study tracked a drastic increase in nitrogen dioxide levels in the region directly surrounding the power plant, spreading to the local neighborhoods and schools. Nitrogen dioxide is a pollutant formed when natural gas exhaust meets air, and is linked to heart disease, respiratory illnesses, and premature death. Satellites can't directly track emissions, and rather measure the levels of sunlight reflecting off the ground, generating a \"chemical fingerprint\" of nitrogen dioxide. Even the lowest estimate of emissions would rank the turbines among the 14 largest power plant nitrogen dioxide emitters in the entire United States. Of course, the variance in the data could also indicate the reported findings are underestimates, and the situation is actually much worse."
+   ]
+  },
+  {
+   "id": "1621eabb74",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "z4AQ7sSEmRHSmd8FtXxoBL",
+   "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd470-on-this-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ddr5-now-usd1-329-budget-friendly-abs-cyclone-aqua-rig-ships-with-20-core-intel-cpu-and-a-1tb-ssd",
+   "title": "Save $470 on this 1080p gaming PC with an RTX 5060 and 32GB DDR5, now $1,329",
+   "summary": "You can save $470 on this Newegg-made ABS Cyclone Aqua gaming PC right now, featuring an RTX 5060, Intel Core i7-14700F, 132GB DDR5, and a 1TB SSD for $1,329.99.",
+   "categories": [
+    "Gaming PCs",
+    "Desktops"
+   ],
+   "published_at": "2026-12-09T11:37:47Z",
+   "body": [
+    "A pre-built rig like this one, especially with such a large discount, continues to be the best way to enter the PC market given the huge price rises we've seen so far this year. The specs on this machine put it firmly in the 1080p gaming category, thanks to that 8GB RTX 5060, but the extra RAM and the formidable 20-core Intel Core i7-14700F processor make this a solid machine for workstation use, too. The 14700F is still a popular option for pre-builts, despite being a little older these days.",
+    "This ABS Cyclone Aqua gaming PC is ready for 1080p gaming. It features an Nvidia GeForce RTX 5060 8GB, 32GB DDR5 RAM, a 1TB SSD, and a 20-core Intel Core i7-14700F CPU.",
+    "The RTX 5060 you're getting means you can expect high frame rates at 1080p, even with the best graphics settings applied. You've also got DLSS support, so you've got full access to Nvidia's latest software advancements, including multi-frame generation, which'll give you an AI-generated frame rate boost if you decide to push for even higher resolutions.",
+    "The RTX 5060 will be a big improvement if you're using an older GPU with less VRAM, or if you're stuck with an integrated GPU."
+   ]
+  },
+  {
+   "id": "f090ded3dc",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "GdQ2bsub7N2fdwKMhZgzY6",
+   "url": "https://www.tomshardware.com/pc-components/hdds/wds-new-trackflex-hard-drives-switch-between-performance-killing-smr-or-faster-cmr-recording-with-just-one-command-up-to-25-percent-more-capacity-but-every-switch-erases-the-drive",
+   "title": "WD's TrackFlex hard drives switch between performance-killing SMR or faster CMR recording with just one command",
+   "summary": "WD’s TrackFlex lets data center hard drives switch between CMR and UltraSMR recording, with up to 25% more capacity in UltraSMR mode.",
+   "categories": [
+    "HDDs",
+    "PC Components",
+    "Storage"
+   ],
+   "published_at": "2026-12-09T11:30:00Z",
+   "body": [
+    "Drives arrive as UltraSMR and can run as CMR until an operator’s software catches up.",
+    "Shingled hard drive tracks are overlapped to increase storage density, but the technique comes with slower performance. The tracks can’t be rewritten one at a time, since writing one track clips the adjacent one, which means data has to be applied in order, or sequentially, within each zone, like a tape. WD’s data center UltraSMR drives are host-managed, which means the server handles it through software, and operators have to build and test that software before it can be relied upon. The resulting decision — whether to buy CMR now with lower capacity, or wait until software is ready for SMR — is what WD’s technology aims to avoid.",
+    "SMR drives are often frowned upon in the consumer and home lab spaces due to the drawbacks, and we have covered these performance issues, or SMR’s write-speed penalty, in some of our reviews. In enterprise it’s a more serious concern because, as IDC research director Ed Burns said in WD’s announcement, “SMR has mostly been used by the most sophisticated data center operators” due to the implied complexity. WD notes that adapting software, specifically for host-managed SMR, has in fact “historically been a long and difficult process.”"
+   ]
+  },
+  {
+   "id": "523c05e0d0",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "hkxRxsb7tr6D7D5FY5362C",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-trained-on-thousands-of-counter-strike-2-beats-the-highest-difficulty-bots-in-the-game-syte-80m-gaming-ai-sees-only-what-a-human-would-while-playing-and-has-realistic-reaction-times",
+   "title": "AI trained on thousands of Counter-Strike 2 matches defeats Elite game bots using only human-visible info",
+   "summary": "Syte-80M, an 80-million-parameter AI, was trained on thousands of professional CS2 matches.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-09T10:30:00Z",
+   "body": [
+    "Ali Janati, lead researcher of Syte-80M, posted a video on X of the 80-million-parameter AI’s performance against a team of bots with bot_difficulty 5 (also known as Elite bots, the hardest difficulty). While Elite bots aren’t that good, they’re often difficult enough to stymie average players. Janati’s footage showed one Syte AI killing all five Elite bots on the other team, resulting in an ace. Funnily enough, it even pulled out its knife and started swinging it around as players would.",
+    "Syte-80M isn’t an LLM; it’s a policy model that interprets the current game state and predicts actions to take, like an LLM predicting text, but with actions from its training data instead — and it was trained on over 2,000 professional matches. From these matches, it reads player movements and context-based decisions: when to throw a grenade, when to rotate, etc. However, watching matches alone didn’t make it any good at CS2. To enhance its capabilities, it needed to actually play the game.",
+    "This is where reinforcement learning (RL) comes in. The research describes the training as “Online RL,” but online simply means it’s playing the game itself, not that it’s playing on VAC-protected servers. RL uses rewards and punishments to reinforce certain behaviors and discourage certain ones. After RL, the AI’s performance rose significantly, from losing all 39 matches against Elite bots to a 68% win rate in 51 matches."
+   ]
+  }
+ ]
+}

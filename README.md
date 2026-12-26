@@ -80,7 +80,7 @@ hwsignal.yuzhaizu.com {
 
 ## 翻译
 
-模型 `hy4flash-free`（WorkBuddy 免费档），经 magpie 调用。
+模型 `hy4.1-flash`（WorkBuddy 免费档），经 o1 magpie 调用。
 
 这个模型是推理模型，思维链也算进 `max_tokens`，且长度在 800~5700 之间波动。参数配置必须满足：
 

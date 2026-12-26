@@ -50,8 +50,8 @@
     "Gift Guides and Seasonal Sales"
   ],
   "translate": {
-    "endpoint": "https://o2.ducto.net:13425/v1/chat/completions",
-    "model": "hy4flash-free",
+    "endpoint": "https://o1.ducto.net:13425/v1/chat/completions",
+    "model": "hy4.1-flash",
     "fallback_model": "deepseek-v4.1-flash",
     "batch": 5,
     "max_tokens": 12000,

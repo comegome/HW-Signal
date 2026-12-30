@@ -51,7 +51,7 @@
   ],
   "translate": {
     "endpoint": "http://10.0.0.50:3425/v1/chat/completions",
-    "model": "workbuddy-ai/deepseek-v4.1-flash",
+    "model": "workbuddy-ai/hy4.1-flash",
     "fallback_model": "",
     "batch": 5,
     "max_tokens": 12000,

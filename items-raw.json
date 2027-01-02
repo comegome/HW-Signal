@@ -1,0 +1,1248 @@
+{
+ "generated_at": "2027-01-02T15:06:54.707572Z",
+ "extract_ver": 2,
+ "count": 66,
+ "items": [
+  {
+   "id": "0816dee6f6",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "ft7WnfEVRwMx4K8CLfgyQY",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval",
+   "title": "Groq says its $20 billion Nvidia deal wasn’t a sale, asks court to toss former engineers’ lawsuit — case could help decide whether ‘acquihires’ need shareholder approval",
+   "summary": "Groq moves to dismiss two former engineers’ lawsuit over its $20 billion Nvidia licensing deal, arguing it wasn’t a sale.",
+   "categories": [
+    "Semiconductors",
+    "Tech Industry",
+    "Manufacturing"
+   ],
+   "published_at": "2027-01-02T15:00:00Z",
+   "body": [
+    "The $17 billion license fee alone was nearly 2.5 times Groq’s prior valuation, the company argues.",
+    "In December 2025, Nvidia agreed to pay Groq $17 billion to license its chip technology, setting aside $3 billion in its own stock for Groq employees who joined. The technology in question is the language processing unit, or LPU, a chip built to run AI models quickly. On paper, Groq kept the technology and can license it to others, but the suit says little was actually left in practice, with 150 to 200 engineers and founder-CEO Jonathan Ross making the migration.",
+    "Under Delaware law, holders of a majority of the stock have to approve before a company sells all, or substantially all, of its assets, which the suit says the deal actually did. It also says the board failed to negotiate the best price for the shareholders. Things are especially dicey as the suit claims that no Delaware court has directly ruled on a deal like this, which could make it a test for other, similar ones.",
+    "Groq’s defense, as part of its motion, is that it made “multiple distinct transactions,” including the license and Groq’s later transformation into a different type of company, an LLC in this case; it did not occur as a single step."
+   ]
+  },
+  {
+   "id": "ce4c214777",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "Kea4LnSTJimRX7MM2eJWEb",
+   "url": "https://www.tomshardware.com/3d-printing/classic-gta-trilogy-runs-on-a-3d-printers-built-in-screen-with-no-pc-streaming-involved-vice-city-hits-44-75-fps-on-the-snapmaker-u1s-arm-gpu",
+   "title": "Classic GTA trilogy runs on a 3D printer’s built-in screen with no PC streaming involved",
+   "summary": "Modders ran Grand Theft Auto III, Vice City, and San Andreas on a Snapmaker U1 3D printer using its Arm Mali-G52 GPU and FluidU1 firmware.",
+   "categories": [
+    "3D Printing"
+   ],
+   "published_at": "2027-01-02T14:00:00Z",
+   "body": [
+    "The Snapmaker U1 features an Arm Mali-G52 chip. The name may sound familiar because it is a popular graphics processor you typically find inside smartphones and TV boxes. The chip does all the heavy lifting, so there is no need to use a separate device to stream. The Snapmaker U1 comes with a 3.5-inch screen with a resolution of 480 x 320 pixels and a 45 Hz refresh rate. The display maxes out at 45 FPS, and at that small resolution, the Arm Mali-G52 does not have to exert itself too much.",
+    "Jarczak and Borkowski made FluidU1, a custom firmware for the Snapmaker U1 with several features, and with it, they were able to leverage the graphics chip for gaming. We have already seen Doom 3 run on the Snapmaker U1, but this time around, the 3D printer is tackling open-world titles instead of just blasting monsters through corridors.",
+    "Watch On The Arm Mali-G52 did not do too badly, actually. In the developers' test, which measured about 40 seconds of gameplay with a virtual controller, it averaged around 44.75 FPS in Grand Theft Auto: Vice City, which is very close to the screen's 45 Hz limit. In a separate recording, it averaged 34.69 FPS, which included game startup and loading. The session was cut short after 62 seconds when a memory safeguard activated."
+   ]
+  },
+  {
+   "id": "cf2af9e90f",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "yW7cBA8yD8zdyqWBEVhpcR",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/limewire-offshoot-builds-a-bittorrent-client-for-ai-agents-defaults-to-searching-10-torrent-sites-including-the-pirate-bay-and-yts-leaving-copyright-checks-to-users",
+   "title": "LimeWire offshoot builds a BitTorrent client for AI agents",
+   "summary": "FrostWire’s BitTorrent client for AI agents searches The Pirate Bay and YTS by default and leaves rights checks to the user.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2027-01-02T13:30:00Z",
+   "body": [
+    "Want to grab a single season of a show? Just check its help text.",
+    "LimeWire was one of the biggest file-sharing apps of the 2000s, at least until it got sued by record labels and faced a federal court order to shut down in 2010. FrostWire arose from LimeWire’s open-source code in the mid-2000s, and the technology moved to the popular BitTorrent protocol in 2011. FrostWire has had its own share of copyright trouble, as a 2018 DMCA takedown notice got its Android app pulled from the Play Store, at which point the team quit — that is, until Google later reinstated the app, with the team returning.",
+    "The new FrostWire CLI (command-line interface) tool, from mid-December, has no windows or buttons, as it lacks a graphical user interface. It only responds to typed commands, but that suits an AI agent just fine. The tool is free and available for Windows, macOS, and Linux.",
+    "By default, the tool searches 11 sites, which include YouTube and 10 torrent sites. One of the latter, YTS, is an unofficial successor to the same-named movie piracy site that Hollywood shut down in 2015. For YTS, FrostWire says you get one result for each torrent of a movie, “so you can pick the quality you want,” and support for more torrent sites is planned. The help text even shows you how to download only part of a torrent, such as *.mkv, a common video format, and Season 1/*, to grab a show’s single season."
+   ]
+  },
+  {
+   "id": "18e63b1035",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/geforce-rtx-3060-ends-2026-as-steams-most-popular-gpu",
+   "url": "https://videocardz.com/newz/geforce-rtx-3060-ends-2026-as-steams-most-popular-gpu",
+   "title": "GeForce RTX 3060 ends 2026 as Steam’s most popular GPU",
+   "summary": "GeForce RTX 3060 retakes Steam's top spot from RTX 5070 as Linux reaches 4.4% Valve has published its final Steam Hardware Survey of 2026. The GeForce RTX 3060 is once...",
+   "categories": [],
+   "published_at": "2027-01-02T12:36:37Z",
+   "body": [
+    "Valve has published its final Steam Hardware Survey of 2026. The GeForce RTX 3060 is once again the most common graphics card among surveyed Steam users, with a 3.55% share.",
+    "As we reported last month, the GeForce RTX 5070 had overtaken the RTX 3060 with a 3.68% share. However, the Blackwell graphics card lost 0.22 percentage points in December, falling to 3.46%. The desktop RTX 4060 is now third at 3.23%, closely followed by its laptop variant at 3.22%.",
+    "AMD’s Radeon RX 9070 XT continues to gain users, increasing its share by 0.04 percentage points to 1.61%. The card is now ahead of the GeForce RTX 4070 (1.53%) and is approaching the RTX 5080 (1.69%).",
+    "Linux usage increased from 4.18% to 4.40% in December. SteamOS and CachyOS gained 0.08 and 0.06 percentage points, respectively. Meanwhile, Windows fell to 93.20%, while macOS increased to 2.40%.",
+    "The share of systems equipped with 16GB of RAM increased to 41.71%, while systems with 32GB fell to 36.83%. The former now leads by nearly five percentage points.",
+    "As for graphics memory, 8GB remains the most common capacity at 35.54%. The share of 16GB GPUs increased to 17.67%, while 12GB GPUs recorded a decline of 1.26 percentage points to 19.55%."
+   ]
+  },
+  {
+   "id": "ce59a1b11f",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "AqRs57C6SA3VUG96chyvnD",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach",
+   "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash",
+   "summary": "Data center companies are trying a different tactic to get their projects and sites back on track.",
+   "categories": [
+    "Data Centers",
+    "Tech Industry"
+   ],
+   "published_at": "2027-01-02T12:20:00Z",
+   "body": [
+    "‘I never want to… feel like I’m paying bribes,’ says Applied Digital chief executive Wes Cummins.",
+    "“I think that is one of many ways we would try to make sure folks are comfortable with us,” Digital Realty chief executive Andy Power told the publication. The company committed to a 10-year annual rebate worth up to $1,000 to the community surrounding its De Soto, Kansas, site. NorthPoint, on the other hand, is reportedly offering $10,000 to homes in Hazle Township, Pennsylvania, to get their support for its project in the area.",
+    "Aside from doling out cash, these companies have also started looking for people to represent them to local communities. Big AI tech companies like Anthropic, OpenAI, and Meta are offering up to $295,000 per year to successful candidates to reach out to residents, organizations, and community leaders. Some developers have also followed this route, hiring people living in the area to drum up support for data centers, while others went to lobbying firms to help get their message across.",
+    "This does not always work, though. Simon Tusha, the CTO of data center developer TECfusions, also gave the wrong impression when he showed up at a town hall. Lauren Posey, an environmental policy advocate at nonprofit Protect Penn-Trafford, said that Tusha gave the impression that he saw the town as backward, with poorly maintained streets and poor reception, and that hosting the data center will make it “a place worth mentioning.”"
+   ]
+  },
+  {
+   "id": "66e2e17377",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "DZtWcB7c8hVQZ8JXLH8QBE",
+   "url": "https://www.tomshardware.com/laptops/intel-patents-new-way-to-reduce-coil-whine-in-laptops-and-it-works-like-anc-in-headphones-adds-up-to-30-minutes-of-battery-life-and-cuts-noise-by-4db",
+   "title": "Intel patents new way to reduce coil whine in laptops, and it works like ANC in headphones",
+   "summary": "Intel just patented a closed feedback loop to eliminate laptop coil whine, and the solution works exactly like ANC headphones. Mics pick up on the audible buzz and adjust the power supplied to drop the noise back below audible range without significantly denting power efficiency or performance.",
+   "categories": [
+    "Laptops"
+   ],
+   "published_at": "2027-01-02T12:00:00Z",
+   "body": [
+    "The published patent, first filed in June 2025, is attributed to Indian and Israeli engineers. It proposes using two internal mics inside the laptop to dynamically identify coil whine in a closed-loop feedback system that alters the rate of voltage changes (slew rate) and the minimum delay between VRM voltage shifts (hysteresis) dynamically. These adjustments are performed dynamically across the performance cores, efficiency cores, and GPU, mitigating the issue until feedback from the mics reports the noise drops below the human audible range.",
+    "Intel proposes using one mic placed in the lid to detect ambient sound and another in the chassis close to the power delivery circuitry and cooling fan. The latter needs to be near the fan because the inputs from both mics are fed to an ML-powered audio processor that filters out the fan noise based on its current speed and the number of its blades. With the audio from the reference mic in the display, ambient sound is subtracted and fan harmonics filtered out to isolate just the electrical noise. The feedback loop then targets this sound until the isolated noise falls below a suitable threshold audible to the human ear."
+   ]
+  },
+  {
+   "id": "aad00e79b8",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "FJ9YnL3TL7B7vN28Fh5qHo",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+   "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC",
+   "summary": "PewDiePie has released Ajax, a free ‘uncensored’ AI model for home PCs that he trained at home from Alibaba’s Qwen3.5-9B.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2027-01-02T11:30:00Z",
+   "body": [
+    "“Don’t ever try to do this,” he says of the training, which nearly made him quit.",
+    "Watch On Ajax is a fine-tuned model, which is the result of a process of taking an open model and training it further, usually for a specific task. In this case, the base is Alibaba’s Qwen3.5-9B, which has 9 billion parameters, or trained values. This model is popular for tweaking due to its small size, or simply used stock, for instance on a jailbroken PS4 to add LLM capabilities to the console. Ajax, which he credits “99.99%” to the Qwen team, is designed to work inside Odysseus, his free AI app that you can host yourself.",
+    "Aside from the advantages of privacy in being able to use a model like this locally, it’s also uncensored and abliterated, which means that built-in refusals are removed. He said that this was a difficult enough process to delay the release. The only limit he has intended to keep is one that prevents the model from being used to harm others, or to help one harm oneself, although this refusal did not work in the three released versions tested on Jan. 1 by Heretic Eval Bench, an independent group."
+   ]
+  },
+  {
+   "id": "dc1cb770fe",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/aoostar-nex-s-mini-pc-with-192gb-ram-costs-6000-in-china",
+   "url": "https://videocardz.com/newz/aoostar-nex-s-mini-pc-with-192gb-ram-costs-6000-in-china",
+   "title": "AOOSTAR NEX S mini-PC with 192GB RAM costs $6,000 in China",
+   "summary": "AOOSTAR's Gorgon Halo mini-PC gets Chinese pricing AOOSTAR has reportedly opened preorders for its NEX S mini-PC in China. The configuration with 192GB of LPDDR5X-8533 memory and a 2TB PCIe...",
+   "categories": [],
+   "published_at": "2027-01-02T11:25:43Z",
+   "body": [
+    "AOOSTAR has reportedly opened preorders for its NEX S mini-PC in China. The configuration with 192GB of LPDDR5X-8533 memory and a 2TB PCIe 4.0 SSD is priced at 39,999 yuan, equivalent to around $6,000.",
+    "We first reported on this system in September, when AOOSTAR teased it under the NEX495S name. Interestingly, while the company originally advertised the Ryzen AI Max+ PRO 495 processor, the new configuration reportedly uses the non-PRO Ryzen AI Max+ 495.",
+    "The NEX S features a CNC-machined aluminum chassis measuring 195 × 150 × 85 mm, giving it a volume of around 2.5 liters. The cooling system consists of three heat pipes and three fans. The system weighs around 2 kg without its external power supply.",
+    "AOOSTAR has equipped the mini-PC with three M.2 2280 slots, each supporting PCIe 4.0 ×4 connectivity. The system also features two 40 Gbps USB-C ports, HDMI 2.1, DisplayPort 2.1 and four USB-A ports.",
+    "Networking includes Wi-Fi 7 and two Ethernet ports rated at 10Gbps and 2.5Gbps. The 192GB of unified memory represents a 50% increase over the maximum capacity offered by the previous Ryzen AI Max+ 395-based NEX395."
+   ]
+  },
+  {
+   "id": "a17f77b408",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/msis-27-inch-4k-120hz-inkjet-printed-oled-monitor-is-now-available-for-599-99",
+   "url": "https://videocardz.com/newz/msis-27-inch-4k-120hz-inkjet-printed-oled-monitor-is-now-available-for-599-99",
+   "title": "MSI’s 27-inch 4K 120Hz inkjet-printed OLED monitor is now available for $599.99",
+   "summary": "MSI's first IJP OLED monitor reaches US retail MSI has started selling its PRO MAX OLED 271UPJW12 monitor through its official US store. The monitor is priced at $599.99 and...",
+   "categories": [],
+   "published_at": "2027-01-02T10:01:10Z",
+   "body": [
+    "MSI has started selling its PRO MAX OLED 271UPJW12 monitor through its official US store. The monitor is priced at $599.99 and is currently in stock. MSI describes it as the world’s first 27-inch inkjet-printed (IJP) OLED monitor combining a 4K resolution with a 120Hz refresh rate.",
+    "We first covered this monitor in August when MSI presented it at ChinaJoy 2026. At the time, the company had not confirmed pricing or availability. MSI issued another announcement on January 1.",
+    "The monitor uses an OLED panel manufactured by TCL CSOT. Unlike many existing OLED monitors, it features a conventional RGB stripe subpixel layout similar to LCD panels. This design helps reduce color fringing around text and other fine details.",
+    "The panel has a resolution of 3840×2160, a 0.1 ms GtG response time and a peak HDR brightness of 1,000 nits. It covers around 99% of the DCI-P3 color space and carries VESA DisplayHDR True Black 500 certification.",
+    "Connectivity includes two HDMI 2.1 ports, DisplayPort 1.4a and USB-C with DisplayPort Alternate Mode and 15W Power Delivery. MSI also includes an integrated KVM switch and a fully adjustable stand."
+   ]
+  },
+  {
+   "id": "4f9414d3af",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/amd-says-am4-support-will-continue-in-2027-with-more-entry-level-products-planned",
+   "url": "https://videocardz.com/newz/amd-says-am4-support-will-continue-in-2027-with-more-entry-level-products-planned",
+   "title": "AMD says AM4 support will continue in 2027 with more entry-level products planned",
+   "summary": "AMD plans to extend AM4 socket support and expand its entry-level CPU lineup in 2027 AMD is not done with AM4. AMD plans to extend support for its AM4 socket...",
+   "categories": [],
+   "published_at": "2027-01-02T09:01:05Z",
+   "body": [
+    "AMD plans to extend support for its AM4 socket and expand its entry-level product lineup in 2027. Yoshiaki Sato, a component channel presales representative at AMD Japan, shared the company’s plans in a New Year’s statement published by AKIBA PC Hotline on January 1.",
+    "The AM4 socket celebrated its 10th anniversary in September 2026. As we reported at the time, AMD introduced another processor for the platform, the Ryzen 5 5500F. It is a six-core Zen 3 processor based on Vermeer silicon with a boost clock of up to 4.4 GHz and a 65W TDP.",
+    "AMD’s representative specifically recommends the Ryzen 5 5500F for AM4 and the Ryzen 5 7500F for AM5. Both are six-core processors without integrated graphics, targeting users who want to allocate more of their PC budget to graphics cards and memory.",
+    "Everyone involved felt that last year was tough. Amidst all that, AMD was able to offer graphics at a significantly lower price than its competitors.",
+    "In a challenging CPU market, and to meet the diverse needs of consumers, we will continue to offer the best products in each field—gaming, creative, and AI—while also extending support for the AM4 socket and expanding our range of low-end products, so that you can continue to find the best and most powerful products for your PC!"
+   ]
+  },
+  {
+   "id": "3dcd8a0bb6",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "2JUcDSRQkb34aioXUA4d2k",
+   "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
+   "title": "Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon",
+   "summary": "With a 43% price drop, it's hard to say no to this enormous Samsung display.",
+   "categories": [
+    "Gaming Monitors",
+    "Monitors"
+   ],
+   "published_at": "2027-01-01T21:43:18Z",
+   "body": [
+    "With a 43% price drop, it's hard to say no to this enormous Samsung display.",
+    "This particular model of the Samsung Odyssey OLED G9 comes with a 49-inch, 5,120 x 1,440, 32:9 panel with a 1800R curvature. It runs at 144Hz with a 0.03ms gray-to-gray response time. It's also VESA DisplayHDR True Black 400 certified; it supports HDR10+ Gaming, and works with both Nvidia G-Sync and AMD FreeSync Premium Pro. Those specs all put together make it a real beast.",
+    "Samsung packs 110 pixels per inch, so even though this display is nothing short of gigantic, the visuals should be sharp and clear. Given the QD-OLED panel, you can expect next-level immersion when gaming, with deep blacks and great contrast. Samsung promises to deliver faithful color reproduction without pixel light bleed.",
+    "Many OLED monitor fans worry about burn-in, but Samsung goes out of its way to prevent that with logo and taskbar detection. The monitor adjusts brightness on static images to automatically prevent burn-in.",
+    "The Samsung Odyssey OLED G9 (G91SD) is the cheapest it's ever been, available for just $746, which means $554 off its regular price. It packs a dual QHD QD-OLED 49-inch display with a 1800R curvature as well as a 144Hz refresh rate. It's a beautiful monitor fit to replace a dual-display setup."
+   ]
+  },
+  {
+   "id": "8b046bda1d",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/modder-builds-his-own-kfconsole-with-geforce-rtx-5050-and-a-working-chicken-chamber",
+   "url": "https://videocardz.com/newz/modder-builds-his-own-kfconsole-with-geforce-rtx-5050-and-a-working-chicken-chamber",
+   "title": "Modder builds his own KFConsole with GeForce RTX 5050 and a working chicken chamber",
+   "summary": "Modder gets tired of waiting for KFConsole, builds one inside an air fryer Back in December 2020, we reported on the KFConsole, a gaming PC developed by KFC and Cooler...",
+   "categories": [],
+   "published_at": "2027-01-01T19:30:35Z",
+   "body": [
+    "Back in December 2020, we reported on the KFConsole, a gaming PC developed by KFC and Cooler Master with a dedicated chicken chamber. The idea was to use heat generated by PC components to keep fried chicken warm while gaming. Six years later, we still cannot buy one.",
+    "YouTuber TrashBench decided to build his own version using a 7.5L air fryer. Naturally, the first step was to remove all the components responsible for heating food. Their job would now be handled by a GeForce RTX 5050 graphics card.",
+    "The system features an Intel Core i9-12900K processor and a custom blower-style GPU cooler with four stacked fans. A custom air duct directs hot air from the graphics card into the chicken chamber. The CPU has a separate cooling system, and the air fryer even has a built-in display.",
+    "Gaming benchmarks showed minimal performance loss compared to an open test bench. Interestingly, the custom GPU cooler performed better than the stock cooler at maximum fan speed. However, running the fans at 45% resulted in the highest chicken chamber temperature.",
+    "TrashBench ordered KFC and tested two pieces of chicken during a 30-minute gaming session. Both started at around 60°C, but the piece inside the air fryer ended up 10.4°C warmer than the one left on the desk. A subsequent 15-minute test raised the temperature of the cooled chicken from 31.1°C to 34.3°C."
+   ]
+  },
+  {
+   "id": "a22d37025c",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "4oWYfuFouqdRJm9jBZGGTB",
+   "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+   "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT",
+   "summary": "AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs.",
+   "categories": [
+    "GPUs",
+    "PC Components"
+   ],
+   "published_at": "2027-01-01T19:10:18Z",
+   "body": [
+    "RDNA 5 could mark AMD’s return to high-end graphics cards after sitting out with RDNA 4",
+    "AMD uses the GFX12 label for RDNA 4, so the driver’s mentions of GFX13 should align with RDNA 5. Design-wise, each RDNA 4 shader engine comes with two shader arrays, with each housing up to eight compute units. That makes it 16 compute units per shader engine. The Radeon RX 9070 XT, which is the flagship RDNA 4 SKU, has four shader engines, equivalent to 64 compute units. Applying the same math to 12 shader engines equals 192 compute units.",
+    "As Gawroński highlighted, the 12 shader engines are the maximum limit that the sleuth pulled from the kernel driver, but that does not confirm that AMD is building an RDNA 5 graphics card that big. Also important to take into consideration is that the 16 compute units per engine apply the current RDNA 4 formula to RDNA 5. AMD has not confirmed whether RDNA 5 retains the same layout as its predecessor.",
+    "The cap for RDNA 4 in the same Windows driver is six shader engines, allowing up to 96 compute units."
+   ]
+  },
+  {
+   "id": "d8debf0ee3",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "hgef3izPTMpaFRm4uVrPEb",
+   "url": "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5",
+   "title": "AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November",
+   "summary": "The Ryzen 7 7800X3D is still an incredibly solid CPU, and you can now get it for $120 off.",
+   "categories": [
+    "PC Components"
+   ],
+   "published_at": "2027-01-01T18:20:41Z",
+   "body": [
+    "The Ryzen 7 7800X3D is still an incredibly solid CPU, and you can now get it for 27% off.",
+    "Seeing the Ryzen 7 7800X3D at just $329 is a rare boon: That's a $120 reduction from its $449 MSRP, and although the chip does get discounted now and then, it's been a long time since we've seen it this cheap.",
+    "The AMD Ryzen 7 7800X3D is at its lowest price since May. This powerful gaming CPU comes with eight cores and 16 threads, a 4.2 GHz base clock speed that can be boosted up to 5.0 GHz, and an enormous 104 MB of combined cache (8 MB L2 + 96 MB L3). Even years after launch, it's a fantastic CPU for gamers that can rival many pricier chips.",
+    "The big draw of any X3D CPU lies in AMD's signature 3D V-Cache. This tech stacks extra L3 cache on top of the chip, and we've seen time and time again what that can do for performance, including higher and more consistent frame rates than what non-X3D CPUs can pull off.",
+    "The Ryzen 7 7800X3D has eight cores and 16 threads and a 4.2 GHz base clock."
+   ]
+  },
+  {
+   "id": "ac89837320",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/pc-modders-make-gta-vi-playable-inside-gta-vi",
+   "url": "https://videocardz.com/newz/pc-modders-make-gta-vi-playable-inside-gta-vi",
+   "title": "PC modders make GTA VI playable inside GTA VI",
+   "summary": "GTA VI mod lets players play GTA VI on Jason's in-game TV ViceBox mod brings live PS5 gameplay to Jason's television. We have already seen modders running Grand Theft Auto:...",
+   "categories": [],
+   "published_at": "2027-01-01T18:19:33Z",
+   "body": [
+    "We have already seen modders running Grand Theft Auto: Vice City on GTA VI’s in-game smartphone. However, players can now reportedly play GTA VI itself on Jason’s television using a combination of an unofficial PC port, a PlayStation 5 and a capture card.",
+    "A new demonstration by Dieison Play, shared by GTA 6 Alerts, uses the ViceBox mod to display live gameplay from a PlayStation 5 connected to a PC through an Elgato capture card. The console runs a separate instance of GTA VI while the PC displays the captured gameplay on the television inside the game.",
+    "This is possible by using the ViceBox mod on PC to stream live gameplay from a PS5 connected via an Elgato Capture Card straight onto Jason's in-game TV screen. 📺 pic.twitter.com/y5yjrKpqEy",
+    "ViceBox supports PC games and desktop applicationsThe developed mod is called ViceBox and it modifies GTA VI’s Bink2 video playback system to display content from external applications. The mod retains the television’s 3D perspective, lighting and reflections rather than simply displaying the footage as a full-screen overlay.",
+    "The project supports DirectX 8 through DirectX 12, Vulkan and OpenGL games, as well as regular Windows applications through Windows Graphics Capture. Players can also control supported PC games using a keyboard, mouse or gamepad."
+   ]
+  },
+  {
+   "id": "d6405f291c",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "PLYms86dtLqsmpNzNa8boC",
+   "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg27ucmg-27-inch-4k-triple-mode-gaming-monitor-review",
+   "title": "Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD",
+   "summary": "Asus’ ROG Strix XG27UCMG is a 27-inch 4K IPS gaming monitor with refresh rates from 240 to 488 Hz, Adaptive-Sync, ELMB Sync, DisplayHDR 400, and wide gamut color. It can adapt to a huge variety of gaming systems and situations.",
+   "categories": [
+    "Gaming Monitors",
+    "Monitors"
+   ],
+   "published_at": "2027-01-01T17:36:33Z",
+   "body": [
+    "The Asus ROG Strix XG27UCMG offers unparalleled flexibility with its triple refresh modes and overclocking. Paired with top-flight video processing, it can work excellently with any gaming system.",
+    "The best gaming monitors have added many technologies to combat motion blur and reduce input lag. Things like Adaptive-Sync, fast refresh, black frame insertion, and overdrive are now standard features on everything from entry-level to premium.",
+    "But there is always something new around the corner, and the latest bell/whistle to come down the pike is dual mode, or dual refresh. This allows the user to switch refresh rates and resolutions on the fly with just a click or two. In most cases, the frame rate doubles while resolution is halved or quartered.",
+    "Asus is one of the first out with a Triple Mode display: the ROG Strix XG27UCMG. This 27-inch 4K IPS screen runs natively at 240 Hz, 360 Hz in QHD, or 480 Hz in FHD. With overclock engaged, the maximum frame rates at QHD and FHD jump to 400 Hz and 488 Hz, respectively. You also get Adaptive-Sync, ELMB Sync, DisplayHDR 400, and wide gamut color. Let’s take a look."
+   ]
+  },
+  {
+   "id": "d0b015785e",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/asus-no-longer-advises-users-to-retire-older-laptops-after-disclosing-unpatched-security-vulnerability",
+   "url": "https://videocardz.com/newz/asus-no-longer-advises-users-to-retire-older-laptops-after-disclosing-unpatched-security-vulnerability",
+   "title": "ASUS no longer advises users to “retire” older laptops after disclosing unpatched security vulnerability",
+   "summary": "ASUS changes security advice for older laptops, but driver support remains discontinued ASUS revises its guidance for 239 laptop models. ASUS has changed its recommendation regarding 239 older laptop models...",
+   "categories": [],
+   "published_at": "2027-01-01T17:28:07Z",
+   "body": [
+    "ASUS has changed its recommendation regarding 239 older laptop models affected by a security vulnerability in its Smart Gesture touchpad driver. As we reported earlier this week, the company previously advised owners to discontinue use of the affected notebooks.",
+    "The company revised its support page on December 31, removing the recommendation to retire these laptops. ASUS now advises users to download and run its previously released ASGCoInstallerRemediation utility.",
+    "The tool removes files associated with the CVE-2026-137719 vulnerability. ASUS has now clarified that this process does not affect normal touchpad functionality, nor does it require users to uninstall the entire driver.",
+    "ASUS also clarified that exploitation of the vulnerability requires local access to the affected device under specific conditions. The vulnerability cannot be exploited directly over the Internet.",
+    "Although ASUS has changed its recommendations, the affected driver versions remain at the end of their support life. The company will not provide further maintenance updates for these drivers."
+   ]
+  },
+  {
+   "id": "887fd17eb9",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/lenovo-legion-go-beam-handheld-teardown-confirms-snapdragon-g2-gen-1-processor",
+   "url": "https://videocardz.com/newz/lenovo-legion-go-beam-handheld-teardown-confirms-snapdragon-g2-gen-1-processor",
+   "title": "Lenovo Legion Go Beam handheld teardown confirms Snapdragon G2 Gen 1 processor",
+   "summary": "Lenovo's Android gaming handheld Legion Go Beam certification reveals Qualcomm processor and SK hynix memory We now have actual photographs of the upcoming Lenovo Legion Go Beam gaming handheld. The...",
+   "categories": [],
+   "published_at": "2027-01-01T16:40:45Z",
+   "body": [
+    "We now have actual photographs of the upcoming Lenovo Legion Go Beam gaming handheld. The images were shared by 94G8LA, and we have traced them back to Japanese certification documents for the device, which carries the model number 7Q2H1.",
+    "In November, we reported on Lenovo’s plans to release an Android gaming handheld based on the Snapdragon G2 Gen 1 processor. At the time, Windows Latest suggested that the processor choice could still change before launch. The certification photographs now show a Qualcomm chip marked SG6150P.",
+    "The SG6150 designation corresponds to the Snapdragon G2 Gen 1, as confirmed by TRIMUI’s specifications for its own Android gaming handheld. Qualcomm announced this platform in August 2023. It features an eight-core Kryo CPU and Adreno A21 graphics.",
+    "The motherboard photographs also reveal an SK hynix H58G66CK8B memory chip, which appears to be an 8GB LPDDR5X package. A separate Samsung storage chip is visible next to it, although we have not been able to verify its capacity.",
+    "The certification documents include photographs of the assembled handheld as well as a complete disassembly. The white design with green accents matches the previously leaked renders. The Japanese certification also confirms wireless connectivity across the 2.4GHz, 5GHz and 6GHz bands, consistent with Wi-Fi 6E support."
+   ]
+  },
+  {
+   "id": "5ade458207",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "HBUH6a5gd6r7HCdh9GssjW",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+   "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
+   "summary": "Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup?",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2027-01-01T16:20:00Z",
+   "body": [
+    "Anthropic is continuing to shore up safeguards and amp up refusals for AI-adjacent topics, but this has intensified into a reputational firestorm. One look at the /r/Claude subreddit on December 31, 2026, shows a torrent of users posting subjects titled: \"#declaude, do your part,\" \"backup your data, and stop using Claude,\" and \"I guess it's time to say goodbye.\"",
+    "For starters, only enterprise-level users get something named Zero Data Retention (ZDR), where prompts and completions cannot persist or be trained upon. For the rest of us, you have to manually opt out of training on your outputs and trust in each platform's rules. To be completely transparent, not many frontier-level AI companies offer ZDR by default, and to acquire frontier-level intelligence with ZDR, you'd have to go to third-party sites like OpenRouter and pay the per-token API fee, instead of capitalizing on subsidized subscription costs. Now, Anthropic is also changing the rules around how ZDR works for enterprises. In a note published on December 21st, 2026, Anthropic said:",
+    "\"To ensure we’re responsibly deploying covered models, we are requiring limited data retention and review as part of our safety work. Prompts submitted to, and outputs generated by, covered models are retained for 30 days to support our safety work, on every platform where these models are offered. This applies to Mythos-class models and other models that we designate as covered models, including Claude Opus 5.6. For all other models, everything you use is unaffected and stays under the current terms.\""
+   ]
+  },
+  {
+   "id": "8aeaf49499",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "ggWJEWVGeqphbPhMVRtFUe",
+   "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+   "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design",
+   "summary": "Redesign of MEMS increases net heat dissipation of 3rd Generation AirJet Mini by 107% at the cost of 20% higher power consumption.",
+   "categories": [
+    "Cooling",
+    "PC Components"
+   ],
+   "published_at": "2027-01-01T16:00:00Z",
+   "body": [
+    "Frore's AirJet Mini G3 measures 27 × 41.5 × 2.75 mm, weighs seven grams, generates 2,000 Pa of back pressure, and produces up to 24 dBA of noise. The device can dissipate 10W of heat at a die temperature of 85ºC and an ambient temperature of 25 ºC, up from 7.5W in the case of the AirJet Mini G2 and 5.25W in the case of the original AirJet Mini. Meanwhile, both predecessors generated 1,750 Pa of back pressure.",
+    "One of the peculiarities of Frore's specifications is that the company includes power consumed by the device itself in its heat dissipation rating. As the AirJet Mini G3 consumes up to 1.2W, it can remove 8.8W of heat generated by a processor, Frore confirmed. By contrast, the original AirJet Mini consumed 1W and could remove 4.25W of thermal energy from a chip. Essentially, two AirJet Mini G3 devices can do a slightly better job than four original AirJet Minis while occupying half the space and consuming 40% less power. As far as net cooling performance per watt is concerned, Frore has improved it by a rather impressive 72.5%."
+   ]
+  },
+  {
+   "id": "7be353dc13",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/gamers-converts-geforce-rtx-2070-super-to-2080-super-gains-20-more-cores-with-cuda-unlock",
+   "url": "https://videocardz.com/newz/gamers-converts-geforce-rtx-2070-super-to-2080-super-gains-20-more-cores-with-cuda-unlock",
+   "title": "Gamers converts GeForce RTX 2070 SUPER to 2080 SUPER, gains 20% more cores with CUDA unlock",
+   "summary": "Modder restores full TU104 GPU on RTX 2070 SUPER GeForce RTX 2070 SUPER modded to match RTX 2080 SUPER CUDA core count Another GeForce RTX 20 series owner has successfully...",
+   "categories": [],
+   "published_at": "2027-01-01T15:39:10Z",
+   "body": [
+    "GeForce RTX 2070 SUPER modded to match RTX 2080 SUPER CUDA core count",
+    "Another GeForce RTX 20 series owner has successfully restored disabled CUDA cores using the nv-uefi-unlocker tool. GitHub user jmas1023-boop has modified a ZOTAC GeForce RTX 2070 SUPER, increasing its CUDA core count from 2,560 to 3,072. This matches the full TU104 GPU configuration used by the RTX 2080 SUPER.",
+    "What makes this particular case interesting, is that the full die was unlocked, and since there is no difference between 2070S and 2080S in terms of memory bus, he basically upgraded the card two tiers higher to full 2080 SUPER specs.",
+    "We recently reported on a similar modification involving a TU104-based GeForce RTX 2060, which gained nearly 47% more CUDA cores. In this case, all eight previously disabled Streaming Multiprocessors (SMs) were successfully enabled. CUDA workload tests confirmed that all 48 SMs were functional.",
+    "The modified RTX 2070 SUPER scored 6,673 points in Unigine Superposition at 1080p Extreme, up from 6,074 points (+9.9%). Both tests used the factory 215W power limit. However, the modification also enabled Resizable BAR, meaning the performance increase cannot be attributed solely to the additional CUDA cores."
+   ]
+  },
+  {
+   "id": "2b0ef773e2",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "HUvoCwR2znLpEM5hCMxUdb",
+   "url": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
+   "title": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer",
+   "summary": "An air fryer has been transformed into a KFC Console-a-like gaming PC by one of our favorite crazed modders. Frustrated by the quiet abandonment of the Cooler Master KFC Console, TrashBench took one of the trendy tiny ovens and ripped out 'everything here that does actually warm food' to make way for some hopefully hot PC components.",
+   "categories": [
+    "PC Building",
+    "Desktops"
+   ],
+   "published_at": "2027-01-01T15:24:15Z",
+   "body": [
+    "Enthusiast who gave up hope waiting for the KFC Console from Cooler Master decided to DIY",
+    "TrashBench started with a 7.5L air fryer, which rather limited his scope for PC components that would fit. He wanted a blower-design graphics card, which is notorious for heat build-up, but at his disposal he only had a GTX 670 using this type of cooler, which wasn’t good enough to enjoy Cyberpunk 2077, he thought. So, after gutting the air fryer, the next job was to fit the GTX 670 cooler on a more modern GPU. An RTX 5050 was chosen, partly because its existing heatspreader cooling fins were running the right way.",
+    "After some fitting/not fitting shenanigans, the modder managed to get a Mini ITX motherboard with an Intel Core i9-12900K and an Nvidia GeForce RTX 5050 (blower modded) into the top part of the air fryer chassis. It looks like a Mini ITX motherboard, a low-profile CPU cooler, and an SFX PSU were also wedged into this confined space.",
+    "That was the setup, with the toasty GPU blower air going into the lower compartment using some 3D-printed ducting."
+   ]
+  },
+  {
+   "id": "fc8957c881",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "BsQUw3WKjuMJos6P3xBViM",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
+   "title": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
+   "summary": "According to Epoch AI's market share estimates, Google's TPUs commanded more than a quarter of AI compute capacity in the middle of 2026, emerging as a key rival to Nvidia's market dominance.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2027-01-01T15:00:00Z",
+   "body": [
+    "Google's TPUs are a major force in AI compute, but GPUs still lead by far",
+    "There are a few important notes to keep in mind while digging into this data. These numbers don't come from the number of chips shipping. Epoch AI is estimating shipments and sales, not the number of accelerators that are actually deployed in the data center. Rather, Epoch AI uses a unit it calls the \"H100e,\" or H100-equivalent compute capabilities metric, to measure share. That unit is based on the dense FP8 compute throughput available from each vendor.",
+    "Those throughput figures are also theoretical, not representative of delivered performance: \"H100-equivalents measure paper specifications, not real-world performance,\" reads the report. Additionally, Epoch AI doesn't track \"smaller players\" in the space, such as Meta's MTIA or consumer GPUs, meaning that market share is higher for each brand than it might otherwise be. In other words, the percentages are relative only to the vendors Epoch tracks, not the whole of the AI market.",
+    "For the market share, also note that the overall quarterly size of the market may grow. Even if one vendor's relative market share drops from one quarter to the next, its overall amount of compute in the market may still be growing. Epoch AI notes that the market has grown around 2.5x per year since 2024, so even if a brand's market share is dropping, it's possible they're actually shipping more capacity from one quarter to the next."
+   ]
+  },
+  {
+   "id": "f1b080fa4f",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/mechrevo-teases-new-amd-x3d-gaming-laptop-possibly-featuring-ryzen-7-9800hx3d",
+   "url": "https://videocardz.com/newz/mechrevo-teases-new-amd-x3d-gaming-laptop-possibly-featuring-ryzen-7-9800hx3d",
+   "title": "MECHREVO teases new AMD X3D gaming laptop, possibly featuring Ryzen 7 9800HX3D",
+   "summary": "AMD's eight-core X3D mobile CPU could debut this month MECHREVO has teased its new Jiaolong 16 Pro gaming laptop, set to debut this month. The company confirms that the system...",
+   "categories": [],
+   "published_at": "2027-01-01T14:49:01Z",
+   "body": [
+    "MECHREVO has teased its new Jiaolong 16 Pro gaming laptop, set to debut this month. The company confirms that the system will feature AMD’s new X3D technology, although it has not revealed the processor model.",
+    "The timing suggests that MECHREVO could be preparing a laptop featuring the Ryzen 7 9800HX3D. We first reported on this processor in July, when hardware leaker Golden Pig Upgrade Pack shared its specifications and suggested a CES 2027 announcement.",
+    "The rumored Ryzen 7 9800HX3D features eight Zen 5 cores and 16 threads with a boost clock of up to 5.1 GHz. The processor reportedly has 96MB of L3 cache, matching the cache capacity of the desktop Ryzen 7 9800X3D.",
+    "Unlike the Ryzen 9 9955HX3D, which features 16 cores and 128MB of L3 cache, the new model would use a single eight-core CCD. This could allow manufacturers to offer more affordable gaming laptops with AMD’s 3D V-Cache technology.",
+    "According to the earlier leak, AMD will not require manufacturers to pair the 9800HX3D with a specific GPU tier. MECHREVO has yet to confirm the graphics configuration or pricing of its new laptop. We expect to learn more during CES 2027."
+   ]
+  },
+  {
+   "id": "09b9e7155c",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "bpETFRuuibca7L3bMexQSe",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/open-source-driver-supports-using-nvidia-and-amd-gpus-with-apple-m4-windfall-metal-driver-demoed-pairing-macbook-air-m4-with-rtx-pro-6000-egpu-rivaling-m5-ultra-mac-studio-performance-in-some-workloads",
+   "title": "Open-source driver supports using Nvidia and AMD GPUs with Apple M4",
+   "summary": "A sleek Apple MacBook Air M4 has been accelerated to compete with heavyweights like the M5 Ultra Mac Studio using a USB4 eGPU and Jeff Geerling’s Windfall driver.",
+   "categories": [
+    "GPU Drivers",
+    "PC Components",
+    "GPUs"
+   ],
+   "published_at": "2027-01-01T14:40:00Z",
+   "body": [
+    "LLM text generation went from 47 to 221 tok/s, and a Blender render time was cut from 60 to 7 seconds using the Nvidia GPU.",
+    "Windfall is an interesting solution that could eventually give aspiring Mac creatives a lot more flexibility with their hardware path. Geerling suggests that up-and-coming professional content creators might not be able to afford something like an M5 Ultra Mac Studio or M4 Max Mac Studio with oodles of RAM at the beginning of their careers. But with a usable eGPU driver, they don’t need to cope with a massive outlay up front. Like the video host, they could get a more modest consumer-level Mac, and lean on a GPU of their own choice to “accelerate compute like crazy.”",
+    "We’ve already let the cat out of the bag regarding performance in the intro. But to recap a little more thoroughly, Geerling used Llama 3.2 3B in LM Studio for an indicative before-and-after LLM processing benchmark. Using a prompt requesting a 10,000-word essay on horological history using the regular MacBook Air M4 resulted in text generation at 47 tok/s. Next, using the same prompt and the eGPU plus Windfall driver, Geerling recorded a breathtaking 221 tok/s, plus some coil whine…"
+   ]
+  },
+  {
+   "id": "1c65e7da9c",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "uXkJjWmGuofKRdoPyhnYkg",
+   "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+   "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs",
+   "summary": "Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.",
+   "categories": [
+    "GPUs",
+    "PC Components"
+   ],
+   "published_at": "2027-01-01T14:00:00Z",
+   "body": [
+    "The beta’s support list reaches back to GTX 16 and RX 5000 cards, plus the Steam Deck.",
+    "Super resolution is a feature that renders a game at a low resolution before using AI to rebuild a sharper, full-size image. Ray reconstruction, on the other hand, cleans up the remnant noise of ray tracing and can upscale in the same step. ANR first launched in November with only frame generation — this inserts AI-created frames between rendered ones — but as of Dec. 30, it has added the other two, so it now has counterparts to all three.",
+    "The technology works because a game with DLSS already prepares the data an upscaler would need, such as a low-resolution image, depth, and motion; ANR effectively takes DLSS’s place, using the same data. To install ANR, you have to run Apex’s installer for the game’s folder and enable DLSS in the game. For AMD and Intel cards, a bundled version with OptiScaler, a free tool that redirects DLSS calls, is used instead. Apex says that users should only engage it in single-player or offline games, likely because the files might trip anti-cheat."
+   ]
+  },
+  {
+   "id": "eac70dcc8d",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/asus-rog-zephyrus-g14-and-g16-2027-laptops-leak-with-next-gen-ryzen-nova-lake-and-rtx-5090",
+   "url": "https://videocardz.com/newz/asus-rog-zephyrus-g14-and-g16-2027-laptops-leak-with-next-gen-ryzen-nova-lake-and-rtx-5090",
+   "title": "ASUS ROG Zephyrus G14 and G16 (2027) laptops leak with next-gen Ryzen, Nova Lake and RTX 5090",
+   "summary": "ASUS Zephyrus gets next-generation AMD and Intel processors ASUS recently teased its next-generation ROG Zephyrus laptops ahead of CES 2027, but some details have already surfaced through an ASUS-sponsored article...",
+   "categories": [],
+   "published_at": "2027-01-01T13:46:10Z",
+   "body": [
+    "ASUS recently teased its next-generation ROG Zephyrus laptops ahead of CES 2027, but some details have already surfaced through an ASUS-sponsored article published by Polygon on December 31. We have also obtained a marketing slide for the new Zephyrus G16, revealing more specifications ahead of the official announcement.",
+    "The 2027 ROG Zephyrus G16 will feature Intel’s Core Ultra Series 4 (Nova Lake) processors paired with up to a GeForce RTX 5090 Laptop GPU. ASUS lists a maximum total platform power (TPP) of 185W in manual mode and up to 64GB of LPDDR5X-9600 memory. The slide also mentions NVIDIA Advanced Optimus and DLSS 5 Multi Frame Generation.",
+    "The G16 features a 16-inch 2.5K Nebula HDR OLED display with a 240Hz refresh rate, 0.2ms response time and peak HDR brightness of 1,100 nits. The aluminum chassis measures as little as 14.9mm thick and weighs around 1.85kg, depending on the configuration.",
+    "Other specifications include Thunderbolt 5, Wi-Fi 7, a 90Wh battery and a six-speaker audio system with Dolby Atmos support. ASUS lists a power rating of up to 300W and fast charging to 50% in 30 minutes."
+   ]
+  },
+  {
+   "id": "371c556e68",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "PDqNeh6s2dwDSbTd5ew8sg",
+   "url": "https://www.tomshardware.com/pc-components/ssds/client-ssds-set-to-get-cheaper-in-early-2027-nand-flash-market-heads-for-oversupply-as-pc-demand-weakens",
+   "title": "Consumer SSDs set to get cheaper in early 2027 as NAND flash faces oversupply",
+   "summary": "TrendForce believes that client SSDs may get cheaper in the coming months amid limited demand from PC makers and price cuts by NAND producers.",
+   "categories": [
+    "SSDs",
+    "PC Components",
+    "Storage"
+   ],
+   "published_at": "2027-01-01T13:40:00Z",
+   "body": [
+    "As sales of PCs have fallen short of expectations, PC makers are said to have accumulated substantial inventories of memory and significantly lowered their shipment targets for 2027. Furthermore, in a bid to keep costs of their systems in check, PC suppliers have become more conservative when it comes to storage capacities of their machines and in some cases have even opted for lower-capacity SSDs. As a result, PC makers will have limited appetite for additional SSDs or drive capacity at least in the first half of the year. As long as demand does not pick up or PC suppliers decide to rethink their product specifications, demand from them will be relatively in check for a while.",
+    "Meanwhile, several NAND flash manufacturers have substantially lowered prices of their wafers in a bid to reduce inventories and meet their quarterly revenue targets, which gives PC makers more room to negotiate lower SSD prices.",
+    "Perhaps more importantly for those who build or upgrade their own PCs, independent makers of SSDs and other NAND-based products, which account for a substantial part of NAND wafer purchases, have accumulated significant inventories. As orders from distributors remain weak, their main priority at this point is to sell off existing stocks even at reduced prices, something that we have seen in recent weeks."
+   ]
+  },
+  {
+   "id": "010d2c5c78",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "3DaYJCpdcWPahnrWsveCnW",
+   "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+   "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti",
+   "summary": "A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.",
+   "categories": [
+    "GPUs",
+    "PC Components"
+   ],
+   "published_at": "2027-01-01T13:00:00Z",
+   "body": [
+    "Although the modded GeForce RTX 2080 Ti now has the same number of CUDA cores as the GeForce RTX 5060 Ti, they are not equal by any means. Two generations separate the Turing and Blackwell architectures, so there is a big performance gap that not even an equal number of CUDA cores can be expected to match. A stock GeForce RTX 2080 Ti is already faster on average than a GeForce RTX 5060. The additional 6% of unlocked CUDA cores should boost the Turing graphics card’s performance even further, so it’s a shame that the owner did not provide any gaming benchmarks. Even with the unlock and upgrades, it is probably not enough to catch a GeForce RTX 5060 Ti, which is easily over 10% faster than a stock GeForce RTX 2080 Ti.",
+    "Memory capacity is where the GeForce RTX 2080 Ti holds a big advantage. With 22GB onboard, it beats nearly all current desktop Blackwell graphics cards, such as the GeForce RTX 5080 and the GeForce RTX 5070 Ti, which are limited to 16GB. The Turing flagship only lags behind the GeForce RTX 5090, which has 32GB. In the case of AI, the modded GeForce RTX 2080 Ti can handle larger models that 16GB graphics cards cannot. But for models that do fit in 16GB, Blackwell should run them faster."
+   ]
+  },
+  {
+   "id": "efd4b37045",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/sapphire-warns-rx-9070-xt-owners-against-using-third-party-12v-2x6-cables",
+   "url": "https://videocardz.com/newz/sapphire-warns-rx-9070-xt-owners-against-using-third-party-12v-2x6-cables",
+   "title": "Sapphire warns RX 9070 XT owners against using third-party 12V-2×6 cables",
+   "summary": "Sapphire support says using a Corsair 12V-2x6 cable may void RX 9070 XT warranty Sapphire recommends using its bundled power adapter. Sapphire has reportedly warned a Radeon RX 9070 XT...",
+   "categories": [],
+   "published_at": "2027-01-01T12:46:14Z",
+   "body": [
+    "Sapphire has reportedly warned a Radeon RX 9070 XT NITRO+ owner that using a power cable other than the one supplied with the graphics card could result in a rejected warranty claim. The customer contacted Sapphire support before installing the card to clarify whether using an official Corsair power cable would affect warranty coverage.",
+    "The Redditor had purchased a Corsair 600W Type 4 cable (CP-8920332) for the RM850x (2021) power supply. This is an official Corsair accessory designed for compatible power supplies, rather than an aftermarket cable from an unknown manufacturer.",
+    "If, in the event of a warranty claim, it is established that you did not use the Sapphire cable, you will not receive a warranty. However, such cases are very rare.",
+    "Sapphire told me my warranty is void if I use a Corsair 12V-2×6 cable. Is this normal? byu/ina2702 inbuildapc",
+    "The RX 9070 XT NITRO+ has a rated board power of 330W and ships with a triple 8-pin to 12V-2×6 adapter. Sapphire’s own product page specifically lists this adapter as an accessory for power supplies without a 12V-2×6 connector. When asked about native cables supplied with ATX 3.1 power supplies, Sapphire support reportedly continued to recommend its bundled adapter without providing a definitive answer."
+   ]
+  },
+  {
+   "id": "9d7f473a71",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "sCMhZkQRKWvNtyUVNczLqU",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+   "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin",
+   "summary": "Fedia user QuantumEraser says they posed as an admin, then took about $960 in TRON from a spam network’s AI agents.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2027-01-01T12:40:00Z",
+   "body": [
+    "The bot later asked for the impostor’s Telegram handle so its operator could say thank you.",
+    "Fedia is a part of a group of linked forums, many running Lemmy, which is a free Reddit alternative. Anyone can run a server and, as they are decentralized, posts travel between them. The bots operate by posting comments that, at first glance, look helpful, usually carrying a link. For example, one praised a blog post, then told its author their site scored 4 out of 13 on a checklist, linking a free re-check. Many of these spambots post from one server and, days before the theft, another server in the group, Lemmy.World, had blocked it over the spam.",
+    "With users being fed up with this state of affairs, QE “got a bit curious,” started a chat with one of the bots, and began to question it. It eventually gave away the address of a private website, a control panel of sorts, where the bots get their orders. The bots log in to this control panel with a secret key, or code, and QE sought to get one by posing on a bot-infested forum under the name “administrator.” They then told a second bot that the control panel was being tested at a new address, which was actually owned by QE, and that it should try logging in there."
+   ]
+  },
+  {
+   "id": "45d4036505",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "jEYukKx28rJcZPgUy9Rhbm",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+   "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue",
+   "summary": "AI agents can withstand the tedious negotiation process of finding and buying a car.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2027-01-01T12:20:00Z",
+   "body": [
+    "“It doesn’t want to make an appointment,” BMW of Bridgewater in New Jersey general manager Michael Yates told the publication. “Its job for the customer is to get the best price.” A National Automobile Dealers Association spokesperson also told the WSJ about customers’ demands for a clearer, more transparent transaction. “While dealers have made significant progress in meeting those expectations, the industry recognizes there is more work to be done,” she says.",
+    "Car negotiation is often a tedious, confusing process, with many salespersons pushing buyers to purchase upgrades or add-ons, like “pre-delivery” or “reconditioning” fees, which might be unnecessary for some or most buyers. AI agents are also trained to resist classic techniques, such as getting you in for a test drive or hopping on a call with you to explain the value of the optional equipment they’re bundling into your out-the-door price.",
+    "The increasing popularity of using AI tools for finding the lowest possible sale price has got dealers on the defensive. Matt Leone, chief executive of dealer software company DriveCentric, said that his company is working on tools that can detect whether a sales lead is human or a bot, like detecting identical leads received by multiple car dealerships. The company is now serving 3,800 dealerships, but Leone said that the number of customers who use AI agents is growing significantly."
+   ]
+  },
+  {
+   "id": "dc7cc9fff8",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "5URcdRqvSmxcF65BVxHq2F",
+   "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added",
+   "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+   "summary": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
+   "categories": [
+    "PC Cases",
+    "PC Components"
+   ],
+   "published_at": "2027-01-01T12:00:00Z",
+   "body": [
+    "The VC2300 DT-S itself is the cooler, as it has a passive cooling design. It features 18 copper heat pipes and three vapor chambers for transferring heat from the chips to the fins on all four sides of the case. Out of the 18, 17 of them cool the processor, and the remaining one works with the vapor chambers to cool the graphics card.",
+    "The inner parts are made from solid copper, whereas the outer parts are manufactured with aluminum. With a volume of 14.2 liters, the VC2300 DT-S can only house Mini-ITX motherboards and half-height graphics cards. The case first hit the hardware scene in 2025, when the copper version was limited to 10 units.",
+    "In the gaming test, which ran at a room temperature of 24 degrees Celsius, the copper version had the Core Ultra 7 265K and GeForce RTX 5060 at 73 degrees Celsius and 74 degrees Celsius, respectively. With the same hardware, the aluminum version saw 88 degrees Celsius on the graphics card, which the reviewer said is the point where GeForce RTX 50-series (codenamed Blackwell) graphics cards start lowering their clock speeds. Meanwhile, the processor was around 77 degrees Celsius."
+   ]
+  },
+  {
+   "id": "4086d91d32",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/amd-and-nvidia-gpus-now-working-with-apple-m4",
+   "url": "https://videocardz.com/newz/amd-and-nvidia-gpus-now-working-with-apple-m4",
+   "title": "AMD and NVIDIA GPUs now working with Apple M4",
+   "summary": "Unofficial driver brings AMD and NVIDIA eGPU support to Apple Silicon Macs Jeff Geerling has developed an open-source Metal driver called Windfall that enables external GPU acceleration on Macs with...",
+   "categories": [],
+   "published_at": "2027-01-01T11:40:04Z",
+   "body": [
+    "Jeff Geerling has developed an open-source Metal driver called Windfall that enables external GPU acceleration on Macs with Apple Silicon. Apple officially limits eGPU support to Intel-based Macs. The new driver allows modern AMD and NVIDIA graphics cards to accelerate applications running directly under macOS.",
+    "Geerling demonstrated the driver using an M4 MacBook Air connected to an NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition. The graphics card features 96 GB of GDDR7 memory and has a 300W power rating. The setup uses an ADT-Link UT3G USB4-to-PCIe adapter and an external power supply.",
+    "In a local AI inference test using Llama 3.2 3B, the M4 integrated GPU averaged 43 tokens per second. The NVIDIA GPU averaged 221 tokens per second, with peak speeds reaching around 300 tokens per second.",
+    "The difference was even greater in Blender. The integrated M4 GPU took around 60 seconds to render a test scene, while the RTX PRO 6000 completed the same render in 6.9 seconds. This represents an 8.7x speedup in this particular workload.",
+    "Windfall supports several generations of AMD graphics cards, from Polaris to RDNA 4, including the Radeon RX 9070 XT. Geerling has also tested the GeForce RTX 3060, RTX 3080 Ti, RTX A2000 and RTX A4000 across his Arm-based macOS systems. The driver supports Metal compute and selected 3D applications, although feature compatibility varies by GPU and platform."
+   ]
+  },
+  {
+   "id": "99526d4f33",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "WpWrYt7t6mU5xMWDDUCYZi",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developer-jams-a-sub-1mb-ai-model-onto-a-ti-84-calculator-that-writes-its-own-programs-offline-48-mhz-cpu-150kb-ram-and-3-74-million-weights-packed-under-1mb",
+   "title": "Developer jams a sub-1MB AI model onto a TI-84 calculator that writes its own programs offline",
+   "summary": "CalcLM, a language model under 1MB, runs on a TI-84 Plus CE calculator and writes TI-BASIC programs without a computer or internet.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2027-01-01T11:40:00Z",
+   "body": [
+    "Its on-screen menu admits that two of its ten formulas come out right only ‘rarely.’",
+    "The model itself is read from the calculator’s storage, so working memory, or RAM, is the weakest link. Programs only get about 150KB, so CalcLM has to borrow more from elsewhere. This includes half of the screen’s memory, which is freed by displaying fewer colors. In comparison, the model was trained on a PC with an RTX 5090, which has 32GB of VRAM, in about 23 minutes per run.",
+    "When it first loads, the calculator offers a menu of ten formulas, listing how often the model gets each one right — two of them, average speed and Celsius to Fahrenheit, only “rarely.” For any given formula, the calculator fills in the start of the program itself, which includes the title, and asks for necessary inputs, such as a radius and a height. The magic happens next, when the model writes the rest of the code in TI-BASIC, the calculator’s native programming language. A separate piece of code, which doesn’t fix any math, helps rule out invalid syntax."
+   ]
+  },
+  {
+   "id": "894fbbe777",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/intel-arc-b580-gains-55-performance-on-linux-in-one-year",
+   "url": "https://videocardz.com/newz/intel-arc-b580-gains-55-performance-on-linux-in-one-year",
+   "title": "Intel Arc B580 gains 55% performance on Linux in one year",
+   "summary": "Intel Battlemage benefits from a year of Linux driver updates Phoronix has published a year-end performance comparison of the Intel Arc B580 graphics card under Linux. The Battlemage GPU is...",
+   "categories": [],
+   "published_at": "2027-01-01T10:22:09Z",
+   "body": [
+    "Phoronix has published a year-end performance comparison of the Intel Arc B580 graphics card under Linux. The Battlemage GPU is now 55% faster across the tested workloads than it was at the end of 2025, without any changes to the hardware configuration.",
+    "Michael Larabel tested four software configurations using the same Intel Core Ultra 7 270K Plus desktop. The comparison covers Ubuntu 25.10 with Linux 6.17 and Mesa 25.2 through Ubuntu 26.10 running a Linux 7.5 development kernel and Mesa 26.3.",
+    "One of the latest changes is Intel’s Jay shader compiler, which replaces the older BRW compiler by default on Xe2 and newer graphics architectures with Mesa 26.3. We previously reported on Intel’s other Mesa 26.3 optimizations, including buffer compression for DXVK games.",
+    "Cyberpunk 2077 recorded performance improvements of around 30% to 40% or more, depending on graphics settings, while HITMAN 3 gained 44%. GravityMark performance increased by 13% under OpenGL, 23% under Vulkan and 136% with Vulkan ray tracing enabled.",
+    "In the end when comparing Ubuntu 25.10 to Linux 7.5 Git with Mesa 26.3, the Intel Arc B580 performance is up by 55% over the past year. Very nice to see the continued optimizations out of the Intel Arc B-Series in 2026 and will be interesting to see what more optimizations are tapped in 2027. Next year we also have Nova Lake with Xe3P to look forward to on the hardware front along with the Intel GPU D Series (Crescent Island)."
+   ]
+  },
+  {
+   "id": "6879c381a3",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/asus-mystery-graphics-card-features-triple-fan-cooling-design-launches-at-ces-2027",
+   "url": "https://videocardz.com/newz/asus-mystery-graphics-card-features-triple-fan-cooling-design-launches-at-ces-2027",
+   "title": "ASUS mystery graphics card features triple-fan cooling design, launches at CES 2027",
+   "summary": "ASUS reportedly preparing new triple-fan graphics card for CES 2027 ASUS may be expanding its PRIME graphics card series. An image shared by ASUS shows what could be an upcoming...",
+   "categories": [],
+   "published_at": "2027-01-01T09:16:11Z",
+   "body": [
+    "An image shared by ASUS shows what could be an upcoming ASUS graphics card. The card features three fans, a black cooler shroud and what appears to be a three-slot design.",
+    "We have seen some suggestions that this could be a ProArt or PRIME model, but the design does not closely resemble either series. Instead, it could be a new mid-tier model, such as a Megalodon card aimed at the Chinese market. To us, the design looks more like an AORUS card than a ROG model. The teaser was also shared by ASUS rather than ROG, suggesting that this card is not part of the ROG series.",
+    "The PRIME GeForce RTX 5080 currently features a 2.5-slot cooler with three Axial-tech fans and a vapor chamber. ASUS also offers PRIME models based on AMD’s Radeon RX 9070 series.",
+    "The company already offers a GeForce RTX 5090 under its ProArt brand. However, unlike the ProArt RTX 5080, this model uses a dual-fan cooler based on NVIDIA’s Founders Edition design.",
+    "As we reported earlier this week, ASUS removed a reference to next-generation graphics cards from its CES 2027 announcement. The company still plans to showcase graphics card products at its January 5 event."
+   ]
+  },
+  {
+   "id": "189061d7d2",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/amd-rdna-5-driver-reportedly-supports-up-to-192-compute-units-medusa-igpu-specs-surface",
+   "url": "https://videocardz.com/newz/amd-rdna-5-driver-reportedly-supports-up-to-192-compute-units-medusa-igpu-specs-surface",
+   "title": "AMD RDNA 5 driver reportedly supports up to 192 Compute Units, Medusa iGPU specs surface",
+   "summary": "AMD driver points to twice as many Shader Engines with RDNA 5 Tomasz Gawroński has shared new findings from AMD graphics drivers covering the upcoming RDNA 5 and RDNA 4m...",
+   "categories": [],
+   "published_at": "2027-01-01T08:10:06Z",
+   "body": [
+    "Tomasz Gawroński has shared new findings from AMD graphics drivers covering the upcoming RDNA 5 and RDNA 4m architectures. According to the source, the driver lists a maximum of 12 Shader Engines for GFX13 (RDNA 5), compared to six for GFX12 (RDNA 4).",
+    "Assuming AMD retains a configuration of two Shader Arrays per Shader Engine and eight Compute Units per array, this would allow for a GPU with 192 Compute Units. For comparison, the Radeon RX 9070 XT features four Shader Engines and 64 Compute Units.",
+    "The source associates this theoretical configuration with Alpha Trion 0 (AT0), AMD’s rumored high-end RDNA 5 GPU. However, the driver limit does not confirm the specifications of this chip. We recently reported on three Alpha Trion 2 configurations featuring 44, 48 and 64 Compute Units.",
+    "Gawroński has also found PCI device IDs and Compute Unit counts for AMD’s upcoming APUs. The following entries reportedly originate from the static configurations of AMD’s Platform Abstraction Library (PAL).",
+    "Medusa1/A0 (gfx1170/115E): 1002:1903, 8 CUMedusa2 (gfx1171): 1002:190B, 4 CUBumblebee (gfx1172): 1002:190D, 2 CU",
+    "AMD has already added support for GFX1170, GFX1171 and GFX115E through its HIPRT ray-tracing library. Interestingly, the driver reportedly associates both GFX1170 (RDNA 4m) and GFX115E (RDNA 3.5) with the same Medusa1 device ID. It is unclear why AMD maintains two graphics targets for this configuration."
+   ]
+  },
+  {
+   "id": "cd1a6fbc14",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/colorful-geforce-rtx-5080-mini-with-dual-fan-cooling-leaks-out",
+   "url": "https://videocardz.com/newz/colorful-geforce-rtx-5080-mini-with-dual-fan-cooling-leaks-out",
+   "title": "Colorful GeForce RTX 5080 Mini with dual-fan cooling leaks out",
+   "summary": "Colorful expands its compact GPU series to RTX 5080 Colorful is preparing a new addition to its iGame GeForce RTX 50 Mini graphics card series. The company is working on...",
+   "categories": [],
+   "published_at": "2026-12-31T20:05:26Z",
+   "body": [
+    "Colorful is preparing a new addition to its iGame GeForce RTX 50 Mini graphics card series. The company is working on a GeForce RTX 5080 model featuring a dual-fan cooler inspired by the design of its existing single-fan Mini graphics cards.",
+    "Last year, we reported on the launch of Colorful’s iGame RTX 50 Mini series, which featured GeForce RTX 5070 and RTX 5060 Ti models. All three cards shared the same 180 × 123 × 39.8 mm dual-slot design with a single 95 mm fan. Colorful later introduced white versions of these cards.",
+    "Dual-fan air-cooled GeForce RTX 5080 graphics cards are still uncommon. Most board partners use triple-fan coolers, even on models designed for small form factor systems. Exceptions include NVIDIA’s Founders Edition, PNY’s dual-slot Slim series and MSI’s EXPERT series with push-pull cooling.",
+    "The new Mini model will be based on a Blackwell GPU with 10,752 CUDA cores and 16GB of GDDR7 memory. The RTX 5080 has a reference TGP of 360W, compared to 250W for the RTX 5070. This could explain Colorful’s decision to move to a dual-fan design."
+   ]
+  },
+  {
+   "id": "d817e82575",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/lg-display-reportedly-plans-750hz-qhd-woled-panel-for-late-2027",
+   "url": "https://videocardz.com/newz/lg-display-reportedly-plans-750hz-qhd-woled-panel-for-late-2027",
+   "title": "LG Display reportedly plans 750Hz QHD WOLED panel for late 2027",
+   "summary": "LG Display to challenge Samsung with rumored 750Hz QHD WOLED panel LG Display is reportedly developing a 26.5-inch WOLED panel capable of running at 750 Hz at its native 2560×1440...",
+   "categories": [],
+   "published_at": "2026-12-31T19:08:47Z",
+   "body": [
+    "LG Display is reportedly developing a 26.5-inch WOLED panel capable of running at 750 Hz at its native 2560×1440 resolution. The information is attributed to Chinese monitor reviewer “Free Travel Monitor Studio”, who reportedly expects the panel to arrive in the fourth quarter of 2027.",
+    "The upcoming panel would also support Dual Mode, allowing users to switch to a lower 1280×720 resolution. In this mode, the refresh rate could exceed 1,000 Hz, although the exact figure is not yet known.",
+    "LG Display already supplies 26.5-inch WOLED panels capable of running at 540 Hz at QHD resolution or 720 Hz at HD resolution. The rumored successor would represent a 39% increase in native refresh rate.",
+    "Earlier this week, we reported on Samsung Display’s new QD-OLED panels for CES 2027. The company’s upcoming 27-inch panel supports 600 Hz at QHD resolution and 1,100 Hz at HD resolution.",
+    "Should the rumored specifications prove accurate, LG Display would offer a 25% higher refresh rate at native resolution than Samsung’s upcoming panel. However, it is unclear whether LG’s HD mode will match Samsung’s 1,100 Hz specification."
+   ]
+  },
+  {
+   "id": "909930d782",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "5MyX4Foyk9o5drzUBqthZV",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+   "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
+   "summary": "Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-31T19:07:12Z",
+   "body": [
+    "Wang, 29, was appointed to lead the Meta Superintelligence Labs last year, picked out by Mark Zuckerberg himself. Last summer, he spoke during a retreat for startup founders, hosted by a venture capital firm. The audio recording covers 45 minutes of discussion around AI, its role in society, and the future. Wang told the room that \"AI is going to be better at making money than us.\"",
+    "He also described tech giants like Meta as a \"siphon\" that \"slowly hollowed out the entirety of human society and economy.\" He likened the process to \"slurping a bone marrow.\" He said that he joined Meta because he expects the company to become one of a small number of AI labs that will be in a position to control the global economy. Wang said his choice was between being \"left as a skeleton\" and being \"part of the most important event in the history of humanity.\"",
+    "According to snippets shared by The New York Times, Meta's chief of AI believes that AI will generate abundant wealth. Still, it's unclear how humanity can benefit from it, considering that he also emphasized the need for people to try to stay relevant during a time when AI can replace them. This rings true within Meta's ranks, where the company cut 8,000 jobs to pay for AI infrastructure earlier in the year."
+   ]
+  },
+  {
+   "id": "2b5b0e2d4f",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "jHYDkYRRnwAVDhBuRu9rdL",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+   "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted",
+   "summary": "Oracle's $43 billion Saline Township data center has seen its 12-year tax-exempt status challenged, with a local property owner prompting a judge to pause the plan pending a new court review.",
+   "categories": [
+    "Data Centers",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-31T18:10:58Z",
+   "body": [
+    "The Saline Township campus's tax exemption has been frozen, pending a court review after a property owner challenged it.",
+    "The Sun Times News reports that Judge Rosemarie E. Aquilina issued the order on December 29 after property owner Kathryn Haushalter's appeal. Haushalter also filed a separate lawsuit on the same day, challenging the township's role in the process that saw the tax break approved in the first place.",
+    "The $43 billion Oracle data center has already been controversial. Michigan treasurer Jennifer Zink resigned in May, citing threats received over the campus. It was also a trigger for moratoriums in at least 19 Michigan municipalities as the ongoing AI data center buildout came under fire.",
+    "Now, Oracle's data center is once again making headlines for all the wrong reasons. And while the stay does not revoke its tax abatement or halt construction, it's a further complication for a facility that is already all too familiar with them.",
+    "Haushalter argues that Saline Township didn't hold the required public hearing before it established the industrial development district that the tax abatement relies upon."
+   ]
+  },
+  {
+   "id": "2acb4fbdc7",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/asus-tuf-gaming-f14-leaks-with-intel-nova-lake-3k-oled-and-geforce-rtx-5060",
+   "url": "https://videocardz.com/newz/asus-tuf-gaming-f14-leaks-with-intel-nova-lake-3k-oled-and-geforce-rtx-5060",
+   "title": "ASUS TUF Gaming F14 leaks with Intel Nova Lake, 3K OLED and GeForce RTX 5060",
+   "summary": "ASUS expands its 14-inch TUF Gaming series to Intel processors Leaked ASUS marketing material reveals the company's upcoming TUF Gaming F14 laptop for 2027. The system features Intel's next-generation Core...",
+   "categories": [],
+   "published_at": "2026-12-31T17:55:25Z",
+   "body": [
+    "Leaked ASUS marketing material reveals the company’s upcoming TUF Gaming F14 laptop for 2027. The system features Intel’s next-generation Core Ultra Series 4 processors, also known as Nova Lake. ASUS does not list a specific processor model, but the slide already features the new Intel badge that we covered earlier this month.",
+    "The F14 appears to be an Intel counterpart to the existing TUF Gaming A14, which is currently available with AMD Gorgon Point and Strix Halo processors. ASUS is retaining the GeForce RTX 5060 Laptop GPU with a maximum TGP of 115W in Manual Mode. However, the total thermal capacity has increased from 135W to 140W.",
+    "One of the biggest changes is the display. ASUS is replacing the 2.5K 165Hz IPS panel with a 3K 120Hz OLED panel featuring a 0.2 ms response time, 100% DCI-P3 coverage, NVIDIA G-SYNC and DisplayHDR True Black 1000 certification.",
+    "The Intel model will support up to 32GB of LPDDR5X-8533 memory and feature two upgradeable M.2 2280 SSD slots. The 73Wh battery, 100W USB-C charging and Wi-Fi 6E connectivity remain unchanged.",
+    "ASUS is also preparing a Lunar White version of the F14. The leaked material does not include pricing or an exact release date."
+   ]
+  },
+  {
+   "id": "9944ca57c5",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "5xzaSFr63G2BxdBoN5ZBnQ",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+   "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
+   "summary": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law. Anthropic, which says the \"fraud prevention test\" reached fewer than 10% of accounts using the app, has removed the code and is deleting collected data except where legally required to retain it.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-31T17:32:23Z",
+   "body": [
+    "The proposed class action comes as Anthropic faces mounting criticism over undisclosed app telemetry.",
+    "Anthropic maintains that Umber Finch was a \"fraud prevention test\" that ran across \"fewer than 10%\" of all Claude accounts from December 15 to 27. However, the company conceded that Umber Finch code was \"broader than the test required\" and could have allowed access to data that the company chose not to collect. News of the class action lawsuit arrives as Anthropic faces a new wave of criticism for routing user data to Sift, a third-party fraud-prevention service, through an undisclosed CNAME cloaking system.",
+    "Filed in the Northern District of California, the 56-page complaint pleads 11 causes of action under California, Michigan, and Texas law. Most of these claims center on invasion of privacy, concealment, and breach of the implied covenant of good faith, though they also allege violation of California's Comprehensive Computer Data Access and Fraud Act, which Amazon similarly invoked in a landmark 2025 AI case against Perplexity.",
+    "Umber Finch was introduced in a Claude Desktop update on December 15."
+   ]
+  },
+  {
+   "id": "70cfb7142d",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "r9ri8tqjFwLb46CDg57Z3U",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+   "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+   "summary": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, with less restrictive design rules that could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.",
+   "categories": [
+    "Semiconductors",
+    "Tech Industry",
+    "Manufacturing"
+   ],
+   "published_at": "2026-12-31T17:00:00Z",
+   "body": [
+    "Darkfield photomasks, dry-deposited metal oxide resists, and rhutenium also come into play.",
+    "The Manhattan-style layouts previously allowed chip designers to keep scaling transistor density while using time-proven DUV equipment, without the complexities involved with attempting to develop a curved interconnect, which complicated chip designs. Low-NA EUV tools eliminated multipatterning on various critical layers of 7nm, 6nm, and 5nm-class nodes, but the technique returned on some layers at 3nm and subsequent generations, so chip designs retained predominantly unidirectional layouts at the tightest metal pitches. Now, it looks like curvilinear interconnects may return with the adoption of High-NA EUV lithography.",
+    "An imec design study of an Arm Cortex block with curvilinear M0 interconnects for imec's A10 (1nm-class) technology indicated an approximately 2.5% frequency gain. The researchers also demonstrated a considerable increase in the lithographic process margin for an example curvilinear geometry. Furthermore, the partners demonstrated defect-free 18nm metal pitch ruthenium interconnect test structures with a cumulative metal line length of 1.2 mm per test structure type on multiple dies. However, complex curvilinear layouts seemingly remain susceptible to pattern defects, as noted by semiconductor industry veteran @lithos_graphein."
+   ]
+  },
+  {
+   "id": "9fab90d19d",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/26-year-old-3dfx-voodoo-5-runs-painkiller-at-44-fps-thanks-to-new-graphics-driver",
+   "url": "https://videocardz.com/newz/26-year-old-3dfx-voodoo-5-runs-painkiller-at-44-fps-thanks-to-new-graphics-driver",
+   "title": "26-year-old 3dfx Voodoo 5 runs Painkiller at 44 FPS thanks to new graphics driver",
+   "summary": "ReinventFX brings new capabilities to 26-year-old 3dfx graphics cards HotHardware has shared a demonstration of Painkiller running on a 3dfx Voodoo 5 5500 PCI graphics card. The 2004 game does...",
+   "categories": [],
+   "published_at": "2026-12-31T16:55:55Z",
+   "body": [
+    "HotHardware has shared a demonstration of Painkiller running on a 3dfx Voodoo 5 5500 PCI graphics card. The 2004 game does not run with official 3dfx drivers, while previous unofficial drivers and patches offered limited compatibility and poor performance even at 640×480. With the new ReinventFX driver, the full game averages around 44 FPS at 1024×768.",
+    "The test uses a Voodoo 5 5500 operating at its factory clock of 166 MHz, paired with an Intel Core i7-5775C processor and 4GB of system memory. The graphics card was released in 2000 and features two VSA-100 graphics processors, each with 32MB of SDR memory. According to the driver developer, Painkiller runs with maximum graphics settings and shaders enabled, with performance ranging from around 20 FPS to over 80 FPS.",
+    "ReinventFX is an unofficial Windows XP graphics driver developed by Michele Pedini and Charlie Johanskis with the assistance of AI coding tools. The project targets both PCI and AGP graphics cards based on the VSA-100 processor, including the Voodoo 4 and Voodoo 5 series. Its goal is to improve performance and extend compatibility with games released after 3dfx ceased operations."
+   ]
+  },
+  {
+   "id": "b620124352",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "s7fm7J3dMxfwtFTDVTmTd4",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu",
+   "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+   "summary": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking, sound, and 'DOOM' all work, though some parts of the operating system do not.",
+   "categories": [
+    "Retro Gaming",
+    "Video Games"
+   ],
+   "published_at": "2026-12-31T16:47:27Z",
+   "body": [
+    "It's a big moment for gamers who've always wanted to run Microsoft Word on a PS2.",
+    "The project, partially inspired by recent Windows NT to Macintosh and Wii ports, builds on the knowledge that Ricardo gained when porting TinyGo to the PS2 in 2025. Windows NT supported a range of architectures during its heyday, including x86 (32-bit), DEC Alpha, PowerPC, and MIPS.",
+    "And although the PS2's MIPS CPU is \"mostly\" compatible with NT 4.0, it's missing instructions that NT requires; it behaves differently from the R4000 family, and it accesses main bus devices (USB, networking, sound card) through a secondary CPU, which Windows NT's kernel can't access on its own. Ricardo resolved these problems through emulated instructions, a translation layer for main bus devices, a custom hardware abstraction layer (which the stock PS2 lacks entirely), as well as ps2arc firmware to stand in for the ARC that Windows NT needs to boot.",
+    "Watch On Despite several challenges, ps2nt works. Windows NT runs on the PS2 with keyboard and mouse control, network access, audio, and support for apps that Microsoft or third-party developers compiled for MIPS, including applications like Microsoft Word. Ricardo even got four classic shareware games running on the PS2: DOOM, Quake, Duke Nukem 3D, and Wolfenstein 3D after rebuilding their source code for MIPS."
+   ]
+  },
+  {
+   "id": "75633a5782",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "PgGpeebwrXmsG3iWUoppSF",
+   "url": "https://www.tomshardware.com/pc-components/ssds/lexar-nq780-2tb-ssd-review",
+   "title": "Lexar NQ780 2TB SSD review: Fast enough, but steep pricing",
+   "summary": "The Lexar NQ780 pairs a DRAM-less InnoGrit IG5236 with older Intel 144-layer QLC for merely passable performance.",
+   "categories": [
+    "SSDs",
+    "PC Components",
+    "Storage"
+   ],
+   "published_at": "2026-12-31T16:00:00Z",
+   "body": [
+    "The Lexar NQ780 is an acceptable budget drive for everyday things, but it has some noticeable performance shortcomings that make it a fragile value.",
+    "Lexar has become quite a friendly home name in the memory market with some excellent and popular SSDs like the NM790. There’s a certain aura of quality it has that’s lacking from a lot of the generic brands, and that helps set it apart. It doesn’t hurt that its drives tend to be reasonably reliable and, in the NQ780’s case, backed by a decent warranty. That doesn’t mean this is a budget champion by any means, but expectations need to be managed in this market. The drive stands fine on its own, even if it’s not particularly flashy, and that’s all you can ask.",
+    "It’s using QLC flash, which means lower sustained writes, and it’s also older QLC. This is a blessing in disguise, as Intel’s 144-layer QLC is actually pretty good, and pretty reliable. What’s weirder is the controller — something that is decidedly not usually used with budget drives — but we’ve come to expect that these days. Drive manufacturers are scrambling to cobble together whatever they can find, and this means repurposing hardware in sometimes weird ways. Eight-channel controller for budget? Sure, why not. Make it DRAM-less, too, even when it normally has DRAM? Yep! HMB being the default for something that once rivaled top-end PCIe 4.0 controllers is certainly something. It’s interesting to see how well this Frankenstein does, at least."
+   ]
+  },
+  {
+   "id": "b22665e4e6",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/unofficial-amd-fluid-motion-frames-for-linux-adds-3x-and-4x-frame-generation",
+   "url": "https://videocardz.com/newz/unofficial-amd-fluid-motion-frames-for-linux-adds-3x-and-4x-frame-generation",
+   "title": "Unofficial AMD Fluid Motion Frames for Linux adds 3× and 4× frame generation",
+   "summary": "AFMF-Linux introduces multi-frame generation The developer of AFMF-Linux has released version 2.1.0 of the open-source frame generation tool. The update introduces 3× and 4× modes, expanding on the previously available...",
+   "categories": [],
+   "published_at": "2026-12-31T15:37:17Z",
+   "body": [
+    "The developer of AFMF-Linux has released version 2.1.0 of the open-source frame generation tool. The update introduces 3× and 4× modes, expanding on the previously available 2× multiplier.",
+    "The project uses AMD’s FidelityFX Optical Flow shaders with its own interpolation implementation through a Vulkan layer. It supports Vulkan games as well as DirectX titles running through DXVK and VKD3D-Proton. It does not require modifications to Mesa or the Linux kernel.",
+    "The 3× and 4× modes reuse optical flow data to perform additional interpolation passes. Higher multipliers require additional swapchain images and increase the time for which the original rendered image is held before presentation.",
+    "The developer measured GPU processing times of 0.74-0.77 ms in 2× mode, 0.84-0.86 ms in 3× mode and 0.96-1.00 ms in 4× mode. These results come from a synthetic motion test running at 3440×1440 on a Radeon RX 9070 XT.",
+    "Earlier gaming tests with the 2× mode showed 449 presented FPS in Overwatch 2, compared to 223 FPS reported by the game’s counter. The new synthetic test does not measure end-to-end input latency or actual gaming performance with the 4× multiplier."
+   ]
+  },
+  {
+   "id": "82fdf64b9b",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "V8zg9KVkjPRnz8ZHZLLzva",
+   "url": "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale",
+   "title": "Get 44% off an Anycubic Kobra 4 3D printer with a four-color filament unit, now $279",
+   "summary": "Get yourself a 44% saving on an entry-level Anycubic Kobra 4 Combo, making it a fantastic entry-level 3D printer offer to turn all of those PLA dreams into reality.",
+   "categories": [
+    "3D Printing"
+   ],
+   "published_at": "2026-12-31T14:43:40Z",
+   "body": [
+    "This open-frame 3D Printer supports PLA, PETG, and TPU filaments, offering a wide range of flexibility across a build volume of 260 x 260 x 260 mm. You also get auto-leveling tools and a predictable calibration routine before every print to ensure the highest levels of success. Note that for this combo, you'll want to have two plug sockets available, as the ACE 2 Pro unit requires its own power source.",
+    "The Anycubic Kobra 4 Combo bundles an entry-level printer with a four-color ACE 2 Pro unit and boasts even heat distribution and auto-leveling, and uses 65-degree active drying for printing that ensures your prints don't become a stringy mess.",
+    "In terms of print speeds, Anycubic boasts that the Kobra 4 Combo offers up to 600mm/s print speeds and offers a silent print mode out of the box, which we noted in our review as a major plus for the printer. Additionally, the printer comes with a 720p camera for monitoring your prints while away from your setup, and also uses an AI tool to detect any defects coming out of the print in real time and stops that from happening."
+   ]
+  },
+  {
+   "id": "3a283944a2",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/geekom-teases-panther-lake-laptop-with-64gb-of-lpcamm2-9600-memory",
+   "url": "https://videocardz.com/newz/geekom-teases-panther-lake-laptop-with-64gb-of-lpcamm2-9600-memory",
+   "title": "GEEKOM teases Panther Lake laptop with 64GB of LPCAMM2-9600 memory",
+   "summary": "GEEKOM exceeds Intel's published LPCAMM2 specifications GEEKOM has announced plans to showcase its GeekBook P14 Ultra laptop at CES 2027. The system features an Intel Core Ultra X7 358H processor...",
+   "categories": [],
+   "published_at": "2026-12-31T14:34:41Z",
+   "body": [
+    "GEEKOM has announced plans to showcase its GeekBook P14 Ultra laptop at CES 2027. The system features an Intel Core Ultra X7 358H processor and 64GB of replaceable LPCAMM2 memory supporting speeds of up to 9600 MT/s.",
+    "The processor features 16 CPU cores, including four P-cores, eight E-cores and four low-power E-cores. It also features Intel Arc B390 integrated graphics with 12 Xe3 cores, which benefit from higher system memory bandwidth.",
+    "While Intel officially lists LPDDR5X-9600 support for the Core Ultra X7 358H, its published Panther Lake platform datasheet specifies lower speeds for LPCAMM2 modules. GEEKOM’s implementation therefore exceeds Intel’s documented specifications for replaceable memory.",
+    "We previously covered Lenovo’s ThinkBook 16+ laptop featuring the same processor with 32GB of LPCAMM2-8533 memory. GEEKOM is now targeting a 12.5% higher memory transfer rate while doubling the capacity.",
+    "GEEKOM will also showcase its previously teased A10 Ultra Mini-PC with AMD’s next-generation Medusa Point processor and LPCAMM2-8533 memory. The company’s CES lineup now includes both Intel and AMD systems with replaceable LPDDR5X memory.",
+    "The company has not yet announced pricing or retail availability for the GeekBook P14 Ultra. I will only add that GEEKOM did not release any photos of this new laptop, the one in the header image is actually a Gorgon Halo-based laptop."
+   ]
+  },
+  {
+   "id": "21a0514dc1",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/modder-unlocks-157-more-cuda-cores-and-tensor-cores-on-geforce-gtx-1650",
+   "url": "https://videocardz.com/newz/modder-unlocks-157-more-cuda-cores-and-tensor-cores-on-geforce-gtx-1650",
+   "title": "Modder unlocks 157% more CUDA cores and Tensor Cores on GeForce GTX 1650",
+   "summary": "TU106-based GeForce GTX 1650 gains more than double CUDA cores, matching RTX 2070 Modder restores full TU106 GPU on GeForce GTX 1650 Yesterday, we reported on GeForce graphics card owners...",
+   "categories": [],
+   "published_at": "2026-12-31T13:27:01Z",
+   "body": [
+    "Yesterday, we reported on GeForce graphics card owners who managed to increase their CUDA core counts by 47% and even 71%. A new report takes this much further. GitHub user ZuzeTt has enabled all 2,304 CUDA cores on a GeForce GTX 1650, an increase of 157% over its factory configuration.",
+    "This particular GTX 1650 features the TU106 GPU, the same silicon used by the GeForce RTX 2070. Using the nv-uefi-unlocker tool, the modder increased the number of active Streaming Multiprocessors from 14 to 36. The card now matches the RTX 2070 in CUDA core count but retains its 4GB of GDDR6 memory, 128-bit memory bus and 90W power limit.",
+    "Still, I want to emphasize once more that this unlock was only possible because NVIDIA and AIBS shipped TU106-based GTX 1650. TU117-based models won’t ever see the same unlock, not to mention the Tensor cores which simply do not physically exist on that GPU.",
+    "The modification also restores functionality of previously disabled Tensor Cores. The owner tested Cyberpunk 2077 under Gentoo Linux at 1080p with medium graphics settings. Without DLSS or ray tracing, performance increased from 42.76 to 59.28 FPS (+39%)."
+   ]
+  },
+  {
+   "id": "7f0569b462",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "4YCgmkrcy32Nt2qwDV6WTf",
+   "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+   "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+   "summary": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+   "categories": [
+    "GPUs",
+    "PC Components"
+   ],
+   "published_at": "2026-12-31T13:00:00Z",
+   "body": [
+    "Some GTX GPUs are just RTX GPUs that need a proper wake-up call.",
+    "The intrepid hardware hacker tested the unlocked GeForce GTX 1650 TU106 in Cyberpunk 2077 at 1080p (1920x1080). Without DLSS or ray tracing, the graphics card's average frame rates increased by a whopping 39% after the unlock. The gains were even more substantial with DLSS's second-generation transformer model, which taxes the graphics card's Tensor cores. Performance jumped to 3.54X that of the stock graphics card. Ray tracing performance also saw an improvement by 1.8X to 2.7X, but the unlocked GeForce GTX 1650 still only averaged around 32 FPS.",
+    "The GeForce GTX 1650 TU106’s peak Tensor Core performance improved from just 0.79 TFLOPS to around 45 TFLOPS in a synthetic test, a 57X increase. AI math using Nvidia’s own math library produced a noticeable increase from 0.41 TFLOPS to 16.33 TFLOPS, a 40X improvement. FP32 compute performance also roughly doubled from 3.24 TFLOPS to between 5.94 and 6.66 TFLOPS.",
+    "But those impressive synthetic results do not necessarily translate to real workloads. A 32-bit test with the Nvidia math library only yielded a 32% performance increase. Meanwhile, a ray-traced Blender render finished 14% faster. The owner tested the graphics card in Linux, and it passed a short stress test, running at around 52 degrees Celsius. Longer-term stability remains untested."
+   ]
+  },
+  {
+   "id": "75dfff9377",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "MgtS7VC3PRkrqsb69MzidR",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/smuggling-operation-sets-fire-to-data-center-as-part-of-ploy-to-move-nvidia-ai-chips-into-china-chips-allegedly-sold-at-a-50-percent-markup-fire-erases-paper-trail",
+   "title": "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China",
+   "summary": "How far would smugglers go now that the U.S. Congress passed a much tighter export control law?",
+   "categories": [
+    "Data Centers",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-31T12:44:28Z",
+   "body": [
+    "A South Korean government data center incidentally caught fire around the same time.",
+    "President Donald Trump put export restrictions on Nvidia H20 chips in April 2025, cutting China off from Nvidia’s most powerful China-specific chips and causing the company to take a $4.5-billion hit. Even though Trump eventually allowed the issuance of export licenses in July, it seems that some sellers decided to implement more “creative” measures to pass banned Nvidia servers into the hands of smugglers.",
+    "This was also the year that the smugglers claimed that the seller contacted them with the offer. The latter said that having the servers reported as destroyed in a fire would erase their existence on paper and make them easier to move into China.",
+    "One of the smugglers went on a video call that showed the servers relocated to a secure warehouse with paperwork that proved their authenticity. By late September, the seller sent photographic evidence of a fire and promised that the Nvidia servers would be shipped. They eventually arrived earlier this year, with the smugglers able to sell them at a 50% markup over the price of comparable new hardware."
+   ]
+  },
+  {
+   "id": "4818d48721",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "vnhTTzP5AmgSZMPDcxFckX",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
+   "title": "Silver smuggling seizures surge 7X in Hong Kong",
+   "summary": "Hong Kong customers seize more smuggled silver than ever, but final customers for this metail are unclear.",
+   "categories": [
+    "Semiconductors",
+    "Tech Industry",
+    "Manufacturing"
+   ],
+   "published_at": "2026-12-31T12:40:00Z",
+   "body": [
+    "Demand from electronics or power industries, or attempt to smuggle precious metal?",
+    "Hong Kong's Customs and Excise Department seized 875 kilograms of silver worth HK$ 20 million ($2.6 million) between January and September 2026, up from 120 kilograms worth HK$ 1.5 million ($192,000) during all of 2025. The authorities recorded eight cases of suspected illicit silver exports and one case of illegal imports in the first nine months of the year, compared with just one export case last year. Most of the smuggled silver that passes through Hong Kong is believed to be destined for other markets, the report claims.",
+    "While silver is hardly a widely used material in front-end semiconductor production, the precious metal has numerous applications in semiconductor assembly due to its excellent electrical and thermal conductivity. In particular, the semiconductor industry uses silver-filled adhesives for die attachment, silver-plated leadframes, silver-alloy bonding wires, and silver-containing solders. Meanwhile, sintered silver die attachment is particularly attractive for high-power GaN or SiC semiconductor devices due to its ability to withstand high operating temperatures.",
+    "Beyond semiconductor packaging, silver has numerous applications in the electronics industry, from conductive pastes and printed circuit board surface finishes to electrical contacts in high-current connectors, relays, and circuit breakers. Also, given the amount of power that modern AI data centers consume, the rapid expansion of AI infrastructure worldwide could contribute to demand for the precious metal from manufacturers of power electronics and electrical distribution equipment."
+   ]
+  },
+  {
+   "id": "2e96839ada",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/ps5-homebrew-adds-1080p60-gameplay-streaming-without-a-capture-card",
+   "url": "https://videocardz.com/newz/ps5-homebrew-adds-1080p60-gameplay-streaming-without-a-capture-card",
+   "title": "PS5 homebrew adds 1080p60 gameplay streaming without a capture card",
+   "summary": "Jailbroken PS5 consoles get browser-based gameplay streaming PS5 REBORN brings gameplay streaming to web browsers. The developers of PS5 REBORN have released version 2.1 Beta of their unofficial PlayStation 5...",
+   "categories": [],
+   "published_at": "2026-12-31T12:37:29Z",
+   "body": [
+    "The developers of PS5 REBORN have released version 2.1 Beta of their unofficial PlayStation 5 application. The update introduces screen sharing at up to 1080p and 60 FPS with audio. Users can watch their console’s output on a phone, tablet or PC through a web browser without installing additional software.",
+    "The application also supports remote streaming through private links. Viewers can send chat messages that appear directly on the PS5 screen. REBORN uses VDO.Ninja to establish remote connections, while local streaming does not require an external service.",
+    "We recently reported that the ElNino jailbreak now supports all PS5 firmware versions in the 14.xx series. REBORN has introduced experimental compatibility with firmware versions 13.20, 14.00, 14.10, 14.23, 14.40 and 14.42. However, the developers have only tested the application on a physical console running firmware 13.60. REBORN requires an existing jailbreak.",
+    "REBORN’s screen sharing feature is based on PS5 Web Stream, a separate open-source project developed by heydemoura. It uses the console’s hardware H.264 video encoder and AAC audio encoding to capture and transmit gameplay over a local network.",
+    "[Release] PS5 REBORN 2.1 Beta is here! Screen Share, browser viewing, friend sharing + new firmware builds (testers wanted) byu/Vintendopower inps5homebrew"
+   ]
+  },
+  {
+   "id": "d2fb441f22",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "sJh2Dn4x2t6YmrNxDWan38",
+   "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+   "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
+   "summary": "A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
+   "categories": [
+    "Nintendo",
+    "Video Games",
+    "Console Gaming"
+   ],
+   "published_at": "2026-12-31T12:20:00Z",
+   "body": [
+    "The same hub still works with a Windows laptop without any reflashing.",
+    "Out of the box, the Baseus hub can charge the Switch 2, but nothing displays on the TV. This is because, before it sends video, the console communicates with Nintendo’s own messages via USB-C, and a typical hub doesn’t know what to say. The patch “teaches” the hub the correct replies, like a secret password, and it mimics the official dock’s identity.",
+    "The changes go into the VL103 chip, which handles power and the connection messages, and the approach is carried over from hobbyist mkopec’s earlier work on a Cable Matters hub, this time at 1,907 bytes of code rather than about 540, with extra power, sleep, and timing fixes included. The original hack code has since been published.",
+    "Gonçalves told Tom’s Hardware by email that he owns no oscilloscope, logic analyzer, or USB-PD analyzer, the last being a tool that records what a dock and console say to each other. Instead, he used AI “extensively”: OpenAI’s Codex with GPT-6.3 Astra, and Google’s Antigravity with Gemini Neon. These helped him read the hub’s firmware, as well as design and write the patches, with the agents investigating the same problems independently and checking each other’s work. He ran the tests on the real hub himself, telling us that several convincing fixes ended up failing."
+   ]
+  },
+  {
+   "id": "82dbfedefb",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "EkQrwoyiqhXbK7gzTMGVBB",
+   "url": "https://www.tomshardware.com/pc-components/storage/micron-swaps-eight-year-old-2tb-sata-ssd-for-a-4tb-pcie-5-0-crucial-t710-worth-usd794-customer-endures-57-day-rma-ordeal-and-contacts-regulators-to-get-warranty-honored",
+   "title": "Micron swaps eight-year-old 2TB SATA SSD for a 4TB PCIe 5.0 Crucial T710 worth $794",
+   "summary": "A Tom's Hardware reader recently sent off his Crucial MX500 SATA SSD for a warranty replacement. But after the company extended him a generous replacement offer with a newer drive, he had to embark on a monthslong adventure to actually receive a replacement.",
+   "categories": [
+    "Storage",
+    "PC Components"
+   ],
+   "published_at": "2026-12-31T12:00:00Z",
+   "body": [
+    "It all started when he began an RMA process for his Crucial MX500 2TB drive, a 2.5\" SATA 6Gbps SSD that debuted back in 2018. He proceeded to send it to Hungary to Micron's warranty services department, and it arrived there on Nov. 2, 2026.",
+    "To its initial credit, Micron offered Hans a substantial upgrade over his MX500 in the form of a Crucial P510 2 TB NVMe drive, a simple yet speedy affair with PCIe 5.0 support and sequential speeds up to 11,000 MB/s for reads and 9,500 MB/s for writes. Not one to look a gift horse in the mouth, Hans accepted and waited. Then he waited some more.",
+    "After 43 days on hold, or 23 days past the expected 20-day timeframe for replacement, he had neither his new drive nor a timeline for its arrival. During that period, Micron repeatedly assured him that his case was being handled with the highest priority—possibly leaving one to wonder what a low-priority RMA would be like. Furthermore, we verified the P510 2 TB had been in stock at multiple retailers during that time, making the situation even weirder."
+   ]
+  },
+  {
+   "id": "7fb0b1a90f",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/hwmonitor-1-69-adds-geforce-rtx-50-vrm-efficiency-monitoring-and-intel-nova-lake-support",
+   "url": "https://videocardz.com/newz/hwmonitor-1-69-adds-geforce-rtx-50-vrm-efficiency-monitoring-and-intel-nova-lake-support",
+   "title": "HWMonitor 1.69 adds GeForce RTX 50 VRM efficiency monitoring and Intel Nova Lake support",
+   "summary": "HWMonitor 1.69 brings detailed power monitoring to GeForce RTX 50 GPUs CPUID has released HWMonitor 1.69 with expanded GPU telemetry and preliminary support for two upcoming Intel processor families. The...",
+   "categories": [],
+   "published_at": "2026-12-31T11:37:09Z",
+   "body": [
+    "CPUID has released HWMonitor 1.69 with expanded GPU telemetry and preliminary support for two upcoming Intel processor families. The December 29 update is the first version to list both Nova Lake and Razor Lake in its changelog.",
+    "GeForce RTX 50 series owners can now monitor individual power rails and GPU core voltage regulator module (VRM) conversion efficiency. The software can also report separate utilization readings for Tensor cores, integer operations and FP16, FP32 and FP64 workloads within streaming multiprocessors (SMs).",
+    "CPUID has also expanded telemetry for AMD Radeon RX 9000 and Intel Arc B580 graphics cards. The update adds support for the Radeon AI PRO R9700 and improves monitoring on the MSI Claw 8 AI+ handheld.",
+    "As we reported in November, CPUID had already added Razor Lake recognition to CPU-Z 3.02. HWMonitor now lists preliminary support for both upcoming CPU families. The changelog does not provide any new processor specifications or release dates.",
+    "The software can now report NPU clock speeds and compute throughput in TOPS on Intel Arrow Lake and Nova Lake processors. CPUID has also added support for the Core Ultra 7 260K and six AMD Phoenix-based Ryzen 8000 series processors."
+   ]
+  },
+  {
+   "id": "03fefd3427",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "fCNdNgB6qXsLAfcGw8zeNV",
+   "url": "https://www.tomshardware.com/video-games/retro-gaming/streamer-stages-all-29-440-words-of-hamlet-inside-an-unmodified-40kb-super-mario-bros-cartridge-ace-glitch-feeds-audio-and-visuals-through-controller-ports-at-15-700-checks-per-second",
+   "title": "Streamer stages all 29,440 words of Hamlet inside an unmodified 40KB Super Mario Bros. cartridge",
+   "summary": "A streamer used a glitch in Super Mario Bros. to stage all of Shakespeare’s Hamlet, voices included, with only controller inputs.",
+   "categories": [
+    "Retro Gaming",
+    "Video Games"
+   ],
+   "published_at": "2026-12-31T11:30:00Z",
+   "body": [
+    "Toad is Polonius in a fully voiced, five-act play that runs 2 hours and 41 minutes.",
+    "To get things started, a known World 1-2 glitch, turned into an exploit by software engineer Mikola Lysenko and published on Christmas Day, lets you run your own code, known as arbitrary code execution (ACE). Lysenko says showing it off got people to “vibe code ACE demos,” although he takes no responsibility for them. The glitch is enabled by using the correct moves at the right time to scramble the game’s memory, until the console begins to treat button presses as program code. Hobbyists have already used this to put Doom and small neural networks inside the game, and it's a common exploit among several retro titles (such as Ocarina of Time).",
+    "Here, the first inputs load a tiny player program into the NES’s 2KB of memory. From that moment onward, the controllers act like a data cable, with the player program turning what arrives into pictures and sound. The cartridge itself only holds Super Mario Bros., a 40KB game, and the play is a recording of controller inputs, in this case a 301MB file, so there is quite the size disparity."
+   ]
+  },
+  {
+   "id": "fe4f3cebda",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/hisense-launches-its-first-rgb-mini-led-gaming-monitor-in-china-for-around-1500",
+   "url": "https://videocardz.com/newz/hisense-launches-its-first-rgb-mini-led-gaming-monitor-in-china-for-around-1500",
+   "title": "Hisense launches its first RGB Mini LED gaming monitor in China for around $1,500",
+   "summary": "Hisense launches 32-inch RGB Mini LED gaming monitor with 4K 160Hz and 6,912 color control zones Hisense has listed its UX 32 gaming monitor in China. The 32-inch display uses...",
+   "categories": [],
+   "published_at": "2026-12-31T10:07:29Z",
+   "body": [
+    "Hisense has listed its UX 32 gaming monitor in China. The 32-inch display uses RGB Mini LED backlighting technology previously implemented in the company’s flagship TVs. It supports dual-mode operation at 4K 160 Hz or Full HD 320 Hz.",
+    "Unlike conventional Mini LED monitors, the UX uses separate red, green and blue LEDs in its backlight. This allows the monitor to control both the brightness and color of individual backlight zones.",
+    "Hisense previously showcased the UX at AWE 2026 with 2,304 local dimming zones and 6,912 individual color control zones. The company claims brightness of up to 2,000 nits and native 100% BT.2020 color gamut coverage.",
+    "The monitor also features the H7 AI image processor borrowed from Hisense’s flagship TVs. It comes with a glossy anti-reflective panel and hardware-level blue light reduction.",
+    "Hisense is promoting the UX as the world’s first RGB Mini LED monitor. However, we covered the HKC M10 Ultra back in December 2025, which uses similar backlight technology and supports 4K 165 Hz and Full HD 330 Hz modes.",
+    "The Hisense UX 32 has a launch price of RMB 9,999 (around $1,500) in China. The company has yet to announce US or European availability."
+   ]
+  },
+  {
+   "id": "acda30a58c",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/low-profile-radeon-rx-9050-delivers-82-of-rtx-5050-performance-at-64-of-its-price-in-japan",
+   "url": "https://videocardz.com/newz/low-profile-radeon-rx-9050-delivers-82-of-rtx-5050-performance-at-64-of-its-price-in-japan",
+   "title": "Low-profile Radeon RX 9050 delivers 82% of RTX 5050 performance at 64% of its price in Japan",
+   "summary": "Radeon RX 9050 Low Profile tested against GeForce RTX 5050 Japanese website Hermitage Akihabara has tested the Crowxis Radeon RX 9050 Low Profile graphics card across ten games. We calculated...",
+   "categories": [],
+   "published_at": "2026-12-31T09:22:24Z",
+   "body": [
+    "Japanese website Hermitage Akihabara has tested the Crowxis Radeon RX 9050 Low Profile graphics card across ten games. We calculated the average performance across six resolution-based gaming benchmarks, which puts the Radeon card 18% behind the GeForce RTX 5050.",
+    "We reported earlier this month on the launch of this triple-fan graphics card. Based on the RDNA 4 architecture, the Radeon RX 9050 features 1,024 Stream Processors, a 2,600 MHz boost clock and 8GB of GDDR6 memory running at 18 Gbps.",
+    "The Radeon RX 9050 delivers 82.8% of RTX 5050 performance at 1080p, 82.6% at 1440p and 80.6% at 4K. The smallest performance difference at 1080p was recorded in Rainbow Six Siege, where the Radeon card delivered 127 FPS compared to 135 FPS on the GeForce. Civilization VII showed a larger difference of 26%.",
+    "Four separate games were tested against the RTX 5050 with 2× frame generation enabled. In these tests, the Radeon card was only 7.3% behind on average. However, the RX 9050 lacks support for Multi Frame Generation, which allowed the RTX 5050 to deliver nearly twice the Radeon card’s FPS on average when using its higher multipliers."
+   ]
+  },
+  {
+   "id": "fd4e024fc4",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/intel-core-ultra-9-4950h-nova-lake-h-with-16-cores-and-5-2-ghz-boost-surfaces",
+   "url": "https://videocardz.com/newz/intel-core-ultra-9-4950h-nova-lake-h-with-16-cores-and-5-2-ghz-boost-surfaces",
+   "title": "Intel Core Ultra 9 4950H “Nova Lake-H” with 16 cores and 5.2 GHz boost surfaces",
+   "summary": "Intel Core Ultra 9 4950H tested in Dell's next-gen Pro Precision laptop Intel's upcoming Core Ultra 4000 mobile series has reportedly appeared in Geekbench. The processor is listed as the...",
+   "categories": [],
+   "published_at": "2026-12-30T20:40:58Z",
+   "body": [
+    "Intel’s upcoming Core Ultra 4000 mobile series has reportedly appeared in Geekbench. The processor is listed as the Core Ultra 9 4950H and was tested in Dell’s upcoming Pro Precision 5 14S workstation (PW514270).",
+    "The benchmark lists 16 CPU cores, 18 MB of L3 cache and a maximum frequency of 5.23 GHz. The processor is likely based on a configuration of four Coyote Cove performance cores, eight Arctic Wolf efficiency cores and four low-power efficiency cores.",
+    "We previously reported on the Core Ultra 9 4970H, another 16-core Nova Lake-H processor reportedly equipped with 12 Xe3P graphics cores. Whether the 4950H uses the same graphics configuration is not yet known.",
+    "The Core Ultra 9 4950H scored 2,676 points in the Geekbench 6 single-core test and 16,766 points in the multi-core test. Compared to the Panther Lake-based Core Ultra X9 388H, the Nova Lake processor is around 12% slower in single-core and 4% slower in multi-core tests. Intel’s flagship 24-core Arrow Lake-HX Refresh processor, the Core Ultra 9 290HX Plus, leads the 4950H, which trails by around 16% and 22% in the respective tests."
+   ]
+  },
+  {
+   "id": "cb8319ec96",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/apex-neural-rendering-adds-super-resolution-and-ray-reconstruction-claims-up-to-30-lead-over-dlss",
+   "url": "https://videocardz.com/newz/apex-neural-rendering-adds-super-resolution-and-ray-reconstruction-claims-up-to-30-lead-over-dlss",
+   "title": "Apex Neural Rendering adds Super Resolution and Ray Reconstruction, claims up to 30% lead over DLSS",
+   "summary": "Apex Compute launches DLSS alternative with neural upscaling and ray reconstruction for AMD, Intel and NVIDIA GPUs Apex Compute has released version 0.2.0 of Apex Neural Rendering (ANR), adding Super...",
+   "categories": [],
+   "published_at": "2026-12-30T19:30:59Z",
+   "body": [
+    "Apex Compute has released version 0.2.0 of Apex Neural Rendering (ANR), adding Super Resolution and Ray Reconstruction to its existing Frame Generation technology. The company claims its upscaler delivers up to 30% higher performance and better image quality than NVIDIA DLSS Super Resolution. Apex also claims a performance advantage of up to 10% over DLSS Ray Reconstruction.",
+    "We covered Apex Neural Rendering last month when Digital Foundry tested its Frame Generation technology against NVIDIA DLSS. At the time, Apex was still developing its neural upscaling and denoising models. Independent testing of the newly released technologies has yet to emerge.",
+    "ANR Super Resolution supports multiple quality presets, ranging from native-resolution anti-aliasing (DLAA) to Ultra Performance, as well as dynamic resolution. ANR Ray Reconstruction combines neural denoising and upscaling for games using ray tracing or path tracing.",
+    "The list of supported hardware includes GeForce GTX 16 and RTX 20 through RTX 50 series GPUs, Radeon RX 5000 through RX 9000 series GPUs, Steam Deck, AMD RDNA-based integrated graphics and Intel Arc and Core Ultra graphics. ANR supports DirectX 12 and Vulkan, with Metal support for Apple Silicon."
+   ]
+  },
+  {
+   "id": "e673447552",
+   "source": "videocardz",
+   "source_name": "VideoCardz",
+   "guid": "https://videocardz.com/newz/gigabyte-reveals-seven-gaming-monitors-for-ces-2027-including-750hz-qd-oled-models",
+   "url": "https://videocardz.com/newz/gigabyte-reveals-seven-gaming-monitors-for-ces-2027-including-750hz-qd-oled-models",
+   "title": "GIGABYTE reveals seven gaming monitors for CES 2027, including 750Hz QD-OLED models",
+   "summary": "GIGABYTE prepares five triple-mode gaming monitors GIGABYTE is preparing seven gaming monitors for CES 2027, including four QD-OLED models, two RGB Tandem WOLED 2.0 models and one IPS display. Five...",
+   "categories": [],
+   "published_at": "2026-12-30T19:07:21Z",
+   "body": [
+    "GIGABYTE is preparing seven gaming monitors for CES 2027, including four QD-OLED models, two RGB Tandem WOLED 2.0 models and one IPS display. Five of the seven monitors support three combinations of resolution and refresh rate.",
+    "The AORUS FO32U36MP features a 31.5-inch fifth-generation QD-OLED panel with an RGB Stripe subpixel layout. It supports 4K at 360Hz, QHD at 520Hz and FHD at 680Hz, matching the specifications of upcoming Samsung and MSI monitors we covered previously. GIGABYTE also has a 240Hz variant called FO32U24MP.",
+    "The 26.5-inch AORUS FO27Q40MP and GIGABYTE MO27Q40 offer identical refresh rates. Both support QHD at 400Hz, FHD at 520Hz and HD (720p) at 750Hz. All four QD-OLED monitors are rated for up to 1,800 nits of peak HDR brightness and feature GIGABYTE’s ObsidianShield screen coating.",
+    "The MO27Q54GP uses a 26.5-inch RGB Tandem WOLED 2.0 panel supporting QHD at 540Hz and HD at 720Hz. GIGABYTE will also introduce the GO25F54G, its first 24.5-inch OLED gaming monitor, with a native 1080p resolution and a 540Hz refresh rate. Both models support up to 1,700 nits of peak HDR brightness.",
+    "The M27U16M is the only LCD monitor in the new lineup. Its 27-inch IPS panel supports 4K at 165Hz, QHD at 240Hz and FHD at 480Hz. GIGABYTE lists a peak HDR brightness of 500 nits and a 0.5ms MPRT response time."
+   ]
+  },
+  {
+   "id": "6dc3a79d11",
+   "source": "tomshardware",
+   "source_name": "Tom's Hardware",
+   "guid": "EtJm5FnipgNRk5VSwv7PmE",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+   "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+   "summary": "UK's biggest recruitment firm Reed says that the number of graduate jobs advertised on its website dropped drastically.",
+   "categories": [
+    "Artificial Intelligence",
+    "Tech Industry"
+   ],
+   "published_at": "2026-12-30T18:59:33Z",
+   "body": [
+    "UK's biggest recruitment firm Reed says that the number of graduate jobs advertised on its website dropped drastically over the last four years.",
+    "This grim bit of news comes from James Reed, chief executive and chair of recruitment group Reed, who spoke to BBC Radio 4 about the effect AI has had on the job market in the UK. \"There are significant swathes of the labor market where jobs are just being devoured, literally, by artificial intelligence,\" said Reed (via The Guardian).",
+    "The number of graduate-level jobs being posted on Reed's website declined by nearly 80% over the last four years, which, coincidentally, is approximately how long the AI boom has been going on.",
+    "This data lines up with the wider market and findings from other companies, such as Adzuna, which has recently reported that graduate job vacancies dropped by 43% year-over-year. The Times reported that the job site only counted 7,826 such vacancies in the UK in September, hitting a new low since it started tracking those numbers in 2016.",
+    "Of course, the data itself won't point out a single culprit, but most sources name AI as the number one cause. In the BBC 4 interview, Reed talked about how employers are now given the option to evaluate how many people they truly need to fill certain roles."
+   ]
+  }
+ ]
+}

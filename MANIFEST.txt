@@ -1,0 +1,7 @@
+updated_utc=20270102T034704Z
+keep=3
+items=1289
+kits:
+  restore-20261231T034703Z.tar.gz
+  restore-20270101T034703Z.tar.gz
+  restore-20270102T034704Z.tar.gz
